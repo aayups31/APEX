@@ -26,7 +26,8 @@ each grid point, no older than one second. Accept finite speeds in
 [0, 120] m/s. Reject unordered clocks. Missing support resets the observer.
 The final contiguous segment must span at least 60 seconds and at least
 90% of the group's grid must be supported. Unsupported groups retain
-explicit masks and zero features; they never remove an evaluation case.
+explicit masks, elapsed time and coverage with zero power and heat-response
+features; they never remove an evaluation case.
 
 Use the backward speed derivative, bounded to +/-30 m/s^2, and the
 declared longitudinal heating proxy `30 * speed * abs(acceleration)` W.
