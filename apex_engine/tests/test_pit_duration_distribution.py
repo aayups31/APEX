@@ -4,7 +4,7 @@ from runpy import run_path
 
 import pytest
 
-from apexsim.research.evidence import read_json
+from apexsim.research.evidence import check_seal, compare_numeric, read_json
 from apexsim.research.pit_duration import load_pit_duration
 
 
@@ -16,7 +16,15 @@ def test_empirical_pit_duration_score_and_saved_gate_replay(monkeypatch):
     assert study["crps"]([1.0, 3.0], 2.0) == pytest.approx(0.5)
     saved = study["read_json"](root / "docs/verification/pit-duration-r047-v1.json")
     study["check_seal"](saved)
-    assert study["run"]() == saved
+    replay = study["run"]()
+    check_seal(replay)
+    # Python 3.12 changed float summation. Check each seal exactly, then
+    # allow roundoff in regenerated floats while keeping counts/gates exact.
+    compare_numeric(
+        {k: v for k, v in replay.items() if k != "content_sha256"},
+        {k: v for k, v in saved.items() if k != "content_sha256"},
+        atol=1e-12, rtol=1e-12,
+    )
     assert saved["folds"]["F1_2024_R18"]["fallback"]
 
 
@@ -27,7 +35,13 @@ def test_race_shift_replays_development_gate(monkeypatch):
     study = run_path(str(scripts / "fit_pit_duration_race_shift.py"))
     saved = study["read_json"](root / "docs/verification/pit-duration-r047-v2.json")
     study["check_seal"](saved)
-    assert study["run"]() == saved
+    replay = study["run"]()
+    check_seal(replay)
+    compare_numeric(
+        {k: v for k, v in replay.items() if k != "content_sha256"},
+        {k: v for k, v in saved.items() if k != "content_sha256"},
+        atol=1e-12, rtol=1e-12,
+    )
     assert saved["passed"] and not saved["fresh_confirmation"]
 
 

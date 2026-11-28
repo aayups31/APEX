@@ -4,7 +4,7 @@ from runpy import run_path
 
 import pytest
 
-from apexsim.research.evidence import check_seal, read_json
+from apexsim.research.evidence import check_seal, compare_numeric, read_json
 from apexsim.research.retirement_hazards import load_retirement_hazards
 
 
@@ -15,7 +15,7 @@ def test_reliability_model_replays_and_ignores_held_out_labels_when_fitting(monk
     study = run_path(str(scripts / "fit_cause_hazards.py"))
     saved = read_json(root / "docs/verification/retirement-causes-r048-v2.json")
     check_seal(saved)
-    assert study["score"](saved["events"], reliability=True) == saved["result"]
+    compare_numeric(study["score"](saved["events"], reliability=True), saved["result"], atol=1e-12, rtol=1e-12)
     events = saved["events"]
     event = next(e for e in events if e.startswith("F1_2024"))
     events[event]["later"]["incident"] += 100
