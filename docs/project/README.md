@@ -69,9 +69,10 @@ versus R035, with all eight final cases passing and44 exactly regenerated runs.
 Worst nominal peak error increases from.326m to.383m; the analytic expert remains
 equally accurate. All713 tests pass locally and on Python3.11/3.12 CI.
 R037 recovery, R038 fallback confirmation, and R039 tyre heat balance are complete for their research scopes. R040 wear coupling passed its replay gate. R041 compound crossover remains open.
-The latest R041 experiments compare intermediate traffic timing and a
-crossover-aware training objective on the 24 supported races.
-[R041 development review](../verification/compound-v31-report.md).
+The latest R041 experiment tests causal thermal memory on all 393 cases.
+It passes 9 of 24 supported races, matching the baseline, and does not
+repair the seven persistent failures. The forecast targets are 7–9 laps
+after the cutoff. [R041 development review](../verification/compound-v35-report.md).
 These scoped component completions do not promote formal maturity.
 Benchmark reservation alone is not acquired benchmark telemetry;
 the production kernel remains R0 and a separate R2 review is still required.

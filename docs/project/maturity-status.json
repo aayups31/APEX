@@ -582,10 +582,10 @@
   "compound_crossover": {
     "backlog_id": "R041",
     "status": "IN_PROGRESS",
-    "candidate": "v31_crossover_aware_shift",
-    "decision": "REJECT_CROSSOVER_AWARE_SHIFT",
-    "report": "docs/verification/compound-v31-report.md",
-    "development_summary": "docs/verification/compound-v31-development.json",
+    "candidate": "v35_thermal_memory",
+    "decision": "REJECT_THERMAL_MEMORY_PACE",
+    "report": "docs/verification/compound-v35-report.md",
+    "development_summary": "docs/verification/compound-v35-development.json",
     "sector_traffic_study": "docs/verification/compound-v30-development.json",
     "shared_shift_reachability": "docs/verification/compound-common-shift-audit.json",
     "revisit_trigger": "A new car-specific input available at forecast time with plausible coverage of the persistent failures. Screen those seven races, then run the full development gate and fresh confirmation if qualified.",
@@ -643,14 +643,12 @@
     "training_supported_events": 24,
     "failed_development_events": [
       "10022",
+      "9839",
       "9850",
       "9877",
-      "9888",
       "9896",
       "9912",
       "9928",
-      "9955",
-      "9971",
       "9987",
       "9998",
       "F1_2023_R01",
@@ -671,7 +669,7 @@
       }
     ],
     "source_ci_passed": false,
-    "next_required_work": "Audit the availability of independent time-stamped tyre-state observations. If usable in the existing cohort, test their incremental value for individual pace deviations before the complete crossover evaluation.",
+    "next_required_work": "Acquire synchronized measured tyre state and continuous timed stints spanning the true 7-9-lap forecast offsets. Test privileged cutoff-state value on independent sessions before masked reconstruction, then the unchanged F1 development gate and fresh confirmation.",
     "v11_development_summary": "docs/verification/compound-v11-development-summary.json",
     "prior_v10_review": {
       "backlog_id": "R041",
@@ -877,6 +875,28 @@
       "run_id": 45934741805,
       "python_versions": ["3.11", "3.12"],
       "tests_per_python": 908
+    },
+    "prior_decision_loss_review": {
+      "candidate": "v31_crossover_aware_shift",
+      "decision": "REJECT_CROSSOVER_AWARE_SHIFT",
+      "report": "docs/verification/compound-v31-report.md",
+      "development_summary": "docs/verification/compound-v31-development.json"
+    },
+    "latest_thermal_memory_experiment": {
+      "report": "docs/verification/compound-v35-report.md",
+      "evidence": "docs/verification/compound-v35-development.json",
+      "audit": "docs/verification/compound-v35-failure-audit.json",
+      "passed_races": 9,
+      "supported_races": 24,
+      "persistent_failures_repaired": 0,
+      "current_history_supported_cases": 357,
+      "total_cases": 393,
+      "forecast_offsets_after_cutoff_laps": [
+        7,
+        8,
+        9
+      ],
+      "decision": "STOP_UNCALIBRATED_HEAT_PROXY_DIRECTION"
     }
   },
   "tyre_thermal_replay": {

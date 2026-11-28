@@ -2,12 +2,14 @@
 
 import argparse
 from collections import defaultdict
+from dataclasses import asdict
 from pathlib import Path
 from statistics import median
 
 from apexsim.provenance import write_manifest
 from apexsim.research.evidence import check_seal, read_json, seal
 from apexsim.research.thermal_memory import summarize
+from apexsim.research.tyre_thermal import DEFAULT_PARAMETERS
 from audit_compound_outlap_support import EVENTS
 from audit_compound_race_context import check_result
 from compound_field_evolution import score
@@ -66,6 +68,7 @@ def prepare(data, telemetry, root):
         "telemetry_sha256": telemetry["content_sha256"],
         "protocol_sha256_lf": canonical_file_sha(PROTOCOL),
         "observer_sha256_lf": canonical_file_sha(OBSERVER),
+        "thermal_parameters": asdict(DEFAULT_PARAMETERS),
         "source_sha256_lf": canonical_file_sha(Path(__file__)),
         "coverage": coverage, "histories": histories,
     })
@@ -79,6 +82,7 @@ def matrices(data, base, observed):
         or observed["protocol_sha256_lf"] != canonical_file_sha(PROTOCOL)
         or observed["observer_sha256_lf"] != canonical_file_sha(OBSERVER)
         or observed["source_sha256_lf"] != canonical_file_sha(Path(__file__))
+        or observed["thermal_parameters"] != asdict(DEFAULT_PARAMETERS)
     ):
         raise ValueError("Thermal-memory cohort, protocol or implementation changed")
     controls, candidate = [], []

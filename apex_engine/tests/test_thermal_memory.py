@@ -1,3 +1,4 @@
+import json
 from pathlib import Path
 from runpy import run_path
 
@@ -87,6 +88,7 @@ def test_thermal_memory_receipts_reject_forecast_clock_and_source_changes(monkey
         "protocol_sha256_lf": study["canonical_file_sha"](study["PROTOCOL"]),
         "observer_sha256_lf": study["canonical_file_sha"](study["OBSERVER"]),
         "source_sha256_lf": study["canonical_file_sha"](scripts / "compound_thermal_memory.py"),
+        "thermal_parameters": study["asdict"](DEFAULT_PARAMETERS),
         "histories": [groups],
     }
     a, b = study["matrices"](data, [[1.0]], seal(observed))
@@ -97,3 +99,47 @@ def test_thermal_memory_receipts_reject_forecast_clock_and_source_changes(monkey
     observed["dataset_sha256"] = "changed"
     with pytest.raises(ValueError, match="changed"):
         study["matrices"](data, [[1.0]], seal(observed))
+
+
+def test_saved_thermal_memory_refits_all_races_and_replays_both_gates(monkeypatch):
+    from apexsim.research.evidence import check_seal, compare_numeric, read_json
+
+    root = Path(__file__).resolve().parents[2]
+    scripts = root / "research/scripts"
+    monkeypatch.syspath_prepend(str(scripts))
+    study = run_path(str(scripts / "compound_thermal_memory.py"))
+    folder = root / "docs/verification"
+    observed = read_json(folder / "compound-v35-thermal-features.json")
+    saved = read_json(folder / "compound-v35-development.json")
+    check_seal(saved)
+    data, baseline, base = study["load_sources"]()
+    replay = json.loads(json.dumps(study["study"](data, baseline, base, observed)))
+    for key in ("results", "dataset_sha256", "baseline_sha256", "features_sha256",
+                "observer_sha256_lf", "source_sha256_lf", "protocol_sha256_lf",
+                "development_qualified", "new_holdout_acquisition_allowed",
+                "continue_direction", "persistent_failures_passing", "gained_events", "lost_events"):
+        compare_numeric(replay[key], saved[key], key, atol=1e-10, rtol=1e-10)
+    for audit in replay["audits"].values():
+        assert audit["forecasts"] == 393
+        assert audit["event_labels"] == 48
+    assert not replay["development_qualified"]
+    assert not replay["candidate_accepted"]
+    assert not replay["production_promotion"]
+
+
+def test_thermal_failure_audit_preserves_actual_horizon_and_fuel_stability(monkeypatch):
+    from apexsim.research.evidence import check_seal, read_json
+
+    root = Path(__file__).resolve().parents[2]
+    scripts = root / "research/scripts"
+    monkeypatch.syspath_prepend(str(scripts))
+    study = run_path(str(scripts / "audit_compound_thermal_memory.py"))
+    saved = read_json(root / "docs/verification/compound-v35-failure-audit.json")
+    check_seal(saved)
+    assert study["audit"]() == saved
+    assert saved["target_offsets_after_cutoff_laps"] == [[7, 8, 9]]
+    for result in saved["results"].values():
+        assert result["all_cases"]["stable_decisions"] == 492
+        assert result["persistent_cases"]["stable_decisions"] == 180
+    assert not saved["fresh_confirmation_run"]
+    assert not saved["r041_closed"]

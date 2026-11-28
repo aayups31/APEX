@@ -1,0 +1,90 @@
+{
+  "content_sha256": "dfa78114e5e855fd2e2bdf9566afb65e462ff431c3bc22184f9908a8c4696976",
+  "development_sha256": "8adccdfb5ee75c3939168433452f66c6fb6822eb43a66d6162fb749cb2cb5ef7",
+  "features_sha256": "2f9fc3ccd9ede7401b09dbc14cf8f931215397b1a330b9e3d5c10aaccaaf768f",
+  "fresh_confirmation_run": false,
+  "fuel_sha256": "3cbdafd474898393f251387f01b70c06d91d0f339c5c5f8bfc94d0e86115a34a",
+  "persistent_coverage": {
+    "all_groups_supported": 85,
+    "cases": 131,
+    "current_supported": 116
+  },
+  "r041_closed": false,
+  "results": {
+    "exposure_control": {
+      "all_cases": {
+        "sensitive_decisions": 294,
+        "sensitive_errors": 76,
+        "stable_decisions": 492,
+        "stable_errors": 82
+      },
+      "gate_audit": {
+        "event_labels": 48,
+        "failed_races": 16,
+        "forecasts": 393,
+        "macro_mae_s": 0.4449659532945539,
+        "qualified": false,
+        "result_sha256": "742e629e009695cd07ec271e3fe0065f31ec985d100fcb405b7f372e53270e27"
+      },
+      "persistent_cases": {
+        "sensitive_decisions": 82,
+        "sensitive_errors": 32,
+        "stable_decisions": 180,
+        "stable_errors": 27
+      }
+    },
+    "frozen_baseline": {
+      "all_cases": {
+        "sensitive_decisions": 294,
+        "sensitive_errors": 78,
+        "stable_decisions": 492,
+        "stable_errors": 81
+      },
+      "gate_audit": {
+        "event_labels": 48,
+        "failed_races": 15,
+        "forecasts": 393,
+        "macro_mae_s": 0.4440042059901455,
+        "qualified": false,
+        "result_sha256": "3f047615207a62c46053076e6fea88d3b57db631d56396ac3a1d79405f950d4c"
+      },
+      "persistent_cases": {
+        "sensitive_decisions": 82,
+        "sensitive_errors": 29,
+        "stable_decisions": 180,
+        "stable_errors": 29
+      }
+    },
+    "thermal_memory": {
+      "all_cases": {
+        "sensitive_decisions": 294,
+        "sensitive_errors": 72,
+        "stable_decisions": 492,
+        "stable_errors": 85
+      },
+      "gate_audit": {
+        "event_labels": 48,
+        "failed_races": 15,
+        "forecasts": 393,
+        "macro_mae_s": 0.4460426478550226,
+        "qualified": false,
+        "result_sha256": "6b175ba8691391cea6c30c87fb08c24734dd7838a5088cfb093cc603b0353fa5"
+      },
+      "persistent_cases": {
+        "sensitive_decisions": 82,
+        "sensitive_errors": 28,
+        "stable_decisions": 180,
+        "stable_errors": 28
+      }
+    }
+  },
+  "schema": "compound-thermal-memory-failure-audit-v35",
+  "source_sha256_lf": "59f7a094b2d74ba1efbbbf34f07b733ae5eb90e32bbf6b330ec37c58c91be20c",
+  "target_offsets_after_cutoff_laps": [
+    [
+      7,
+      8,
+      9
+    ]
+  ]
+}
