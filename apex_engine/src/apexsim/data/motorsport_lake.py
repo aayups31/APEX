@@ -26,6 +26,11 @@ SENSOR_SCHEMA = pa.schema([
     ("clock_id", pa.string()), ("value", pa.float64()), ("unit", pa.string()),
     ("observed", pa.bool_()), ("truth", pa.string()), ("source_sha256", pa.string()),
 ])
+SENSOR_RECORD_SCHEMA = pa.schema([
+    *SENSOR_SCHEMA,
+    ("source_row", pa.int64()), ("provider_label", pa.int64()), ("collection_method", pa.string()),
+    ("native_time_index", pa.int64()),
+])
 SENSORS = {
     "speed": {"canonical_unit": "m/s", "measurement": "vehicle_speed"},
     "tyre_surface_temperature": {"canonical_unit": "degC", "measurement": "surface_temperature"},
@@ -136,3 +141,72 @@ def load_laps(root, *, domain, exclude_events=()):
                 raise ValueError("Research partition disguises event or domain identity")
             records.append(row)
     return records, manifest
+
+
+def freeze_sensor_recordings(root, recordings, source):
+    """Stream independent sensor recordings with native clock and missingness labels."""
+    from math import isfinite
+
+    root = Path(root)
+    if root.exists():
+        raise FileExistsError("Sensor lake output must be a new directory")
+    if (source.get("research_use_reviewed") is not True or not source.get("data_license")
+            or source.get("domain") not in DOMAINS or source["domain"] == "formula1"):
+        raise ValueError("Sensor source needs reviewed data rights and a non-F1 physical/sim domain")
+    root.mkdir(parents=True)
+    entries = []
+    seen_recordings = set()
+    for recording, rows in recordings:
+        if recording in seen_recordings:
+            raise ValueError("Duplicate sensor recording identity")
+        seen_recordings.add(recording)
+        observed_keys = set()
+        for row in rows:
+            if set(row) != set(SENSOR_RECORD_SCHEMA.names):
+                raise ValueError("Sensor row has incomplete native metadata")
+            if (row["recording_id"] != recording or row["domain"] != source["domain"]
+                    or row["origin"] != source["origin"] or row["source_sha256"] != source["sha256"]):
+                raise ValueError("Sensor row source or domain mismatch")
+            if row["channel"] not in SENSORS or row["unit"] != SENSORS[row["channel"]]["canonical_unit"]:
+                raise ValueError("Sensor unit or measurement type is ambiguous")
+            if source.get("provider_interpolation_mask_present") is False and row["observed"] is True:
+                raise ValueError("Unknown provider interpolation cannot be labelled directly observed")
+            if (not isfinite(row["time_s"]) or (row["value"] is not None and not isfinite(row["value"]))
+                    or (row["available_at_s"] is not None and row["available_at_s"] < row["time_s"])):
+                raise ValueError("Sensor value or availability clock is invalid")
+            key = row["time_s"], row["channel"], row["sensor_id"]
+            if key in observed_keys:
+                raise ValueError("Duplicate sensor observation within a recording")
+            observed_keys.add(key)
+        relative = f"samples/domain={source['domain']}/part-{len(entries):05d}.parquet"
+        path = root/relative
+        path.parent.mkdir(parents=True, exist_ok=True)
+        pq.write_table(pa.Table.from_pylist(rows, schema=SENSOR_RECORD_SCHEMA), path, compression="zstd")
+        entries.append({"recording_id": recording, "path": relative, "rows": len(rows), "sha256": file_sha256(path)})
+    manifest = seal({"schema": "apex-motorsport-sensor-lake-v1", "schema_sha256": payload_sha256(str(SENSOR_RECORD_SCHEMA)),
+                     "source": source, "recordings": entries, "rows": sum(e["rows"] for e in entries),
+                     "recording_count": len(entries), "production_training_authorized": False})
+    write_manifest(root/"manifest.json", manifest)
+    return manifest
+
+
+def sensor_batches(root):
+    """Verify immutable source/clock identity while streaming sensor partitions."""
+    root = Path(root).resolve()
+    manifest = read_json(root/"manifest.json")
+    check_seal(manifest)
+    if manifest["schema_sha256"] != payload_sha256(str(SENSOR_RECORD_SCHEMA)):
+        raise ValueError("Unsupported sensor lake schema")
+    source = manifest["source"]
+    for entry in manifest["recordings"]:
+        path = root/entry["path"]
+        if path.is_symlink() or not path.resolve().is_relative_to(root) or file_sha256(path) != entry["sha256"]:
+            raise ValueError("Sensor partition path or content mismatch")
+        table = pq.ParquetFile(path).read()
+        if table.schema != SENSOR_RECORD_SCHEMA or table.num_rows != entry["rows"]:
+            raise ValueError("Sensor partition schema or row count mismatch")
+        if (set(table.column("recording_id").to_pylist()) != {entry["recording_id"]}
+                or set(table.column("domain").to_pylist()) != {source["domain"]}
+                or set(table.column("source_sha256").to_pylist()) != {source["sha256"]}):
+            raise ValueError("Sensor partition disguises identity or domain")
+        yield from table.to_batches()

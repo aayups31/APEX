@@ -1,9 +1,11 @@
 from copy import deepcopy
+from pathlib import Path
+from runpy import run_path
 
 import pytest
 
 from apexsim.data.benchmark_guard import protected_events
-from apexsim.data.motorsport_lake import freeze_laps, load_laps
+from apexsim.data.motorsport_lake import freeze_laps, freeze_sensor_recordings, load_laps, sensor_batches
 
 
 def observations():
@@ -54,3 +56,40 @@ def test_simulated_data_cannot_be_marked_as_measured_f1(tmp_path):
     row["pace_truth"] = "SIMULATED"
     with pytest.raises(ValueError, match="Simulation"):
         freeze_laps(tmp_path/"domain", [row], sources)
+
+
+def sensor_observations():
+    source = {"research_use_reviewed": True, "data_license": "CC-BY-4.0", "domain": "road_vehicle",
+              "origin": "fixture", "sha256": "b"*64, "provider_interpolation_mask_present": False}
+    row = {"domain": "road_vehicle", "origin": "fixture", "source_id": "example", "recording_id": "run1",
+           "vehicle_id": "UNKNOWN", "sensor_id": "IN_TYRE", "channel": "tyre_internal_temperature",
+           "time_s": 15., "available_at_s": None, "clock_id": "RELATIVE_15S_PACKET_INDEX",
+           "value": 25., "unit": "degC", "observed": None, "truth": "PROVIDER_PROCESSED_UNKNOWN_INTERPOLATION",
+           "source_sha256": "b"*64, "source_row": 0, "provider_label": 0,
+           "collection_method": "Normal", "native_time_index": 1}
+    return row, source
+
+
+def test_sensor_lake_preserves_internal_temperature_and_unknown_arrival_clock(tmp_path):
+    row, source = sensor_observations()
+    root = tmp_path/"sensors"
+    freeze_sensor_recordings(root, [("run1", [row])], source)
+    batch, = list(sensor_batches(root))
+    assert batch.to_pylist() == [row]
+    # Unknown interpolation cannot be promoted to a direct measurement.
+    with pytest.raises(ValueError, match="interpolation"):
+        freeze_sensor_recordings(tmp_path/"wrong", [("run1", [{**row, "observed": True}])], source)
+    with pytest.raises(ValueError, match="unit"):
+        freeze_sensor_recordings(tmp_path/"unit", [("run1", [{**row, "unit": "K"}])], source)
+
+
+def test_catalog_reopens_with_separate_f1_and_sensor_domains(tmp_path):
+    root = Path(__file__).resolve().parents[2]
+    study = run_path(str(root/"research/scripts/build_motorsport_catalog.py"))
+    row, sources = observations()
+    freeze_laps(tmp_path/"laps", [row], sources)
+    sensor, source = sensor_observations()
+    freeze_sensor_recordings(tmp_path/"sensors", [("run1", [sensor])], source)
+    receipt = study["run"](tmp_path/"laps", tmp_path/"sensors", tmp_path/"catalog.duckdb")
+    assert receipt["lap_rows"] == 1 and receipt["sensor_rows_by_domain"] == {"road_vehicle": 1}
+    assert not receipt["production_training_authorized"]

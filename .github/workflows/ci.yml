@@ -28,7 +28,7 @@ jobs:
           cache: pip
           cache-dependency-path: apex_engine/pyproject.toml
       - name: Install APEX
-        run: python -m pip install -e './apex_engine[dev,data-contracts,optimization,forecasting]'
+        run: python -m pip install -e './apex_engine[dev,data-contracts,research-data,optimization,forecasting]'
       - name: Lint
         run: ruff check apex_engine/src apex_engine/tests
       - name: Build APEX source distribution and wheel
