@@ -1,0 +1,81 @@
+{
+  "always_no_crossover_brier": 0.23282442748091603,
+  "calibration_bins": [
+    {
+      "count": 648,
+      "mean_probability": 0.0,
+      "observed_frequency": 0.1574074074074074,
+      "range": [
+        0,
+        0.2
+      ]
+    },
+    {
+      "count": 0,
+      "mean_probability": null,
+      "observed_frequency": null,
+      "range": [
+        0.2,
+        0.4
+      ]
+    },
+    {
+      "count": 0,
+      "mean_probability": null,
+      "observed_frequency": null,
+      "range": [
+        0.4,
+        0.6
+      ]
+    },
+    {
+      "count": 0,
+      "mean_probability": null,
+      "observed_frequency": null,
+      "range": [
+        0.6,
+        0.8
+      ]
+    },
+    {
+      "count": 138,
+      "mean_probability": 1.0,
+      "observed_frequency": 0.5869565217391305,
+      "range": [
+        0.8,
+        1
+      ]
+    }
+  ],
+  "candidate_sha256": "9d1d6bd415721d97730b1214529f94229b20d3b83e20cfdc8cdea6a46933e3f2",
+  "checkpoints_reloaded": 24,
+  "content_sha256": "e8cd31f2cf348858420a3ca2359fcf7b62b760fb779f0f8afd1e38a2cc2dba88",
+  "crossover_brier": 0.20229007633587787,
+  "family": "gru",
+  "gate_changed": false,
+  "independent_gate_audit": {
+    "event_labels": 48,
+    "failed_races": 14,
+    "forecasts": 393,
+    "macro_mae_s": 0.4254585206839818,
+    "qualified": false,
+    "result_sha256": "2b9b83940f6dbee73f3ea0fadf7e6a746f4dab95a2186033b05c8d962b10dd29"
+  },
+  "lower_mae_races": 13,
+  "marginal_80_interval_coverage": 0.0,
+  "mean_marginal_80_interval_width_s": 0.0,
+  "original_decisions_reproduced": true,
+  "parameter_uncertainty_included": false,
+  "posthoc_diagnostic_only": true,
+  "r041_closed": false,
+  "race_excluded_prevalence_brier": 0.1804765337475843,
+  "race_resampled_95_interval_minus_baseline_s": [
+    -0.048762196646021216,
+    0.008446885329802086
+  ],
+  "replayed_forecasts": 393,
+  "sampled_diagnostics_reproduced": true,
+  "schema": "compound-residual-dynamics-audit-v38",
+  "source_sha256_lf": "edfe57115c638392924b368350440c261baaf63d4dc08ca0510bdf601d41b149",
+  "uncertainty_scope": "DETERMINISTIC_DEGENERATE"
+}

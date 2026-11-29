@@ -1,0 +1,6172 @@
+{
+  "archive_sha256": "b2f813e137201482978aa4b46ac89c5771b3218f3b2414f89a927bde0a60cdca",
+  "bagit_payloads_verified": 4,
+  "commercial_reuse_authorized": false,
+  "content_sha256": "eda864ae7f17bb4e97d356c771d5a75bb7a2bb6af8028b01f1f5ab976f97ec6a",
+  "coordinate_exports": 60,
+  "curves": [
+    {
+      "absolute_clock_present": false,
+      "channels": [
+        {
+          "description": "Lateral force",
+          "maximum": 95.0,
+          "minimum": -2.0,
+          "name": "FYH",
+          "scale": 1.0,
+          "unit": "N"
+        },
+        {
+          "description": "Longitudinal force",
+          "maximum": 1443.0,
+          "minimum": -1026.0,
+          "name": "FXH",
+          "scale": 1.0,
+          "unit": "N"
+        },
+        {
+          "description": "vertical force",
+          "maximum": 1250.0,
+          "minimum": 1250.0,
+          "name": "FZH",
+          "scale": 1.0,
+          "unit": "N"
+        },
+        {
+          "description": "Overturning moment",
+          "maximum": 0.06,
+          "minimum": -0.17,
+          "name": "MXH",
+          "scale": 0.01,
+          "unit": "Nm"
+        },
+        {
+          "description": "Aligning moment",
+          "maximum": 2.96,
+          "minimum": -6.51,
+          "name": "MZH",
+          "scale": 0.01,
+          "unit": "Nm"
+        },
+        {
+          "description": "longitudinal slip",
+          "maximum": 52.0,
+          "minimum": -5.0,
+          "name": "LONGSLIP",
+          "scale": 0.01,
+          "unit": "%"
+        },
+        {
+          "description": "Slip angle",
+          "maximum": -0.02,
+          "minimum": -0.02,
+          "name": "SLIPANGL",
+          "scale": 0.01,
+          "unit": "deg"
+        },
+        {
+          "description": "Wheel rotation speed",
+          "maximum": 99.61,
+          "minimum": 66.97,
+          "name": "WHROTSPD",
+          "scale": 0.01,
+          "unit": "rad/s"
+        },
+        {
+          "description": "Trajectory velocity",
+          "maximum": 79.10000000000001,
+          "minimum": 78.74,
+          "name": "TRAJVELW",
+          "scale": 0.01,
+          "unit": "m/s"
+        },
+        {
+          "description": "Inclination angle",
+          "maximum": 0.6900000000000001,
+          "minimum": 0.13,
+          "name": "INCLANGL",
+          "scale": 0.01,
+          "unit": "deg"
+        },
+        {
+          "description": "dist. GROUground",
+          "maximum": 314.1,
+          "minimum": 313.70000000000005,
+          "name": "DSTGRWHC",
+          "scale": 0.1,
+          "unit": "mm"
+        }
+      ],
+      "coordinate_frame": "H",
+      "domain": "physical_vehicle_testbench",
+      "dynamic_temperature_present": false,
+      "lap_clock_present": false,
+      "measurement_lineage": "KIT_LONG_1FZ250_2P4_0A_0G_0206_10.TDA",
+      "path": "Tire properties/KIT_PLOT_DATA/TDX H/Tydex - 1 LONG Hsys/H LONG 1250/KIT_LONG_1FZ250_2P4_0A_0G_0206_10.TDA",
+      "rows": 45,
+      "sha256": "4e57cb68fa78fffb60d77cf60d6fa201631f507bb0e2a062d3d70173269b37de",
+      "truth": "PROVIDER_PROCESSED_DRUM_CURVATURE_CORRECTED"
+    },
+    {
+      "absolute_clock_present": false,
+      "channels": [
+        {
+          "description": "Lateral force",
+          "maximum": 62.0,
+          "minimum": 2.0,
+          "name": "FYH",
+          "scale": 1.0,
+          "unit": "N"
+        },
+        {
+          "description": "Longitudinal force",
+          "maximum": 972.0,
+          "minimum": -1453.0,
+          "name": "FXH",
+          "scale": 1.0,
+          "unit": "N"
+        },
+        {
+          "description": "vertical force",
+          "maximum": 1250.0,
+          "minimum": 1250.0,
+          "name": "FZH",
+          "scale": 1.0,
+          "unit": "N"
+        },
+        {
+          "description": "Overturning moment",
+          "maximum": 0.02,
+          "minimum": -0.16,
+          "name": "MXH",
+          "scale": 0.01,
+          "unit": "Nm"
+        },
+        {
+          "description": "Aligning moment",
+          "maximum": 4.8,
+          "minimum": 0.16,
+          "name": "MZH",
+          "scale": 0.01,
+          "unit": "Nm"
+        },
+        {
+          "description": "longitudinal slip",
+          "maximum": 4.0,
+          "minimum": -40.0,
+          "name": "LONGSLIP",
+          "scale": 0.01,
+          "unit": "%"
+        },
+        {
+          "description": "Slip angle",
+          "maximum": -0.02,
+          "minimum": -0.02,
+          "name": "SLIPANGL",
+          "scale": 0.01,
+          "unit": "deg"
+        },
+        {
+          "description": "Wheel rotation speed",
+          "maximum": 71.9,
+          "minimum": 46.75,
+          "name": "WHROTSPD",
+          "scale": 0.01,
+          "unit": "rad/s"
+        },
+        {
+          "description": "Trajectory velocity",
+          "maximum": 79.18,
+          "minimum": 78.73,
+          "name": "TRAJVELW",
+          "scale": 0.01,
+          "unit": "m/s"
+        },
+        {
+          "description": "Inclination angle",
+          "maximum": 0.75,
+          "minimum": 0.62,
+          "name": "INCLANGL",
+          "scale": 0.01,
+          "unit": "deg"
+        },
+        {
+          "description": "dist. GROUground",
+          "maximum": 313.70000000000005,
+          "minimum": 313.5,
+          "name": "DSTGRWHC",
+          "scale": 0.1,
+          "unit": "mm"
+        }
+      ],
+      "coordinate_frame": "H",
+      "domain": "physical_vehicle_testbench",
+      "dynamic_temperature_present": false,
+      "lap_clock_present": false,
+      "measurement_lineage": "KIT_LONG_1FZ250_2P4_0A_0G_0206_11.TDB",
+      "path": "Tire properties/KIT_PLOT_DATA/TDX H/Tydex - 1 LONG Hsys/H LONG 1250/KIT_LONG_1FZ250_2P4_0A_0G_0206_11.TDB",
+      "rows": 38,
+      "sha256": "74d2ccfc636dfff9682633cc1bae78eff982626e730a2db2c3d15ebf528a215b",
+      "truth": "PROVIDER_PROCESSED_DRUM_CURVATURE_CORRECTED"
+    },
+    {
+      "absolute_clock_present": false,
+      "channels": [
+        {
+          "description": "Lateral force",
+          "maximum": 98.0,
+          "minimum": -26.0,
+          "name": "FYH",
+          "scale": 1.0,
+          "unit": "N"
+        },
+        {
+          "description": "Longitudinal force",
+          "maximum": 1440.0,
+          "minimum": -1086.0,
+          "name": "FXH",
+          "scale": 1.0,
+          "unit": "N"
+        },
+        {
+          "description": "vertical force",
+          "maximum": 1250.0,
+          "minimum": 1250.0,
+          "name": "FZH",
+          "scale": 1.0,
+          "unit": "N"
+        },
+        {
+          "description": "Overturning moment",
+          "maximum": 0.09,
+          "minimum": -0.23,
+          "name": "MXH",
+          "scale": 0.01,
+          "unit": "Nm"
+        },
+        {
+          "description": "Aligning moment",
+          "maximum": 8.82,
+          "minimum": -2.62,
+          "name": "MZH",
+          "scale": 0.01,
+          "unit": "Nm"
+        },
+        {
+          "description": "longitudinal slip",
+          "maximum": 52.0,
+          "minimum": -6.0,
+          "name": "LONGSLIP",
+          "scale": 0.01,
+          "unit": "%"
+        },
+        {
+          "description": "Slip angle",
+          "maximum": -0.02,
+          "minimum": -0.02,
+          "name": "SLIPANGL",
+          "scale": 0.01,
+          "unit": "deg"
+        },
+        {
+          "description": "Wheel rotation speed",
+          "maximum": 99.76,
+          "minimum": 67.33,
+          "name": "WHROTSPD",
+          "scale": 0.01,
+          "unit": "rad/s"
+        },
+        {
+          "description": "Trajectory velocity",
+          "maximum": 79.86,
+          "minimum": 78.84,
+          "name": "TRAJVELW",
+          "scale": 0.01,
+          "unit": "m/s"
+        },
+        {
+          "description": "Inclination angle",
+          "maximum": 0.6,
+          "minimum": 0.07,
+          "name": "INCLANGL",
+          "scale": 0.01,
+          "unit": "deg"
+        },
+        {
+          "description": "dist. GROUground",
+          "maximum": 314.0,
+          "minimum": 313.70000000000005,
+          "name": "DSTGRWHC",
+          "scale": 0.1,
+          "unit": "mm"
+        }
+      ],
+      "coordinate_frame": "H",
+      "domain": "physical_vehicle_testbench",
+      "dynamic_temperature_present": false,
+      "lap_clock_present": false,
+      "measurement_lineage": "KIT_LONG_1FZ250_2P4_0A_0G_0206_12.TDA",
+      "path": "Tire properties/KIT_PLOT_DATA/TDX H/Tydex - 1 LONG Hsys/H LONG 1250/KIT_LONG_1FZ250_2P4_0A_0G_0206_12.TDA",
+      "rows": 46,
+      "sha256": "f5a0293fef3772c9c923b550275c1ae41e4de7f4762c405f2ae09716614865cb",
+      "truth": "PROVIDER_PROCESSED_DRUM_CURVATURE_CORRECTED"
+    },
+    {
+      "absolute_clock_present": false,
+      "channels": [
+        {
+          "description": "Lateral force",
+          "maximum": 88.0,
+          "minimum": 22.0,
+          "name": "FYH",
+          "scale": 1.0,
+          "unit": "N"
+        },
+        {
+          "description": "Longitudinal force",
+          "maximum": 1096.0,
+          "minimum": -1399.0,
+          "name": "FXH",
+          "scale": 1.0,
+          "unit": "N"
+        },
+        {
+          "description": "vertical force",
+          "maximum": 1250.0,
+          "minimum": 1250.0,
+          "name": "FZH",
+          "scale": 1.0,
+          "unit": "N"
+        },
+        {
+          "description": "Overturning moment",
+          "maximum": 0.04,
+          "minimum": -0.17,
+          "name": "MXH",
+          "scale": 0.01,
+          "unit": "Nm"
+        },
+        {
+          "description": "Aligning moment",
+          "maximum": 6.16,
+          "minimum": -0.92,
+          "name": "MZH",
+          "scale": 0.01,
+          "unit": "Nm"
+        },
+        {
+          "description": "longitudinal slip",
+          "maximum": 6.0,
+          "minimum": -40.0,
+          "name": "LONGSLIP",
+          "scale": 0.01,
+          "unit": "%"
+        },
+        {
+          "description": "Slip angle",
+          "maximum": -0.02,
+          "minimum": -0.02,
+          "name": "SLIPANGL",
+          "scale": 0.01,
+          "unit": "deg"
+        },
+        {
+          "description": "Wheel rotation speed",
+          "maximum": 72.96000000000001,
+          "minimum": 46.92,
+          "name": "WHROTSPD",
+          "scale": 0.01,
+          "unit": "rad/s"
+        },
+        {
+          "description": "Trajectory velocity",
+          "maximum": 79.31,
+          "minimum": 78.76,
+          "name": "TRAJVELW",
+          "scale": 0.01,
+          "unit": "m/s"
+        },
+        {
+          "description": "Inclination angle",
+          "maximum": 0.68,
+          "minimum": 0.54,
+          "name": "INCLANGL",
+          "scale": 0.01,
+          "unit": "deg"
+        },
+        {
+          "description": "dist. GROUground",
+          "maximum": 313.8,
+          "minimum": 313.70000000000005,
+          "name": "DSTGRWHC",
+          "scale": 0.1,
+          "unit": "mm"
+        }
+      ],
+      "coordinate_frame": "H",
+      "domain": "physical_vehicle_testbench",
+      "dynamic_temperature_present": false,
+      "lap_clock_present": false,
+      "measurement_lineage": "KIT_LONG_1FZ250_2P4_0A_0G_0206_9.TDB",
+      "path": "Tire properties/KIT_PLOT_DATA/TDX H/Tydex - 1 LONG Hsys/H LONG 1250/KIT_LONG_1FZ250_2P4_0A_0G_0206_9.TDB",
+      "rows": 40,
+      "sha256": "ec84c376e72d6c5bdc688473998fd5b03012864cbb6c980d4c569e9db97210eb",
+      "truth": "PROVIDER_PROCESSED_DRUM_CURVATURE_CORRECTED"
+    },
+    {
+      "absolute_clock_present": false,
+      "channels": [
+        {
+          "description": "Lateral force",
+          "maximum": -8.0,
+          "minimum": -159.0,
+          "name": "FYH",
+          "scale": 1.0,
+          "unit": "N"
+        },
+        {
+          "description": "Longitudinal force",
+          "maximum": 1561.0,
+          "minimum": -4388.0,
+          "name": "FXH",
+          "scale": 1.0,
+          "unit": "N"
+        },
+        {
+          "description": "vertical force",
+          "maximum": 4000.0,
+          "minimum": 4000.0,
+          "name": "FZH",
+          "scale": 1.0,
+          "unit": "N"
+        },
+        {
+          "description": "Overturning moment",
+          "maximum": -0.29,
+          "minimum": -0.7000000000000001,
+          "name": "MXH",
+          "scale": 0.01,
+          "unit": "Nm"
+        },
+        {
+          "description": "Aligning moment",
+          "maximum": 8.290000000000001,
+          "minimum": -1.31,
+          "name": "MZH",
+          "scale": 0.01,
+          "unit": "Nm"
+        },
+        {
+          "description": "longitudinal slip",
+          "maximum": 1.1300000000000001,
+          "minimum": -26.0,
+          "name": "LONGSLIP",
+          "scale": 0.01,
+          "unit": "%"
+        },
+        {
+          "description": "Slip angle",
+          "maximum": -0.03,
+          "minimum": -0.03,
+          "name": "SLIPANGL",
+          "scale": 0.01,
+          "unit": "deg"
+        },
+        {
+          "description": "Wheel rotation speed",
+          "maximum": 71.41,
+          "minimum": 53.19,
+          "name": "WHROTSPD",
+          "scale": 0.01,
+          "unit": "rad/s"
+        },
+        {
+          "description": "Trajectory velocity",
+          "maximum": 79.45,
+          "minimum": 78.32000000000001,
+          "name": "TRAJVELW",
+          "scale": 0.01,
+          "unit": "m/s"
+        },
+        {
+          "description": "Inclination angle",
+          "maximum": 0.51,
+          "minimum": 0.35000000000000003,
+          "name": "INCLANGL",
+          "scale": 0.01,
+          "unit": "deg"
+        },
+        {
+          "description": "dist. GROUground",
+          "maximum": 301.8,
+          "minimum": 301.7,
+          "name": "DSTGRWHC",
+          "scale": 0.1,
+          "unit": "mm"
+        }
+      ],
+      "coordinate_frame": "H",
+      "domain": "physical_vehicle_testbench",
+      "dynamic_temperature_present": false,
+      "lap_clock_present": false,
+      "measurement_lineage": "KIT_LONG_4FZ000_2P4_0A_0G_0206_5.TDB",
+      "path": "Tire properties/KIT_PLOT_DATA/TDX H/Tydex - 1 LONG Hsys/H LONG 4000/KIT_LONG_4FZ000_2P4_0A_0G_0206_5.TDB",
+      "rows": 28,
+      "sha256": "90187960be012cb93d58e9e5783ed8d26c3bf7ca7d4bfbe7f3f880816713fc03",
+      "truth": "PROVIDER_PROCESSED_DRUM_CURVATURE_CORRECTED"
+    },
+    {
+      "absolute_clock_present": false,
+      "channels": [
+        {
+          "description": "Lateral force",
+          "maximum": 152.0,
+          "minimum": -144.0,
+          "name": "FYH",
+          "scale": 1.0,
+          "unit": "N"
+        },
+        {
+          "description": "Longitudinal force",
+          "maximum": 4362.0,
+          "minimum": -2030.0,
+          "name": "FXH",
+          "scale": 1.0,
+          "unit": "N"
+        },
+        {
+          "description": "vertical force",
+          "maximum": 4000.0,
+          "minimum": 4000.0,
+          "name": "FZH",
+          "scale": 1.0,
+          "unit": "N"
+        },
+        {
+          "description": "Overturning moment",
+          "maximum": 0.05,
+          "minimum": -0.6900000000000001,
+          "name": "MXH",
+          "scale": 0.01,
+          "unit": "Nm"
+        },
+        {
+          "description": "Aligning moment",
+          "maximum": 10.83,
+          "minimum": -7.48,
+          "name": "MZH",
+          "scale": 0.01,
+          "unit": "Nm"
+        },
+        {
+          "description": "longitudinal slip",
+          "maximum": 34.0,
+          "minimum": -2.0,
+          "name": "LONGSLIP",
+          "scale": 0.01,
+          "unit": "%"
+        },
+        {
+          "description": "Slip angle",
+          "maximum": -0.02,
+          "minimum": -0.02,
+          "name": "SLIPANGL",
+          "scale": 0.01,
+          "unit": "deg"
+        },
+        {
+          "description": "Wheel rotation speed",
+          "maximum": 90.12,
+          "minimum": 69.91,
+          "name": "WHROTSPD",
+          "scale": 0.01,
+          "unit": "rad/s"
+        },
+        {
+          "description": "Trajectory velocity",
+          "maximum": 79.97,
+          "minimum": 77.04,
+          "name": "TRAJVELW",
+          "scale": 0.01,
+          "unit": "m/s"
+        },
+        {
+          "description": "Inclination angle",
+          "maximum": 0.72,
+          "minimum": 0.33,
+          "name": "INCLANGL",
+          "scale": 0.01,
+          "unit": "deg"
+        },
+        {
+          "description": "dist. GROUground",
+          "maximum": 301.8,
+          "minimum": 301.5,
+          "name": "DSTGRWHC",
+          "scale": 0.1,
+          "unit": "mm"
+        }
+      ],
+      "coordinate_frame": "H",
+      "domain": "physical_vehicle_testbench",
+      "dynamic_temperature_present": false,
+      "lap_clock_present": false,
+      "measurement_lineage": "KIT_LONG_4FZ000_2P4_0A_0G_0206_6.TDA",
+      "path": "Tire properties/KIT_PLOT_DATA/TDX H/Tydex - 1 LONG Hsys/H LONG 4000/KIT_LONG_4FZ000_2P4_0A_0G_0206_6.TDA",
+      "rows": 33,
+      "sha256": "8f5ac6906c99aa12f37ceb2579d1c05b4061b7eb9d13aac9c4afd1abbefd330e",
+      "truth": "PROVIDER_PROCESSED_DRUM_CURVATURE_CORRECTED"
+    },
+    {
+      "absolute_clock_present": false,
+      "channels": [
+        {
+          "description": "Lateral force",
+          "maximum": -12.0,
+          "minimum": -144.0,
+          "name": "FYH",
+          "scale": 1.0,
+          "unit": "N"
+        },
+        {
+          "description": "Longitudinal force",
+          "maximum": 1814.0,
+          "minimum": -4360.0,
+          "name": "FXH",
+          "scale": 1.0,
+          "unit": "N"
+        },
+        {
+          "description": "vertical force",
+          "maximum": 4000.0,
+          "minimum": 4000.0,
+          "name": "FZH",
+          "scale": 1.0,
+          "unit": "N"
+        },
+        {
+          "description": "Overturning moment",
+          "maximum": -0.26,
+          "minimum": -0.71,
+          "name": "MXH",
+          "scale": 0.01,
+          "unit": "Nm"
+        },
+        {
+          "description": "Aligning moment",
+          "maximum": 11.72,
+          "minimum": -0.92,
+          "name": "MZH",
+          "scale": 0.01,
+          "unit": "Nm"
+        },
+        {
+          "description": "longitudinal slip",
+          "maximum": 1.1300000000000001,
+          "minimum": -28.0,
+          "name": "LONGSLIP",
+          "scale": 0.01,
+          "unit": "%"
+        },
+        {
+          "description": "Slip angle",
+          "maximum": -0.04,
+          "minimum": -0.04,
+          "name": "SLIPANGL",
+          "scale": 0.01,
+          "unit": "deg"
+        },
+        {
+          "description": "Wheel rotation speed",
+          "maximum": 71.03,
+          "minimum": 51.92,
+          "name": "WHROTSPD",
+          "scale": 0.01,
+          "unit": "rad/s"
+        },
+        {
+          "description": "Trajectory velocity",
+          "maximum": 79.43,
+          "minimum": 77.93,
+          "name": "TRAJVELW",
+          "scale": 0.01,
+          "unit": "m/s"
+        },
+        {
+          "description": "Inclination angle",
+          "maximum": 0.6900000000000001,
+          "minimum": 0.38,
+          "name": "INCLANGL",
+          "scale": 0.01,
+          "unit": "deg"
+        },
+        {
+          "description": "dist. GROUground",
+          "maximum": 301.7,
+          "minimum": 301.5,
+          "name": "DSTGRWHC",
+          "scale": 0.1,
+          "unit": "mm"
+        }
+      ],
+      "coordinate_frame": "H",
+      "domain": "physical_vehicle_testbench",
+      "dynamic_temperature_present": false,
+      "lap_clock_present": false,
+      "measurement_lineage": "KIT_LONG_4FZ000_2P4_0A_0G_0206_7.TDB",
+      "path": "Tire properties/KIT_PLOT_DATA/TDX H/Tydex - 1 LONG Hsys/H LONG 4000/KIT_LONG_4FZ000_2P4_0A_0G_0206_7.TDB",
+      "rows": 29,
+      "sha256": "22a5d556f643d163795bfa7a0b1c2be1383ea84d776bec5885ffcb85346e2ea7",
+      "truth": "PROVIDER_PROCESSED_DRUM_CURVATURE_CORRECTED"
+    },
+    {
+      "absolute_clock_present": false,
+      "channels": [
+        {
+          "description": "Lateral force",
+          "maximum": 104.0,
+          "minimum": -167.0,
+          "name": "FYH",
+          "scale": 1.0,
+          "unit": "N"
+        },
+        {
+          "description": "Longitudinal force",
+          "maximum": 4386.0,
+          "minimum": -1952.0,
+          "name": "FXH",
+          "scale": 1.0,
+          "unit": "N"
+        },
+        {
+          "description": "vertical force",
+          "maximum": 4000.0,
+          "minimum": 4000.0,
+          "name": "FZH",
+          "scale": 1.0,
+          "unit": "N"
+        },
+        {
+          "description": "Overturning moment",
+          "maximum": 0.05,
+          "minimum": -0.75,
+          "name": "MXH",
+          "scale": 0.01,
+          "unit": "Nm"
+        },
+        {
+          "description": "Aligning moment",
+          "maximum": 11.46,
+          "minimum": -8.5,
+          "name": "MZH",
+          "scale": 0.01,
+          "unit": "Nm"
+        },
+        {
+          "description": "longitudinal slip",
+          "maximum": 32.0,
+          "minimum": -2.0,
+          "name": "LONGSLIP",
+          "scale": 0.01,
+          "unit": "%"
+        },
+        {
+          "description": "Slip angle",
+          "maximum": -0.02,
+          "minimum": -0.02,
+          "name": "SLIPANGL",
+          "scale": 0.01,
+          "unit": "deg"
+        },
+        {
+          "description": "Wheel rotation speed",
+          "maximum": 87.25,
+          "minimum": 69.19,
+          "name": "WHROTSPD",
+          "scale": 0.01,
+          "unit": "rad/s"
+        },
+        {
+          "description": "Trajectory velocity",
+          "maximum": 78.96000000000001,
+          "minimum": 76.42,
+          "name": "TRAJVELW",
+          "scale": 0.01,
+          "unit": "m/s"
+        },
+        {
+          "description": "Inclination angle",
+          "maximum": 0.56,
+          "minimum": 0.17,
+          "name": "INCLANGL",
+          "scale": 0.01,
+          "unit": "deg"
+        },
+        {
+          "description": "dist. GROUground",
+          "maximum": 301.6,
+          "minimum": 301.40000000000003,
+          "name": "DSTGRWHC",
+          "scale": 0.1,
+          "unit": "mm"
+        }
+      ],
+      "coordinate_frame": "H",
+      "domain": "physical_vehicle_testbench",
+      "dynamic_temperature_present": false,
+      "lap_clock_present": false,
+      "measurement_lineage": "KIT_LONG_4FZ000_2P4_0A_0G_0206_8.TDA",
+      "path": "Tire properties/KIT_PLOT_DATA/TDX H/Tydex - 1 LONG Hsys/H LONG 4000/KIT_LONG_4FZ000_2P4_0A_0G_0206_8.TDA",
+      "rows": 32,
+      "sha256": "cdfef4e897c21b79c489030b73212959b7f0265da43591bc265f685c5c10de5a",
+      "truth": "PROVIDER_PROCESSED_DRUM_CURVATURE_CORRECTED"
+    },
+    {
+      "absolute_clock_present": false,
+      "channels": [
+        {
+          "description": "Lateral force",
+          "maximum": -17.0,
+          "minimum": -327.0,
+          "name": "FYH",
+          "scale": 1.0,
+          "unit": "N"
+        },
+        {
+          "description": "Longitudinal force",
+          "maximum": 1332.0,
+          "minimum": -6464.0,
+          "name": "FXH",
+          "scale": 1.0,
+          "unit": "N"
+        },
+        {
+          "description": "vertical force",
+          "maximum": 6000.0,
+          "minimum": 6000.0,
+          "name": "FZH",
+          "scale": 1.0,
+          "unit": "N"
+        },
+        {
+          "description": "Overturning moment",
+          "maximum": -0.28,
+          "minimum": -1.1500000000000001,
+          "name": "MXH",
+          "scale": 0.01,
+          "unit": "Nm"
+        },
+        {
+          "description": "Aligning moment",
+          "maximum": 20.26,
+          "minimum": 4.43,
+          "name": "MZH",
+          "scale": 0.01,
+          "unit": "Nm"
+        },
+        {
+          "description": "longitudinal slip",
+          "maximum": 0.5,
+          "minimum": -14.0,
+          "name": "LONGSLIP",
+          "scale": 0.01,
+          "unit": "%"
+        },
+        {
+          "description": "Slip angle",
+          "maximum": -0.02,
+          "minimum": -0.02,
+          "name": "SLIPANGL",
+          "scale": 0.01,
+          "unit": "deg"
+        },
+        {
+          "description": "Wheel rotation speed",
+          "maximum": 72.01,
+          "minimum": 60.78,
+          "name": "WHROTSPD",
+          "scale": 0.01,
+          "unit": "rad/s"
+        },
+        {
+          "description": "Trajectory velocity",
+          "maximum": 80.45,
+          "minimum": 78.5,
+          "name": "TRAJVELW",
+          "scale": 0.01,
+          "unit": "m/s"
+        },
+        {
+          "description": "Inclination angle",
+          "maximum": 0.14,
+          "minimum": 0.0,
+          "name": "INCLANGL",
+          "scale": 0.01,
+          "unit": "deg"
+        },
+        {
+          "description": "dist. GROUground",
+          "maximum": 294.2,
+          "minimum": 294.1,
+          "name": "DSTGRWHC",
+          "scale": 0.1,
+          "unit": "mm"
+        }
+      ],
+      "coordinate_frame": "H",
+      "domain": "physical_vehicle_testbench",
+      "dynamic_temperature_present": false,
+      "lap_clock_present": false,
+      "measurement_lineage": "KIT_LONG_6FZ000_2P4_0A_0G_0206_1.TDB",
+      "path": "Tire properties/KIT_PLOT_DATA/TDX H/Tydex - 1 LONG Hsys/H LONG 6000/KIT_LONG_6FZ000_2P4_0A_0G_0206_1.TDB",
+      "rows": 18,
+      "sha256": "fad6a8d2adc0d60179d2ca4d3349383e21ea209886cfa76b7d17803a48a8ca9a",
+      "truth": "PROVIDER_PROCESSED_DRUM_CURVATURE_CORRECTED"
+    },
+    {
+      "absolute_clock_present": false,
+      "channels": [
+        {
+          "description": "Lateral force",
+          "maximum": 220.0,
+          "minimum": -213.0,
+          "name": "FYH",
+          "scale": 1.0,
+          "unit": "N"
+        },
+        {
+          "description": "Longitudinal force",
+          "maximum": 6330.0,
+          "minimum": -1613.0,
+          "name": "FXH",
+          "scale": 1.0,
+          "unit": "N"
+        },
+        {
+          "description": "vertical force",
+          "maximum": 6000.0,
+          "minimum": 6000.0,
+          "name": "FZH",
+          "scale": 1.0,
+          "unit": "N"
+        },
+        {
+          "description": "Overturning moment",
+          "maximum": 0.32,
+          "minimum": -0.84,
+          "name": "MXH",
+          "scale": 0.01,
+          "unit": "Nm"
+        },
+        {
+          "description": "Aligning moment",
+          "maximum": 17.47,
+          "minimum": -0.4,
+          "name": "MZH",
+          "scale": 0.01,
+          "unit": "Nm"
+        },
+        {
+          "description": "longitudinal slip",
+          "maximum": 16.0,
+          "minimum": -0.5,
+          "name": "LONGSLIP",
+          "scale": 0.01,
+          "unit": "%"
+        },
+        {
+          "description": "Slip angle",
+          "maximum": -0.02,
+          "minimum": -0.02,
+          "name": "SLIPANGL",
+          "scale": 0.01,
+          "unit": "deg"
+        },
+        {
+          "description": "Wheel rotation speed",
+          "maximum": 78.3,
+          "minimum": 70.7,
+          "name": "WHROTSPD",
+          "scale": 0.01,
+          "unit": "rad/s"
+        },
+        {
+          "description": "Trajectory velocity",
+          "maximum": 80.08,
+          "minimum": 75.95,
+          "name": "TRAJVELW",
+          "scale": 0.01,
+          "unit": "m/s"
+        },
+        {
+          "description": "Inclination angle",
+          "maximum": 0.05,
+          "minimum": -0.44,
+          "name": "INCLANGL",
+          "scale": 0.01,
+          "unit": "deg"
+        },
+        {
+          "description": "dist. GROUground",
+          "maximum": 294.3,
+          "minimum": 293.90000000000003,
+          "name": "DSTGRWHC",
+          "scale": 0.1,
+          "unit": "mm"
+        }
+      ],
+      "coordinate_frame": "H",
+      "domain": "physical_vehicle_testbench",
+      "dynamic_temperature_present": false,
+      "lap_clock_present": false,
+      "measurement_lineage": "KIT_LONG_6FZ000_2P4_0A_0G_0206_2.TDA",
+      "path": "Tire properties/KIT_PLOT_DATA/TDX H/Tydex - 1 LONG Hsys/H LONG 6000/KIT_LONG_6FZ000_2P4_0A_0G_0206_2.TDA",
+      "rows": 19,
+      "sha256": "e9a2079e6b04b4aae36377fead44102abff05d5842de2b42522e6e3ef2fce539",
+      "truth": "PROVIDER_PROCESSED_DRUM_CURVATURE_CORRECTED"
+    },
+    {
+      "absolute_clock_present": false,
+      "channels": [
+        {
+          "description": "Lateral force",
+          "maximum": -50.0,
+          "minimum": -301.0,
+          "name": "FYH",
+          "scale": 1.0,
+          "unit": "N"
+        },
+        {
+          "description": "Longitudinal force",
+          "maximum": 1220.0,
+          "minimum": -6415.0,
+          "name": "FXH",
+          "scale": 1.0,
+          "unit": "N"
+        },
+        {
+          "description": "vertical force",
+          "maximum": 6000.0,
+          "minimum": 6000.0,
+          "name": "FZH",
+          "scale": 1.0,
+          "unit": "N"
+        },
+        {
+          "description": "Overturning moment",
+          "maximum": -0.36,
+          "minimum": -1.11,
+          "name": "MXH",
+          "scale": 0.01,
+          "unit": "Nm"
+        },
+        {
+          "description": "Aligning moment",
+          "maximum": 16.04,
+          "minimum": 6.65,
+          "name": "MZH",
+          "scale": 0.01,
+          "unit": "Nm"
+        },
+        {
+          "description": "longitudinal slip",
+          "maximum": 0.5,
+          "minimum": -15.0,
+          "name": "LONGSLIP",
+          "scale": 0.01,
+          "unit": "%"
+        },
+        {
+          "description": "Slip angle",
+          "maximum": -0.03,
+          "minimum": -0.03,
+          "name": "SLIPANGL",
+          "scale": 0.01,
+          "unit": "deg"
+        },
+        {
+          "description": "Wheel rotation speed",
+          "maximum": 73.47,
+          "minimum": 59.07,
+          "name": "WHROTSPD",
+          "scale": 0.01,
+          "unit": "rad/s"
+        },
+        {
+          "description": "Trajectory velocity",
+          "maximum": 82.32000000000001,
+          "minimum": 77.49,
+          "name": "TRAJVELW",
+          "scale": 0.01,
+          "unit": "m/s"
+        },
+        {
+          "description": "Inclination angle",
+          "maximum": 0.15,
+          "minimum": -0.05,
+          "name": "INCLANGL",
+          "scale": 0.01,
+          "unit": "deg"
+        },
+        {
+          "description": "dist. GROUground",
+          "maximum": 294.1,
+          "minimum": 294.0,
+          "name": "DSTGRWHC",
+          "scale": 0.1,
+          "unit": "mm"
+        }
+      ],
+      "coordinate_frame": "H",
+      "domain": "physical_vehicle_testbench",
+      "dynamic_temperature_present": false,
+      "lap_clock_present": false,
+      "measurement_lineage": "KIT_LONG_6FZ000_2P4_0A_0G_0206_3.TDB",
+      "path": "Tire properties/KIT_PLOT_DATA/TDX H/Tydex - 1 LONG Hsys/H LONG 6000/KIT_LONG_6FZ000_2P4_0A_0G_0206_3.TDB",
+      "rows": 19,
+      "sha256": "27dcb83c60800f0c307799b36599cb2da2049beae9b4715be6588a52effc65de",
+      "truth": "PROVIDER_PROCESSED_DRUM_CURVATURE_CORRECTED"
+    },
+    {
+      "absolute_clock_present": false,
+      "channels": [
+        {
+          "description": "Lateral force",
+          "maximum": 201.0,
+          "minimum": -187.0,
+          "name": "FYH",
+          "scale": 1.0,
+          "unit": "N"
+        },
+        {
+          "description": "Longitudinal force",
+          "maximum": 6274.0,
+          "minimum": -1265.0,
+          "name": "FXH",
+          "scale": 1.0,
+          "unit": "N"
+        },
+        {
+          "description": "vertical force",
+          "maximum": 6000.0,
+          "minimum": 6000.0,
+          "name": "FZH",
+          "scale": 1.0,
+          "unit": "N"
+        },
+        {
+          "description": "Overturning moment",
+          "maximum": 0.27,
+          "minimum": -0.79,
+          "name": "MXH",
+          "scale": 0.01,
+          "unit": "Nm"
+        },
+        {
+          "description": "Aligning moment",
+          "maximum": 18.240000000000002,
+          "minimum": -2.99,
+          "name": "MZH",
+          "scale": 0.01,
+          "unit": "Nm"
+        },
+        {
+          "description": "longitudinal slip",
+          "maximum": 15.0,
+          "minimum": -0.5,
+          "name": "LONGSLIP",
+          "scale": 0.01,
+          "unit": "%"
+        },
+        {
+          "description": "Slip angle",
+          "maximum": -0.02,
+          "minimum": -0.02,
+          "name": "SLIPANGL",
+          "scale": 0.01,
+          "unit": "deg"
+        },
+        {
+          "description": "Wheel rotation speed",
+          "maximum": 78.4,
+          "minimum": 71.14,
+          "name": "WHROTSPD",
+          "scale": 0.01,
+          "unit": "rad/s"
+        },
+        {
+          "description": "Trajectory velocity",
+          "maximum": 80.16,
+          "minimum": 76.85000000000001,
+          "name": "TRAJVELW",
+          "scale": 0.01,
+          "unit": "m/s"
+        },
+        {
+          "description": "Inclination angle",
+          "maximum": 0.4,
+          "minimum": -0.06,
+          "name": "INCLANGL",
+          "scale": 0.01,
+          "unit": "deg"
+        },
+        {
+          "description": "dist. GROUground",
+          "maximum": 294.3,
+          "minimum": 293.90000000000003,
+          "name": "DSTGRWHC",
+          "scale": 0.1,
+          "unit": "mm"
+        }
+      ],
+      "coordinate_frame": "H",
+      "domain": "physical_vehicle_testbench",
+      "dynamic_temperature_present": false,
+      "lap_clock_present": false,
+      "measurement_lineage": "KIT_LONG_6FZ000_2P4_0A_0G_0206_4.TDA",
+      "path": "Tire properties/KIT_PLOT_DATA/TDX H/Tydex - 1 LONG Hsys/H LONG 6000/KIT_LONG_6FZ000_2P4_0A_0G_0206_4.TDA",
+      "rows": 18,
+      "sha256": "bb70b7b236adde4867f6f6bd1c6cb6ef4fefd7ea243fd1b955d6038486ea3d09",
+      "truth": "PROVIDER_PROCESSED_DRUM_CURVATURE_CORRECTED"
+    },
+    {
+      "absolute_clock_present": false,
+      "channels": [
+        {
+          "description": "Lateral force",
+          "maximum": 1328.0,
+          "minimum": -1379.0,
+          "name": "FYH",
+          "scale": 1.0,
+          "unit": "N"
+        },
+        {
+          "description": "Longitudinal force",
+          "maximum": 23.0,
+          "minimum": -69.0,
+          "name": "FXH",
+          "scale": 1.0,
+          "unit": "N"
+        },
+        {
+          "description": "vertical force",
+          "maximum": 1250.0,
+          "minimum": 1250.0,
+          "name": "FZH",
+          "scale": 1.0,
+          "unit": "N"
+        },
+        {
+          "description": "Overturning moment",
+          "maximum": 400.77,
+          "minimum": -430.01,
+          "name": "MXH",
+          "scale": 0.01,
+          "unit": "Nm"
+        },
+        {
+          "description": "Aligning moment",
+          "maximum": 7.88,
+          "minimum": -8.49,
+          "name": "MZH",
+          "scale": 0.01,
+          "unit": "Nm"
+        },
+        {
+          "description": "Longitudinslip",
+          "maximum": 0.0,
+          "minimum": 0.0,
+          "name": "LONGSLIP",
+          "scale": 0.01,
+          "unit": "%"
+        },
+        {
+          "description": "Slip angle",
+          "maximum": 8.0,
+          "minimum": -8.0,
+          "name": "SLIPANGL",
+          "scale": 0.01,
+          "unit": "deg"
+        },
+        {
+          "description": "Wheel rotation speed",
+          "maximum": 71.24,
+          "minimum": 70.44,
+          "name": "WHROTSPD",
+          "scale": 0.01,
+          "unit": "rad/s"
+        },
+        {
+          "description": "Trajectory velocity",
+          "maximum": 22.42,
+          "minimum": 22.26,
+          "name": "TRAJVELW",
+          "scale": 0.01,
+          "unit": "m/s"
+        },
+        {
+          "description": "Inclination angle",
+          "maximum": 0.29,
+          "minimum": 0.2,
+          "name": "INCLANGL",
+          "scale": 0.01,
+          "unit": "deg"
+        },
+        {
+          "description": "dist. ground - WHEEL centre",
+          "maximum": 314.5,
+          "minimum": 314.1,
+          "name": "DSTGRWHC",
+          "scale": 0.1,
+          "unit": "mm"
+        }
+      ],
+      "coordinate_frame": "H",
+      "domain": "physical_vehicle_testbench",
+      "dynamic_temperature_present": false,
+      "lap_clock_present": false,
+      "measurement_lineage": "KIT_SIDE_1FZ250_2P4_12A_0G_0206_19.TDX",
+      "path": "Tire properties/KIT_PLOT_DATA/TDX H/Tydex - 2 SIDE Hsys/H SIDE 1250/KIT_SIDE_1FZ250_2P4_12A_0G_0206_19.TDX",
+      "rows": 33,
+      "sha256": "099153bf2485766fcf5af52ca78e911304ab3b8061d016b1204a442bf7274010",
+      "truth": "PROVIDER_PROCESSED_DRUM_CURVATURE_CORRECTED"
+    },
+    {
+      "absolute_clock_present": false,
+      "channels": [
+        {
+          "description": "Lateral force",
+          "maximum": 1354.0,
+          "minimum": -1422.0,
+          "name": "FYH",
+          "scale": 1.0,
+          "unit": "N"
+        },
+        {
+          "description": "Longitudinal force",
+          "maximum": 23.0,
+          "minimum": -69.0,
+          "name": "FXH",
+          "scale": 1.0,
+          "unit": "N"
+        },
+        {
+          "description": "vertical force",
+          "maximum": 1250.0,
+          "minimum": 1250.0,
+          "name": "FZH",
+          "scale": 1.0,
+          "unit": "N"
+        },
+        {
+          "description": "Overturning moment",
+          "maximum": 414.2,
+          "minimum": -437.59000000000003,
+          "name": "MXH",
+          "scale": 0.01,
+          "unit": "Nm"
+        },
+        {
+          "description": "Aligning moment",
+          "maximum": 6.83,
+          "minimum": -12.07,
+          "name": "MZH",
+          "scale": 0.01,
+          "unit": "Nm"
+        },
+        {
+          "description": "Longitudinslip",
+          "maximum": 0.0,
+          "minimum": 0.0,
+          "name": "LONGSLIP",
+          "scale": 0.01,
+          "unit": "%"
+        },
+        {
+          "description": "Slip angle",
+          "maximum": 8.0,
+          "minimum": -8.0,
+          "name": "SLIPANGL",
+          "scale": 0.01,
+          "unit": "deg"
+        },
+        {
+          "description": "Wheel rotation speed",
+          "maximum": 71.42,
+          "minimum": 70.55,
+          "name": "WHROTSPD",
+          "scale": 0.01,
+          "unit": "rad/s"
+        },
+        {
+          "description": "Trajectory velocity",
+          "maximum": 22.47,
+          "minimum": 22.32,
+          "name": "TRAJVELW",
+          "scale": 0.01,
+          "unit": "m/s"
+        },
+        {
+          "description": "Inclination angle",
+          "maximum": 0.23,
+          "minimum": 0.2,
+          "name": "INCLANGL",
+          "scale": 0.01,
+          "unit": "deg"
+        },
+        {
+          "description": "dist. ground - WHEEL centre",
+          "maximum": 314.5,
+          "minimum": 313.8,
+          "name": "DSTGRWHC",
+          "scale": 0.1,
+          "unit": "mm"
+        }
+      ],
+      "coordinate_frame": "H",
+      "domain": "physical_vehicle_testbench",
+      "dynamic_temperature_present": false,
+      "lap_clock_present": false,
+      "measurement_lineage": "KIT_SIDE_1FZ250_2P4_12A_0G_0206_20.TDX",
+      "path": "Tire properties/KIT_PLOT_DATA/TDX H/Tydex - 2 SIDE Hsys/H SIDE 1250/KIT_SIDE_1FZ250_2P4_12A_0G_0206_20.TDX",
+      "rows": 33,
+      "sha256": "8189226ca87ca9d7d968271cf9552cc8895e6e3411384d8021fffc84632354fb",
+      "truth": "PROVIDER_PROCESSED_DRUM_CURVATURE_CORRECTED"
+    },
+    {
+      "absolute_clock_present": false,
+      "channels": [
+        {
+          "description": "Lateral force",
+          "maximum": 3995.0,
+          "minimum": -4128.0,
+          "name": "FYH",
+          "scale": 1.0,
+          "unit": "N"
+        },
+        {
+          "description": "Longitudinal force",
+          "maximum": 55.0,
+          "minimum": -242.0,
+          "name": "FXH",
+          "scale": 1.0,
+          "unit": "N"
+        },
+        {
+          "description": "vertical force",
+          "maximum": 4000.0,
+          "minimum": 4000.0,
+          "name": "FZH",
+          "scale": 1.0,
+          "unit": "N"
+        },
+        {
+          "description": "Overturning moment",
+          "maximum": 1196.94,
+          "minimum": -1249.26,
+          "name": "MXH",
+          "scale": 0.01,
+          "unit": "Nm"
+        },
+        {
+          "description": "Aligning moment",
+          "maximum": 53.11,
+          "minimum": -35.69,
+          "name": "MZH",
+          "scale": 0.01,
+          "unit": "Nm"
+        },
+        {
+          "description": "Longitudinslip",
+          "maximum": 0.0,
+          "minimum": 0.0,
+          "name": "LONGSLIP",
+          "scale": 0.01,
+          "unit": "%"
+        },
+        {
+          "description": "Slip angle",
+          "maximum": 8.0,
+          "minimum": -8.0,
+          "name": "SLIPANGL",
+          "scale": 0.01,
+          "unit": "deg"
+        },
+        {
+          "description": "Wheel rotation speed",
+          "maximum": 71.95,
+          "minimum": 70.49,
+          "name": "WHROTSPD",
+          "scale": 0.01,
+          "unit": "rad/s"
+        },
+        {
+          "description": "Trajectory velocity",
+          "maximum": 22.490000000000002,
+          "minimum": 22.16,
+          "name": "TRAJVELW",
+          "scale": 0.01,
+          "unit": "m/s"
+        },
+        {
+          "description": "Inclination angle",
+          "maximum": -9.72,
+          "minimum": -9.91,
+          "name": "INCLANGL",
+          "scale": 0.01,
+          "unit": "deg"
+        },
+        {
+          "description": "dist. ground - WHEEL centre",
+          "maximum": 306.1,
+          "minimum": 300.90000000000003,
+          "name": "DSTGRWHC",
+          "scale": 0.1,
+          "unit": "mm"
+        }
+      ],
+      "coordinate_frame": "H",
+      "domain": "physical_vehicle_testbench",
+      "dynamic_temperature_present": false,
+      "lap_clock_present": false,
+      "measurement_lineage": "KIT_SIDE_4FZ000_2P4_12A_-1G_0206_17.TDX",
+      "path": "Tire properties/KIT_PLOT_DATA/TDX H/Tydex - 2 SIDE Hsys/H SIDE 4000/KIT_SIDE_4FZ000_2P4_12A_-1G_0206_17.TDX",
+      "rows": 33,
+      "sha256": "bc2604e8abfbea2449b69f19c9c73d04000cdc50e34926c4ebf31c9fa9aa7a34",
+      "truth": "PROVIDER_PROCESSED_DRUM_CURVATURE_CORRECTED"
+    },
+    {
+      "absolute_clock_present": false,
+      "channels": [
+        {
+          "description": "Lateral force",
+          "maximum": 3979.0,
+          "minimum": -3986.0,
+          "name": "FYH",
+          "scale": 1.0,
+          "unit": "N"
+        },
+        {
+          "description": "Longitudinal force",
+          "maximum": 60.0,
+          "minimum": -202.0,
+          "name": "FXH",
+          "scale": 1.0,
+          "unit": "N"
+        },
+        {
+          "description": "vertical force",
+          "maximum": 4000.0,
+          "minimum": 4000.0,
+          "name": "FZH",
+          "scale": 1.0,
+          "unit": "N"
+        },
+        {
+          "description": "Overturning moment",
+          "maximum": 1178.38,
+          "minimum": -1200.97,
+          "name": "MXH",
+          "scale": 0.01,
+          "unit": "Nm"
+        },
+        {
+          "description": "Aligning moment",
+          "maximum": 44.1,
+          "minimum": -36.29,
+          "name": "MZH",
+          "scale": 0.01,
+          "unit": "Nm"
+        },
+        {
+          "description": "Longitudinslip",
+          "maximum": 0.0,
+          "minimum": 0.0,
+          "name": "LONGSLIP",
+          "scale": 0.01,
+          "unit": "%"
+        },
+        {
+          "description": "Slip angle",
+          "maximum": 8.0,
+          "minimum": -8.0,
+          "name": "SLIPANGL",
+          "scale": 0.01,
+          "unit": "deg"
+        },
+        {
+          "description": "Wheel rotation speed",
+          "maximum": 71.97,
+          "minimum": 70.7,
+          "name": "WHROTSPD",
+          "scale": 0.01,
+          "unit": "rad/s"
+        },
+        {
+          "description": "Trajectory velocity",
+          "maximum": 22.47,
+          "minimum": 22.240000000000002,
+          "name": "TRAJVELW",
+          "scale": 0.01,
+          "unit": "m/s"
+        },
+        {
+          "description": "Inclination angle",
+          "maximum": 0.73,
+          "minimum": 0.68,
+          "name": "INCLANGL",
+          "scale": 0.01,
+          "unit": "deg"
+        },
+        {
+          "description": "dist. ground - WHEEL centre",
+          "maximum": 305.90000000000003,
+          "minimum": 301.1,
+          "name": "DSTGRWHC",
+          "scale": 0.1,
+          "unit": "mm"
+        }
+      ],
+      "coordinate_frame": "H",
+      "domain": "physical_vehicle_testbench",
+      "dynamic_temperature_present": false,
+      "lap_clock_present": false,
+      "measurement_lineage": "KIT_SIDE_4FZ000_2P4_12A_0G_0206_15.TDX",
+      "path": "Tire properties/KIT_PLOT_DATA/TDX H/Tydex - 2 SIDE Hsys/H SIDE 4000/KIT_SIDE_4FZ000_2P4_12A_0G_0206_15.TDX",
+      "rows": 33,
+      "sha256": "9e67f7bc5591f377df34d51f9585868fef1e4422d3ca16c49d349efca1cfa15e",
+      "truth": "PROVIDER_PROCESSED_DRUM_CURVATURE_CORRECTED"
+    },
+    {
+      "absolute_clock_present": false,
+      "channels": [
+        {
+          "description": "Lateral force",
+          "maximum": 4010.0,
+          "minimum": -4082.0,
+          "name": "FYH",
+          "scale": 1.0,
+          "unit": "N"
+        },
+        {
+          "description": "Longitudinal force",
+          "maximum": 61.0,
+          "minimum": -201.0,
+          "name": "FXH",
+          "scale": 1.0,
+          "unit": "N"
+        },
+        {
+          "description": "vertical force",
+          "maximum": 4000.0,
+          "minimum": 4000.0,
+          "name": "FZH",
+          "scale": 1.0,
+          "unit": "N"
+        },
+        {
+          "description": "Overturning moment",
+          "maximum": 1179.1100000000001,
+          "minimum": -1207.29,
+          "name": "MXH",
+          "scale": 0.01,
+          "unit": "Nm"
+        },
+        {
+          "description": "Aligning moment",
+          "maximum": 46.44,
+          "minimum": -36.52,
+          "name": "MZH",
+          "scale": 0.01,
+          "unit": "Nm"
+        },
+        {
+          "description": "Longitudinslip",
+          "maximum": 0.0,
+          "minimum": 0.0,
+          "name": "LONGSLIP",
+          "scale": 0.01,
+          "unit": "%"
+        },
+        {
+          "description": "Slip angle",
+          "maximum": 8.0,
+          "minimum": -8.0,
+          "name": "SLIPANGL",
+          "scale": 0.01,
+          "unit": "deg"
+        },
+        {
+          "description": "Wheel rotation speed",
+          "maximum": 72.38,
+          "minimum": 70.85000000000001,
+          "name": "WHROTSPD",
+          "scale": 0.01,
+          "unit": "rad/s"
+        },
+        {
+          "description": "Trajectory velocity",
+          "maximum": 22.6,
+          "minimum": 22.29,
+          "name": "TRAJVELW",
+          "scale": 0.01,
+          "unit": "m/s"
+        },
+        {
+          "description": "Inclination angle",
+          "maximum": 0.76,
+          "minimum": 0.68,
+          "name": "INCLANGL",
+          "scale": 0.01,
+          "unit": "deg"
+        },
+        {
+          "description": "dist. ground - WHEEL centre",
+          "maximum": 306.0,
+          "minimum": 301.1,
+          "name": "DSTGRWHC",
+          "scale": 0.1,
+          "unit": "mm"
+        }
+      ],
+      "coordinate_frame": "H",
+      "domain": "physical_vehicle_testbench",
+      "dynamic_temperature_present": false,
+      "lap_clock_present": false,
+      "measurement_lineage": "KIT_SIDE_4FZ000_2P4_12A_0G_0206_16.TDX",
+      "path": "Tire properties/KIT_PLOT_DATA/TDX H/Tydex - 2 SIDE Hsys/H SIDE 4000/KIT_SIDE_4FZ000_2P4_12A_0G_0206_16.TDX",
+      "rows": 33,
+      "sha256": "c4f2efa5282d55b96c8d4a6c6db99ec6bbf18b37e98eea9e2d8b335b23023793",
+      "truth": "PROVIDER_PROCESSED_DRUM_CURVATURE_CORRECTED"
+    },
+    {
+      "absolute_clock_present": false,
+      "channels": [
+        {
+          "description": "Lateral force",
+          "maximum": 4005.0,
+          "minimum": -3879.0,
+          "name": "FYH",
+          "scale": 1.0,
+          "unit": "N"
+        },
+        {
+          "description": "Longitudinal force",
+          "maximum": 67.0,
+          "minimum": -214.0,
+          "name": "FXH",
+          "scale": 1.0,
+          "unit": "N"
+        },
+        {
+          "description": "vertical force",
+          "maximum": 4000.0,
+          "minimum": 4000.0,
+          "name": "FZH",
+          "scale": 1.0,
+          "unit": "N"
+        },
+        {
+          "description": "Overturning moment",
+          "maximum": 1179.53,
+          "minimum": -1180.8,
+          "name": "MXH",
+          "scale": 0.01,
+          "unit": "Nm"
+        },
+        {
+          "description": "Aligning moment",
+          "maximum": 42.300000000000004,
+          "minimum": -43.74,
+          "name": "MZH",
+          "scale": 0.01,
+          "unit": "Nm"
+        },
+        {
+          "description": "Longitudinslip",
+          "maximum": 0.0,
+          "minimum": 0.0,
+          "name": "LONGSLIP",
+          "scale": 0.01,
+          "unit": "%"
+        },
+        {
+          "description": "Slip angle",
+          "maximum": 8.0,
+          "minimum": -8.0,
+          "name": "SLIPANGL",
+          "scale": 0.01,
+          "unit": "deg"
+        },
+        {
+          "description": "Wheel rotation speed",
+          "maximum": 72.14,
+          "minimum": 70.91,
+          "name": "WHROTSPD",
+          "scale": 0.01,
+          "unit": "rad/s"
+        },
+        {
+          "description": "Trajectory velocity",
+          "maximum": 22.55,
+          "minimum": 22.32,
+          "name": "TRAJVELW",
+          "scale": 0.01,
+          "unit": "m/s"
+        },
+        {
+          "description": "Inclination angle",
+          "maximum": 10.36,
+          "minimum": 10.33,
+          "name": "INCLANGL",
+          "scale": 0.01,
+          "unit": "deg"
+        },
+        {
+          "description": "dist. ground - WHEEL centre",
+          "maximum": 305.6,
+          "minimum": 301.2,
+          "name": "DSTGRWHC",
+          "scale": 0.1,
+          "unit": "mm"
+        }
+      ],
+      "coordinate_frame": "H",
+      "domain": "physical_vehicle_testbench",
+      "dynamic_temperature_present": false,
+      "lap_clock_present": false,
+      "measurement_lineage": "KIT_SIDE_4FZ000_2P4_12A_1G_0206_18.TDX",
+      "path": "Tire properties/KIT_PLOT_DATA/TDX H/Tydex - 2 SIDE Hsys/H SIDE 4000/KIT_SIDE_4FZ000_2P4_12A_1G_0206_18.TDX",
+      "rows": 33,
+      "sha256": "a2dd1f4a723b27d674efc19c9c3a06a28faded89a02675b6dd79b837e12485fa",
+      "truth": "PROVIDER_PROCESSED_DRUM_CURVATURE_CORRECTED"
+    },
+    {
+      "absolute_clock_present": false,
+      "channels": [
+        {
+          "description": "Lateral force",
+          "maximum": 5692.0,
+          "minimum": -5693.0,
+          "name": "FYH",
+          "scale": 1.0,
+          "unit": "N"
+        },
+        {
+          "description": "Longitudinal force",
+          "maximum": 61.0,
+          "minimum": -310.0,
+          "name": "FXH",
+          "scale": 1.0,
+          "unit": "N"
+        },
+        {
+          "description": "vertical force",
+          "maximum": 6000.0,
+          "minimum": 6000.0,
+          "name": "FZH",
+          "scale": 1.0,
+          "unit": "N"
+        },
+        {
+          "description": "Overturning moment",
+          "maximum": 1689.73,
+          "minimum": -1686.66,
+          "name": "MXH",
+          "scale": 0.01,
+          "unit": "Nm"
+        },
+        {
+          "description": "Aligning moment",
+          "maximum": 108.65,
+          "minimum": -94.22,
+          "name": "MZH",
+          "scale": 0.01,
+          "unit": "Nm"
+        },
+        {
+          "description": "Longitudinslip",
+          "maximum": 0.0,
+          "minimum": 0.0,
+          "name": "LONGSLIP",
+          "scale": 0.01,
+          "unit": "%"
+        },
+        {
+          "description": "Slip angle",
+          "maximum": 8.0,
+          "minimum": -8.0,
+          "name": "SLIPANGL",
+          "scale": 0.01,
+          "unit": "deg"
+        },
+        {
+          "description": "Wheel rotation speed",
+          "maximum": 71.77,
+          "minimum": 69.97,
+          "name": "WHROTSPD",
+          "scale": 0.01,
+          "unit": "rad/s"
+        },
+        {
+          "description": "Trajectory velocity",
+          "maximum": 22.36,
+          "minimum": 21.98,
+          "name": "TRAJVELW",
+          "scale": 0.01,
+          "unit": "m/s"
+        },
+        {
+          "description": "Inclination angle",
+          "maximum": 0.71,
+          "minimum": 0.6,
+          "name": "INCLANGL",
+          "scale": 0.01,
+          "unit": "deg"
+        },
+        {
+          "description": "dist. ground - WHEEL centre",
+          "maximum": 304.5,
+          "minimum": 291.90000000000003,
+          "name": "DSTGRWHC",
+          "scale": 0.1,
+          "unit": "mm"
+        }
+      ],
+      "coordinate_frame": "H",
+      "domain": "physical_vehicle_testbench",
+      "dynamic_temperature_present": false,
+      "lap_clock_present": false,
+      "measurement_lineage": "KIT_SIDE_6FZ000_2P4_12A_0G_0206_13.TDX",
+      "path": "Tire properties/KIT_PLOT_DATA/TDX H/Tydex - 2 SIDE Hsys/H SIDE 6000/KIT_SIDE_6FZ000_2P4_12A_0G_0206_13.TDX",
+      "rows": 33,
+      "sha256": "eeb67fa7939d5dc8b4bbfd06e11ec6d22ac8d5c98356fd5e011a1e8382d72e9b",
+      "truth": "PROVIDER_PROCESSED_DRUM_CURVATURE_CORRECTED"
+    },
+    {
+      "absolute_clock_present": false,
+      "channels": [
+        {
+          "description": "Lateral force",
+          "maximum": 5523.0,
+          "minimum": -5619.0,
+          "name": "FYH",
+          "scale": 1.0,
+          "unit": "N"
+        },
+        {
+          "description": "Longitudinal force",
+          "maximum": 77.0,
+          "minimum": -281.0,
+          "name": "FXH",
+          "scale": 1.0,
+          "unit": "N"
+        },
+        {
+          "description": "vertical force",
+          "maximum": 6000.0,
+          "minimum": 6000.0,
+          "name": "FZH",
+          "scale": 1.0,
+          "unit": "N"
+        },
+        {
+          "description": "Overturning moment",
+          "maximum": 1646.75,
+          "minimum": -1663.6200000000001,
+          "name": "MXH",
+          "scale": 0.01,
+          "unit": "Nm"
+        },
+        {
+          "description": "Aligning moment",
+          "maximum": 94.22,
+          "minimum": -81.9,
+          "name": "MZH",
+          "scale": 0.01,
+          "unit": "Nm"
+        },
+        {
+          "description": "Longitudinslip",
+          "maximum": 0.0,
+          "minimum": 0.0,
+          "name": "LONGSLIP",
+          "scale": 0.01,
+          "unit": "%"
+        },
+        {
+          "description": "Slip angle",
+          "maximum": 8.0,
+          "minimum": -8.0,
+          "name": "SLIPANGL",
+          "scale": 0.01,
+          "unit": "deg"
+        },
+        {
+          "description": "Wheel rotation speed",
+          "maximum": 72.18,
+          "minimum": 70.43,
+          "name": "WHROTSPD",
+          "scale": 0.01,
+          "unit": "rad/s"
+        },
+        {
+          "description": "Trajectory velocity",
+          "maximum": 22.5,
+          "minimum": 22.12,
+          "name": "TRAJVELW",
+          "scale": 0.01,
+          "unit": "m/s"
+        },
+        {
+          "description": "Inclination angle",
+          "maximum": 0.78,
+          "minimum": 0.7000000000000001,
+          "name": "INCLANGL",
+          "scale": 0.01,
+          "unit": "deg"
+        },
+        {
+          "description": "dist. ground - WHEEL centre",
+          "maximum": 299.1,
+          "minimum": 292.6,
+          "name": "DSTGRWHC",
+          "scale": 0.1,
+          "unit": "mm"
+        }
+      ],
+      "coordinate_frame": "H",
+      "domain": "physical_vehicle_testbench",
+      "dynamic_temperature_present": false,
+      "lap_clock_present": false,
+      "measurement_lineage": "KIT_SIDE_6FZ000_2P4_12A_0G_0206_14.TDX",
+      "path": "Tire properties/KIT_PLOT_DATA/TDX H/Tydex - 2 SIDE Hsys/H SIDE 6000/KIT_SIDE_6FZ000_2P4_12A_0G_0206_14.TDX",
+      "rows": 33,
+      "sha256": "57f08f0aa294afdb04b7d33c7d32935dde29fe61fa3500bc04cddceb36883eb9",
+      "truth": "PROVIDER_PROCESSED_DRUM_CURVATURE_CORRECTED"
+    },
+    {
+      "absolute_clock_present": false,
+      "channels": [
+        {
+          "description": "Lateral force",
+          "maximum": -431.0,
+          "minimum": -1563.0,
+          "name": "FYH",
+          "scale": 1.0,
+          "unit": "N"
+        },
+        {
+          "description": "Longitudinal force",
+          "maximum": 1311.0,
+          "minimum": -4414.0,
+          "name": "FXH",
+          "scale": 1.0,
+          "unit": "N"
+        },
+        {
+          "description": "vertical force",
+          "maximum": 4000.0,
+          "minimum": 4000.0,
+          "name": "FZH",
+          "scale": 1.0,
+          "unit": "N"
+        },
+        {
+          "description": "Overturning moment",
+          "maximum": -1.36,
+          "minimum": -4.65,
+          "name": "MXH",
+          "scale": 0.01,
+          "unit": "Nm"
+        },
+        {
+          "description": "Aligning moment",
+          "maximum": 0.38,
+          "minimum": 0.05,
+          "name": "MZH",
+          "scale": 0.01,
+          "unit": "Nm"
+        },
+        {
+          "description": "longitudinal slip",
+          "maximum": 1.1300000000000001,
+          "minimum": -28.0,
+          "name": "LONGSLIP",
+          "scale": 0.01,
+          "unit": "%"
+        },
+        {
+          "description": "Slip angle",
+          "maximum": 1.1400000000000001,
+          "minimum": 1.1400000000000001,
+          "name": "SLIPANGL",
+          "scale": 0.01,
+          "unit": "deg"
+        },
+        {
+          "description": "Wheel rotation speed",
+          "maximum": 71.87,
+          "minimum": 53.26,
+          "name": "WHROTSPD",
+          "scale": 0.01,
+          "unit": "rad/s"
+        },
+        {
+          "description": "Trajectory velocity",
+          "maximum": 80.25,
+          "minimum": 79.13,
+          "name": "TRAJVELW",
+          "scale": 0.01,
+          "unit": "m/s"
+        },
+        {
+          "description": "Inclination angle",
+          "maximum": 0.68,
+          "minimum": 0.43,
+          "name": "INCLANGL",
+          "scale": 0.01,
+          "unit": "deg"
+        },
+        {
+          "description": "dist. GROUND-WHEEL centre",
+          "maximum": 301.6,
+          "minimum": 301.40000000000003,
+          "name": "DSTGRWHC",
+          "scale": 0.1,
+          "unit": "mm"
+        }
+      ],
+      "coordinate_frame": "H",
+      "domain": "physical_vehicle_testbench",
+      "dynamic_temperature_present": false,
+      "lap_clock_present": false,
+      "measurement_lineage": "KIT_COMB_4FZ000_2P4_1A_0G_0206_25.TDB",
+      "path": "Tire properties/KIT_PLOT_DATA/TDX H/Tydex - 3 COMB Hsys/H COMB 4000/KIT_COMB_4FZ000_2P4_1A_0G_0206_25.TDB",
+      "rows": 29,
+      "sha256": "8f8f1131ff898e920ee9b8587b1825cc98be4b291b7848a7f67fd7a78681f538",
+      "truth": "PROVIDER_PROCESSED_DRUM_CURVATURE_CORRECTED"
+    },
+    {
+      "absolute_clock_present": false,
+      "channels": [
+        {
+          "description": "Lateral force",
+          "maximum": -184.0,
+          "minimum": -1623.0,
+          "name": "FYH",
+          "scale": 1.0,
+          "unit": "N"
+        },
+        {
+          "description": "Longitudinal force",
+          "maximum": 3956.0,
+          "minimum": -2027.0,
+          "name": "FXH",
+          "scale": 1.0,
+          "unit": "N"
+        },
+        {
+          "description": "vertical force",
+          "maximum": 4000.0,
+          "minimum": 4000.0,
+          "name": "FZH",
+          "scale": 1.0,
+          "unit": "N"
+        },
+        {
+          "description": "Overturning moment",
+          "maximum": -0.66,
+          "minimum": -4.84,
+          "name": "MXH",
+          "scale": 0.01,
+          "unit": "Nm"
+        },
+        {
+          "description": "Aligning moment",
+          "maximum": 0.44,
+          "minimum": -0.26,
+          "name": "MZH",
+          "scale": 0.01,
+          "unit": "Nm"
+        },
+        {
+          "description": "longitudinal slip",
+          "maximum": 34.0,
+          "minimum": -2.0,
+          "name": "LONGSLIP",
+          "scale": 0.01,
+          "unit": "%"
+        },
+        {
+          "description": "Slip angle",
+          "maximum": 1.1500000000000001,
+          "minimum": 1.1500000000000001,
+          "name": "SLIPANGL",
+          "scale": 0.01,
+          "unit": "deg"
+        },
+        {
+          "description": "Wheel rotation speed",
+          "maximum": 91.03,
+          "minimum": 70.24,
+          "name": "WHROTSPD",
+          "scale": 0.01,
+          "unit": "rad/s"
+        },
+        {
+          "description": "Trajectory velocity",
+          "maximum": 80.55,
+          "minimum": 78.29,
+          "name": "TRAJVELW",
+          "scale": 0.01,
+          "unit": "m/s"
+        },
+        {
+          "description": "Inclination angle",
+          "maximum": 0.58,
+          "minimum": 0.25,
+          "name": "INCLANGL",
+          "scale": 0.01,
+          "unit": "deg"
+        },
+        {
+          "description": "dist. GROUND-WHEEL centre",
+          "maximum": 301.3,
+          "minimum": 301.2,
+          "name": "DSTGRWHC",
+          "scale": 0.1,
+          "unit": "mm"
+        }
+      ],
+      "coordinate_frame": "H",
+      "domain": "physical_vehicle_testbench",
+      "dynamic_temperature_present": false,
+      "lap_clock_present": false,
+      "measurement_lineage": "KIT_COMB_4FZ000_2P4_1A_0G_0206_26.TDA",
+      "path": "Tire properties/KIT_PLOT_DATA/TDX H/Tydex - 3 COMB Hsys/H COMB 4000/KIT_COMB_4FZ000_2P4_1A_0G_0206_26.TDA",
+      "rows": 33,
+      "sha256": "08dfabf4810102295dc2100c388ae4a18aac642ea0158a72cdb7d1f3c16f1c2d",
+      "truth": "PROVIDER_PROCESSED_DRUM_CURVATURE_CORRECTED"
+    },
+    {
+      "absolute_clock_present": false,
+      "channels": [
+        {
+          "description": "Lateral force",
+          "maximum": -1035.0,
+          "minimum": -3862.0,
+          "name": "FYH",
+          "scale": 1.0,
+          "unit": "N"
+        },
+        {
+          "description": "Longitudinal force",
+          "maximum": 1213.0,
+          "minimum": -3342.0,
+          "name": "FXH",
+          "scale": 1.0,
+          "unit": "N"
+        },
+        {
+          "description": "vertical force",
+          "maximum": 4000.0,
+          "minimum": 4000.0,
+          "name": "FZH",
+          "scale": 1.0,
+          "unit": "N"
+        },
+        {
+          "description": "Overturning moment",
+          "maximum": -3.13,
+          "minimum": -11.6,
+          "name": "MXH",
+          "scale": 0.01,
+          "unit": "Nm"
+        },
+        {
+          "description": "Aligning moment",
+          "maximum": 0.16,
+          "minimum": -0.25,
+          "name": "MZH",
+          "scale": 0.01,
+          "unit": "Nm"
+        },
+        {
+          "description": "longitudinal slip",
+          "maximum": 3.0,
+          "minimum": -36.0,
+          "name": "LONGSLIP",
+          "scale": 0.01,
+          "unit": "%"
+        },
+        {
+          "description": "Slip angle",
+          "maximum": 5.55,
+          "minimum": 5.55,
+          "name": "SLIPANGL",
+          "scale": 0.01,
+          "unit": "deg"
+        },
+        {
+          "description": "Wheel rotation speed",
+          "maximum": 72.77,
+          "minimum": 47.57,
+          "name": "WHROTSPD",
+          "scale": 0.01,
+          "unit": "rad/s"
+        },
+        {
+          "description": "Trajectory velocity",
+          "maximum": 80.24,
+          "minimum": 79.61,
+          "name": "TRAJVELW",
+          "scale": 0.01,
+          "unit": "m/s"
+        },
+        {
+          "description": "Inclination angle",
+          "maximum": 0.56,
+          "minimum": 0.36,
+          "name": "INCLANGL",
+          "scale": 0.01,
+          "unit": "deg"
+        },
+        {
+          "description": "dist. GROUND-WHEEL centre",
+          "maximum": 299.8,
+          "minimum": 299.7,
+          "name": "DSTGRWHC",
+          "scale": 0.1,
+          "unit": "mm"
+        }
+      ],
+      "coordinate_frame": "H",
+      "domain": "physical_vehicle_testbench",
+      "dynamic_temperature_present": false,
+      "lap_clock_present": false,
+      "measurement_lineage": "KIT_COMB_4FZ000_2P4_5A_0G_0206_27.TDB",
+      "path": "Tire properties/KIT_PLOT_DATA/TDX H/Tydex - 3 COMB Hsys/H COMB 4000/KIT_COMB_4FZ000_2P4_5A_0G_0206_27.TDB",
+      "rows": 35,
+      "sha256": "4605c8f9a0284d526d7e6a330991d79a3d2866884c711396fdffa963a793e15b",
+      "truth": "PROVIDER_PROCESSED_DRUM_CURVATURE_CORRECTED"
+    },
+    {
+      "absolute_clock_present": false,
+      "channels": [
+        {
+          "description": "Lateral force",
+          "maximum": -925.0,
+          "minimum": -3962.0,
+          "name": "FYH",
+          "scale": 1.0,
+          "unit": "N"
+        },
+        {
+          "description": "Longitudinal force",
+          "maximum": 3166.0,
+          "minimum": -1341.0,
+          "name": "FXH",
+          "scale": 1.0,
+          "unit": "N"
+        },
+        {
+          "description": "vertical force",
+          "maximum": 4000.0,
+          "minimum": 4000.0,
+          "name": "FZH",
+          "scale": 1.0,
+          "unit": "N"
+        },
+        {
+          "description": "Overturning moment",
+          "maximum": -2.83,
+          "minimum": -11.76,
+          "name": "MXH",
+          "scale": 0.01,
+          "unit": "Nm"
+        },
+        {
+          "description": "Aligning moment",
+          "maximum": 0.17,
+          "minimum": -0.62,
+          "name": "MZH",
+          "scale": 0.01,
+          "unit": "Nm"
+        },
+        {
+          "description": "longitudinal slip",
+          "maximum": 36.0,
+          "minimum": -3.0,
+          "name": "LONGSLIP",
+          "scale": 0.01,
+          "unit": "%"
+        },
+        {
+          "description": "Slip angle",
+          "maximum": 5.5600000000000005,
+          "minimum": 5.5600000000000005,
+          "name": "SLIPANGL",
+          "scale": 0.01,
+          "unit": "deg"
+        },
+        {
+          "description": "Wheel rotation speed",
+          "maximum": 92.92,
+          "minimum": 69.39,
+          "name": "WHROTSPD",
+          "scale": 0.01,
+          "unit": "rad/s"
+        },
+        {
+          "description": "Trajectory velocity",
+          "maximum": 80.35000000000001,
+          "minimum": 78.64,
+          "name": "TRAJVELW",
+          "scale": 0.01,
+          "unit": "m/s"
+        },
+        {
+          "description": "Inclination angle",
+          "maximum": 0.44,
+          "minimum": 0.18,
+          "name": "INCLANGL",
+          "scale": 0.01,
+          "unit": "deg"
+        },
+        {
+          "description": "dist. GROUND-WHEEL centre",
+          "maximum": 299.7,
+          "minimum": 299.5,
+          "name": "DSTGRWHC",
+          "scale": 0.1,
+          "unit": "mm"
+        }
+      ],
+      "coordinate_frame": "H",
+      "domain": "physical_vehicle_testbench",
+      "dynamic_temperature_present": false,
+      "lap_clock_present": false,
+      "measurement_lineage": "KIT_COMB_4FZ000_2P4_5A_0G_0206_28.TDA",
+      "path": "Tire properties/KIT_PLOT_DATA/TDX H/Tydex - 3 COMB Hsys/H COMB 4000/KIT_COMB_4FZ000_2P4_5A_0G_0206_28.TDA",
+      "rows": 35,
+      "sha256": "b41688bd9db024609bc4721efd0af2b88a6cb45d883471d5a2f8b2f699c36140",
+      "truth": "PROVIDER_PROCESSED_DRUM_CURVATURE_CORRECTED"
+    },
+    {
+      "absolute_clock_present": false,
+      "channels": [
+        {
+          "description": "Lateral force",
+          "maximum": -1373.0,
+          "minimum": -2109.0,
+          "name": "FYH",
+          "scale": 1.0,
+          "unit": "N"
+        },
+        {
+          "description": "Longitudinal force",
+          "maximum": 466.0,
+          "minimum": -6066.0,
+          "name": "FXH",
+          "scale": 1.0,
+          "unit": "N"
+        },
+        {
+          "description": "vertical force",
+          "maximum": 6000.0,
+          "minimum": 6000.0,
+          "name": "FZH",
+          "scale": 1.0,
+          "unit": "N"
+        },
+        {
+          "description": "Overturning moment",
+          "maximum": -4.1,
+          "minimum": -6.0600000000000005,
+          "name": "MXH",
+          "scale": 0.01,
+          "unit": "Nm"
+        },
+        {
+          "description": "Aligning moment",
+          "maximum": 0.81,
+          "minimum": 0.22,
+          "name": "MZH",
+          "scale": 0.01,
+          "unit": "Nm"
+        },
+        {
+          "description": "longitudinal slip",
+          "maximum": 0.5,
+          "minimum": -10.0,
+          "name": "LONGSLIP",
+          "scale": 0.01,
+          "unit": "%"
+        },
+        {
+          "description": "Slip angle",
+          "maximum": 1.08,
+          "minimum": 1.08,
+          "name": "SLIPANGL",
+          "scale": 0.01,
+          "unit": "deg"
+        },
+        {
+          "description": "Wheel rotation speed",
+          "maximum": 71.63,
+          "minimum": 63.120000000000005,
+          "name": "WHROTSPD",
+          "scale": 0.01,
+          "unit": "rad/s"
+        },
+        {
+          "description": "Trajectory velocity",
+          "maximum": 80.14,
+          "minimum": 78.37,
+          "name": "TRAJVELW",
+          "scale": 0.01,
+          "unit": "m/s"
+        },
+        {
+          "description": "Inclination angle",
+          "maximum": 0.74,
+          "minimum": 0.55,
+          "name": "INCLANGL",
+          "scale": 0.01,
+          "unit": "deg"
+        },
+        {
+          "description": "dist. GROUND-WHEEL centre",
+          "maximum": 293.1,
+          "minimum": 292.90000000000003,
+          "name": "DSTGRWHC",
+          "scale": 0.1,
+          "unit": "mm"
+        }
+      ],
+      "coordinate_frame": "H",
+      "domain": "physical_vehicle_testbench",
+      "dynamic_temperature_present": false,
+      "lap_clock_present": false,
+      "measurement_lineage": "KIT_COMB_6FZ000_2P4_1A_0G_0206_21.TDB",
+      "path": "Tire properties/KIT_PLOT_DATA/TDX H/Tydex - 3 COMB Hsys/H COMB 6000/KIT_COMB_6FZ000_2P4_1A_0G_0206_21.TDB",
+      "rows": 14,
+      "sha256": "54e67b953d0e5c4bbfe2893f65bacb2250c3d050323d89fb5119af2173b0980d",
+      "truth": "PROVIDER_PROCESSED_DRUM_CURVATURE_CORRECTED"
+    },
+    {
+      "absolute_clock_present": false,
+      "channels": [
+        {
+          "description": "Lateral force",
+          "maximum": -841.0,
+          "minimum": -2133.0,
+          "name": "FYH",
+          "scale": 1.0,
+          "unit": "N"
+        },
+        {
+          "description": "Longitudinal force",
+          "maximum": 5557.0,
+          "minimum": -2032.0,
+          "name": "FXH",
+          "scale": 1.0,
+          "unit": "N"
+        },
+        {
+          "description": "vertical force",
+          "maximum": 6000.0,
+          "minimum": 6000.0,
+          "name": "FZH",
+          "scale": 1.0,
+          "unit": "N"
+        },
+        {
+          "description": "Overturning moment",
+          "maximum": -2.32,
+          "minimum": -6.22,
+          "name": "MXH",
+          "scale": 0.01,
+          "unit": "Nm"
+        },
+        {
+          "description": "Aligning moment",
+          "maximum": 0.8300000000000001,
+          "minimum": -0.27,
+          "name": "MZH",
+          "scale": 0.01,
+          "unit": "Nm"
+        },
+        {
+          "description": "longitudinal slip",
+          "maximum": 14.0,
+          "minimum": -1.25,
+          "name": "LONGSLIP",
+          "scale": 0.01,
+          "unit": "%"
+        },
+        {
+          "description": "Slip angle",
+          "maximum": 1.08,
+          "minimum": 1.08,
+          "name": "SLIPANGL",
+          "scale": 0.01,
+          "unit": "deg"
+        },
+        {
+          "description": "Wheel rotation speed",
+          "maximum": 77.71000000000001,
+          "minimum": 70.55,
+          "name": "WHROTSPD",
+          "scale": 0.01,
+          "unit": "rad/s"
+        },
+        {
+          "description": "Trajectory velocity",
+          "maximum": 80.27,
+          "minimum": 76.75,
+          "name": "TRAJVELW",
+          "scale": 0.01,
+          "unit": "m/s"
+        },
+        {
+          "description": "Inclination angle",
+          "maximum": 0.88,
+          "minimum": 0.45,
+          "name": "INCLANGL",
+          "scale": 0.01,
+          "unit": "deg"
+        },
+        {
+          "description": "dist. GROUND-WHEEL centre",
+          "maximum": 293.1,
+          "minimum": 292.8,
+          "name": "DSTGRWHC",
+          "scale": 0.1,
+          "unit": "mm"
+        }
+      ],
+      "coordinate_frame": "H",
+      "domain": "physical_vehicle_testbench",
+      "dynamic_temperature_present": false,
+      "lap_clock_present": false,
+      "measurement_lineage": "KIT_COMB_6FZ000_2P4_1A_0G_0206_22.TDA",
+      "path": "Tire properties/KIT_PLOT_DATA/TDX H/Tydex - 3 COMB Hsys/H COMB 6000/KIT_COMB_6FZ000_2P4_1A_0G_0206_22.TDA",
+      "rows": 19,
+      "sha256": "ef305b1d13c8daef8b63db887b6a4ade40a3207ac12df5b98b8e3a300a6aebda",
+      "truth": "PROVIDER_PROCESSED_DRUM_CURVATURE_CORRECTED"
+    },
+    {
+      "absolute_clock_present": false,
+      "channels": [
+        {
+          "description": "Lateral force",
+          "maximum": -2821.0,
+          "minimum": -5413.0,
+          "name": "FYH",
+          "scale": 1.0,
+          "unit": "N"
+        },
+        {
+          "description": "Longitudinal force",
+          "maximum": 1349.0,
+          "minimum": -4692.0,
+          "name": "FXH",
+          "scale": 1.0,
+          "unit": "N"
+        },
+        {
+          "description": "vertical force",
+          "maximum": 6000.0,
+          "minimum": 6000.0,
+          "name": "FZH",
+          "scale": 1.0,
+          "unit": "N"
+        },
+        {
+          "description": "Overturning moment",
+          "maximum": -8.44,
+          "minimum": -15.9,
+          "name": "MXH",
+          "scale": 0.01,
+          "unit": "Nm"
+        },
+        {
+          "description": "Aligning moment",
+          "maximum": 0.52,
+          "minimum": 0.01,
+          "name": "MZH",
+          "scale": 0.01,
+          "unit": "Nm"
+        },
+        {
+          "description": "longitudinal slip",
+          "maximum": 2.0,
+          "minimum": -16.0,
+          "name": "LONGSLIP",
+          "scale": 0.01,
+          "unit": "%"
+        },
+        {
+          "description": "Slip angle",
+          "maximum": 5.18,
+          "minimum": 5.18,
+          "name": "SLIPANGL",
+          "scale": 0.01,
+          "unit": "deg"
+        },
+        {
+          "description": "Wheel rotation speed",
+          "maximum": 72.03,
+          "minimum": 59.27,
+          "name": "WHROTSPD",
+          "scale": 0.01,
+          "unit": "rad/s"
+        },
+        {
+          "description": "Trajectory velocity",
+          "maximum": 79.75,
+          "minimum": 78.83,
+          "name": "TRAJVELW",
+          "scale": 0.01,
+          "unit": "m/s"
+        },
+        {
+          "description": "Inclination angle",
+          "maximum": 0.6900000000000001,
+          "minimum": 0.48,
+          "name": "INCLANGL",
+          "scale": 0.01,
+          "unit": "deg"
+        },
+        {
+          "description": "dist. GROUND-WHEEL centre",
+          "maximum": 291.0,
+          "minimum": 290.90000000000003,
+          "name": "DSTGRWHC",
+          "scale": 0.1,
+          "unit": "mm"
+        }
+      ],
+      "coordinate_frame": "H",
+      "domain": "physical_vehicle_testbench",
+      "dynamic_temperature_present": false,
+      "lap_clock_present": false,
+      "measurement_lineage": "KIT_COMB_6FZ000_2P4_5A_0G_0206_23.TDB",
+      "path": "Tire properties/KIT_PLOT_DATA/TDX H/Tydex - 3 COMB Hsys/H COMB 6000/KIT_COMB_6FZ000_2P4_5A_0G_0206_23.TDB",
+      "rows": 22,
+      "sha256": "4d83de26cb921c6ee63fe4b286d1c9db5717477886443b649baad264d9e25f3b",
+      "truth": "PROVIDER_PROCESSED_DRUM_CURVATURE_CORRECTED"
+    },
+    {
+      "absolute_clock_present": false,
+      "channels": [
+        {
+          "description": "Lateral force",
+          "maximum": -1815.0,
+          "minimum": -5427.0,
+          "name": "FYH",
+          "scale": 1.0,
+          "unit": "N"
+        },
+        {
+          "description": "Longitudinal force",
+          "maximum": 4296.0,
+          "minimum": -1534.0,
+          "name": "FXH",
+          "scale": 1.0,
+          "unit": "N"
+        },
+        {
+          "description": "vertical force",
+          "maximum": 6000.0,
+          "minimum": 6000.0,
+          "name": "FZH",
+          "scale": 1.0,
+          "unit": "N"
+        },
+        {
+          "description": "Overturning moment",
+          "maximum": -5.43,
+          "minimum": -16.12,
+          "name": "MXH",
+          "scale": 0.01,
+          "unit": "Nm"
+        },
+        {
+          "description": "Aligning moment",
+          "maximum": 0.46,
+          "minimum": -0.6,
+          "name": "MZH",
+          "scale": 0.01,
+          "unit": "Nm"
+        },
+        {
+          "description": "longitudinal slip",
+          "maximum": 22.0,
+          "minimum": -2.0,
+          "name": "LONGSLIP",
+          "scale": 0.01,
+          "unit": "%"
+        },
+        {
+          "description": "Slip angle",
+          "maximum": 5.18,
+          "minimum": 5.18,
+          "name": "SLIPANGL",
+          "scale": 0.01,
+          "unit": "deg"
+        },
+        {
+          "description": "Wheel rotation speed",
+          "maximum": 82.10000000000001,
+          "minimum": 68.14,
+          "name": "WHROTSPD",
+          "scale": 0.01,
+          "unit": "rad/s"
+        },
+        {
+          "description": "Trajectory velocity",
+          "maximum": 77.9,
+          "minimum": 75.82000000000001,
+          "name": "TRAJVELW",
+          "scale": 0.01,
+          "unit": "m/s"
+        },
+        {
+          "description": "Inclination angle",
+          "maximum": 0.77,
+          "minimum": 0.54,
+          "name": "INCLANGL",
+          "scale": 0.01,
+          "unit": "deg"
+        },
+        {
+          "description": "dist. GROUND-WHEEL centre",
+          "maximum": 290.90000000000003,
+          "minimum": 290.8,
+          "name": "DSTGRWHC",
+          "scale": 0.1,
+          "unit": "mm"
+        }
+      ],
+      "coordinate_frame": "H",
+      "domain": "physical_vehicle_testbench",
+      "dynamic_temperature_present": false,
+      "lap_clock_present": false,
+      "measurement_lineage": "KIT_COMB_6FZ000_2P4_5A_0G_0206_24.TDA",
+      "path": "Tire properties/KIT_PLOT_DATA/TDX H/Tydex - 3 COMB Hsys/H COMB 6000/KIT_COMB_6FZ000_2P4_5A_0G_0206_24.TDA",
+      "rows": 27,
+      "sha256": "97777181d627b168b32d977ff9efb205691deeff11ce93392f4bc55364987088",
+      "truth": "PROVIDER_PROCESSED_DRUM_CURVATURE_CORRECTED"
+    },
+    {
+      "absolute_clock_present": false,
+      "channels": [
+        {
+          "description": "Lateral force",
+          "maximum": 95.0,
+          "minimum": -2.0,
+          "name": "FYW",
+          "scale": 1.0,
+          "unit": "N"
+        },
+        {
+          "description": "Longitudinal force",
+          "maximum": 1443.0,
+          "minimum": -1026.0,
+          "name": "FXW",
+          "scale": 1.0,
+          "unit": "N"
+        },
+        {
+          "description": "vertical force",
+          "maximum": 1250.0,
+          "minimum": 1250.0,
+          "name": "FZW",
+          "scale": 1.0,
+          "unit": "N"
+        },
+        {
+          "description": "Overturning moment",
+          "maximum": -0.08,
+          "minimum": -0.26,
+          "name": "MXW",
+          "scale": 0.01,
+          "unit": "Nm"
+        },
+        {
+          "description": "Aligning moment",
+          "maximum": 2.96,
+          "minimum": -6.51,
+          "name": "MZW",
+          "scale": 0.01,
+          "unit": "Nm"
+        },
+        {
+          "description": "longitudinal slip",
+          "maximum": 52.0,
+          "minimum": -5.0,
+          "name": "LONGSLIP",
+          "scale": 0.01,
+          "unit": "%"
+        },
+        {
+          "description": "Slip angle",
+          "maximum": -0.02,
+          "minimum": -0.02,
+          "name": "SLIPANGL",
+          "scale": 0.01,
+          "unit": "deg"
+        },
+        {
+          "description": "Wheel rotation speed",
+          "maximum": 99.61,
+          "minimum": 66.97,
+          "name": "WHROTSPD",
+          "scale": 0.01,
+          "unit": "rad/s"
+        },
+        {
+          "description": "Trajectory velocity",
+          "maximum": 79.10000000000001,
+          "minimum": 78.74,
+          "name": "TRAJVELW",
+          "scale": 0.01,
+          "unit": "m/s"
+        },
+        {
+          "description": "Inclination angle",
+          "maximum": 0.6900000000000001,
+          "minimum": 0.13,
+          "name": "INCLANGL",
+          "scale": 0.01,
+          "unit": "deg"
+        },
+        {
+          "description": "dist. GROUND-WHEEL centre",
+          "maximum": 314.1,
+          "minimum": 313.70000000000005,
+          "name": "DSTGRWHC",
+          "scale": 0.1,
+          "unit": "mm"
+        }
+      ],
+      "coordinate_frame": "W",
+      "domain": "physical_vehicle_testbench",
+      "dynamic_temperature_present": false,
+      "lap_clock_present": false,
+      "measurement_lineage": "KIT_LONG_1FZ250_2P4_0A_0G_0206_10.TDA",
+      "path": "Tire properties/KIT_PLOT_DATA/TDX W/Tydex - 1 LONG Wsys/W LONG 1250/KIT_LONG_1FZ250_2P4_0A_0G_0206_10.TDA",
+      "rows": 45,
+      "sha256": "7f7ffd8ecfb1265c535a642cf28ebcdfc7c685b4160be8de68d73018d698d08f",
+      "truth": "PROVIDER_PROCESSED_DRUM_CURVATURE_CORRECTED"
+    },
+    {
+      "absolute_clock_present": false,
+      "channels": [
+        {
+          "description": "Lateral force",
+          "maximum": 62.0,
+          "minimum": 2.0,
+          "name": "FYW",
+          "scale": 1.0,
+          "unit": "N"
+        },
+        {
+          "description": "Longitudinal force",
+          "maximum": 972.0,
+          "minimum": -1453.0,
+          "name": "FXW",
+          "scale": 1.0,
+          "unit": "N"
+        },
+        {
+          "description": "vertical force",
+          "maximum": 1250.0,
+          "minimum": 1250.0,
+          "name": "FZW",
+          "scale": 1.0,
+          "unit": "N"
+        },
+        {
+          "description": "Overturning moment",
+          "maximum": -0.1,
+          "minimum": -0.22,
+          "name": "MXW",
+          "scale": 0.01,
+          "unit": "Nm"
+        },
+        {
+          "description": "Aligning moment",
+          "maximum": 4.8,
+          "minimum": 0.16,
+          "name": "MZW",
+          "scale": 0.01,
+          "unit": "Nm"
+        },
+        {
+          "description": "longitudinal slip",
+          "maximum": 4.0,
+          "minimum": -40.0,
+          "name": "LONGSLIP",
+          "scale": 0.01,
+          "unit": "%"
+        },
+        {
+          "description": "Slip angle",
+          "maximum": -0.02,
+          "minimum": -0.02,
+          "name": "SLIPANGL",
+          "scale": 0.01,
+          "unit": "deg"
+        },
+        {
+          "description": "Wheel rotation speed",
+          "maximum": 71.9,
+          "minimum": 46.75,
+          "name": "WHROTSPD",
+          "scale": 0.01,
+          "unit": "rad/s"
+        },
+        {
+          "description": "Trajectory velocity",
+          "maximum": 79.18,
+          "minimum": 78.73,
+          "name": "TRAJVELW",
+          "scale": 0.01,
+          "unit": "m/s"
+        },
+        {
+          "description": "Inclination angle",
+          "maximum": 0.75,
+          "minimum": 0.62,
+          "name": "INCLANGL",
+          "scale": 0.01,
+          "unit": "deg"
+        },
+        {
+          "description": "dist. GROUND-WHEEL centre",
+          "maximum": 313.70000000000005,
+          "minimum": 313.5,
+          "name": "DSTGRWHC",
+          "scale": 0.1,
+          "unit": "mm"
+        }
+      ],
+      "coordinate_frame": "W",
+      "domain": "physical_vehicle_testbench",
+      "dynamic_temperature_present": false,
+      "lap_clock_present": false,
+      "measurement_lineage": "KIT_LONG_1FZ250_2P4_0A_0G_0206_11.TDB",
+      "path": "Tire properties/KIT_PLOT_DATA/TDX W/Tydex - 1 LONG Wsys/W LONG 1250/KIT_LONG_1FZ250_2P4_0A_0G_0206_11.TDB",
+      "rows": 38,
+      "sha256": "eff6b1dda747ad596e5efbe9d53558afb7800a0d35bafda0d8a00c26b12ba487",
+      "truth": "PROVIDER_PROCESSED_DRUM_CURVATURE_CORRECTED"
+    },
+    {
+      "absolute_clock_present": false,
+      "channels": [
+        {
+          "description": "Lateral force",
+          "maximum": 98.0,
+          "minimum": -26.0,
+          "name": "FYW",
+          "scale": 1.0,
+          "unit": "N"
+        },
+        {
+          "description": "Longitudinal force",
+          "maximum": 1440.0,
+          "minimum": -1086.0,
+          "name": "FXW",
+          "scale": 1.0,
+          "unit": "N"
+        },
+        {
+          "description": "vertical force",
+          "maximum": 1250.0,
+          "minimum": 1250.0,
+          "name": "FZW",
+          "scale": 1.0,
+          "unit": "N"
+        },
+        {
+          "description": "Overturning moment",
+          "maximum": 0.0,
+          "minimum": -0.29,
+          "name": "MXW",
+          "scale": 0.01,
+          "unit": "Nm"
+        },
+        {
+          "description": "Aligning moment",
+          "maximum": 8.82,
+          "minimum": -2.62,
+          "name": "MZW",
+          "scale": 0.01,
+          "unit": "Nm"
+        },
+        {
+          "description": "longitudinal slip",
+          "maximum": 52.0,
+          "minimum": -6.0,
+          "name": "LONGSLIP",
+          "scale": 0.01,
+          "unit": "%"
+        },
+        {
+          "description": "Slip angle",
+          "maximum": -0.02,
+          "minimum": -0.02,
+          "name": "SLIPANGL",
+          "scale": 0.01,
+          "unit": "deg"
+        },
+        {
+          "description": "Wheel rotation speed",
+          "maximum": 99.76,
+          "minimum": 67.33,
+          "name": "WHROTSPD",
+          "scale": 0.01,
+          "unit": "rad/s"
+        },
+        {
+          "description": "Trajectory velocity",
+          "maximum": 79.86,
+          "minimum": 78.84,
+          "name": "TRAJVELW",
+          "scale": 0.01,
+          "unit": "m/s"
+        },
+        {
+          "description": "Inclination angle",
+          "maximum": 0.6,
+          "minimum": 0.07,
+          "name": "INCLANGL",
+          "scale": 0.01,
+          "unit": "deg"
+        },
+        {
+          "description": "dist. GROUND-WHEEL centre",
+          "maximum": 314.0,
+          "minimum": 313.70000000000005,
+          "name": "DSTGRWHC",
+          "scale": 0.1,
+          "unit": "mm"
+        }
+      ],
+      "coordinate_frame": "W",
+      "domain": "physical_vehicle_testbench",
+      "dynamic_temperature_present": false,
+      "lap_clock_present": false,
+      "measurement_lineage": "KIT_LONG_1FZ250_2P4_0A_0G_0206_12.TDA",
+      "path": "Tire properties/KIT_PLOT_DATA/TDX W/Tydex - 1 LONG Wsys/W LONG 1250/KIT_LONG_1FZ250_2P4_0A_0G_0206_12.TDA",
+      "rows": 46,
+      "sha256": "01c6b6b2b62f6f011b0a1a78c5dccde6eea22d9e2ce4b30f66288de69ed77d7d",
+      "truth": "PROVIDER_PROCESSED_DRUM_CURVATURE_CORRECTED"
+    },
+    {
+      "absolute_clock_present": false,
+      "channels": [
+        {
+          "description": "Lateral force",
+          "maximum": 88.0,
+          "minimum": 22.0,
+          "name": "FYW",
+          "scale": 1.0,
+          "unit": "N"
+        },
+        {
+          "description": "Longitudinal force",
+          "maximum": 1096.0,
+          "minimum": -1399.0,
+          "name": "FXW",
+          "scale": 1.0,
+          "unit": "N"
+        },
+        {
+          "description": "vertical force",
+          "maximum": 1250.0,
+          "minimum": 1250.0,
+          "name": "FZW",
+          "scale": 1.0,
+          "unit": "N"
+        },
+        {
+          "description": "Overturning moment",
+          "maximum": -0.17,
+          "minimum": -0.32,
+          "name": "MXW",
+          "scale": 0.01,
+          "unit": "Nm"
+        },
+        {
+          "description": "Aligning moment",
+          "maximum": 6.16,
+          "minimum": -0.92,
+          "name": "MZW",
+          "scale": 0.01,
+          "unit": "Nm"
+        },
+        {
+          "description": "longitudinal slip",
+          "maximum": 6.0,
+          "minimum": -40.0,
+          "name": "LONGSLIP",
+          "scale": 0.01,
+          "unit": "%"
+        },
+        {
+          "description": "Slip angle",
+          "maximum": -0.02,
+          "minimum": -0.02,
+          "name": "SLIPANGL",
+          "scale": 0.01,
+          "unit": "deg"
+        },
+        {
+          "description": "Wheel rotation speed",
+          "maximum": 72.96000000000001,
+          "minimum": 46.92,
+          "name": "WHROTSPD",
+          "scale": 0.01,
+          "unit": "rad/s"
+        },
+        {
+          "description": "Trajectory velocity",
+          "maximum": 79.31,
+          "minimum": 78.76,
+          "name": "TRAJVELW",
+          "scale": 0.01,
+          "unit": "m/s"
+        },
+        {
+          "description": "Inclination angle",
+          "maximum": 0.68,
+          "minimum": 0.54,
+          "name": "INCLANGL",
+          "scale": 0.01,
+          "unit": "deg"
+        },
+        {
+          "description": "dist. GROUND-WHEEL centre",
+          "maximum": 313.8,
+          "minimum": 313.70000000000005,
+          "name": "DSTGRWHC",
+          "scale": 0.1,
+          "unit": "mm"
+        }
+      ],
+      "coordinate_frame": "W",
+      "domain": "physical_vehicle_testbench",
+      "dynamic_temperature_present": false,
+      "lap_clock_present": false,
+      "measurement_lineage": "KIT_LONG_1FZ250_2P4_0A_0G_0206_9.TDB",
+      "path": "Tire properties/KIT_PLOT_DATA/TDX W/Tydex - 1 LONG Wsys/W LONG 1250/KIT_LONG_1FZ250_2P4_0A_0G_0206_9.TDB",
+      "rows": 40,
+      "sha256": "695dbfe9a39adce76699af742a370d6225079a1f328ca06718d2c0924469edaa",
+      "truth": "PROVIDER_PROCESSED_DRUM_CURVATURE_CORRECTED"
+    },
+    {
+      "absolute_clock_present": false,
+      "channels": [
+        {
+          "description": "Lateral force",
+          "maximum": -8.0,
+          "minimum": -159.0,
+          "name": "FYW",
+          "scale": 1.0,
+          "unit": "N"
+        },
+        {
+          "description": "Longitudinal force",
+          "maximum": 1561.0,
+          "minimum": -4388.0,
+          "name": "FXW",
+          "scale": 1.0,
+          "unit": "N"
+        },
+        {
+          "description": "vertical force",
+          "maximum": 4000.0,
+          "minimum": 4000.0,
+          "name": "FZW",
+          "scale": 1.0,
+          "unit": "N"
+        },
+        {
+          "description": "Overturning moment",
+          "maximum": -0.17,
+          "minimum": -0.32,
+          "name": "MXW",
+          "scale": 0.01,
+          "unit": "Nm"
+        },
+        {
+          "description": "Aligning moment",
+          "maximum": 8.290000000000001,
+          "minimum": -1.31,
+          "name": "MZW",
+          "scale": 0.01,
+          "unit": "Nm"
+        },
+        {
+          "description": "longitudinal slip",
+          "maximum": 1.1300000000000001,
+          "minimum": -26.0,
+          "name": "LONGSLIP",
+          "scale": 0.01,
+          "unit": "%"
+        },
+        {
+          "description": "Slip angle",
+          "maximum": -0.03,
+          "minimum": -0.03,
+          "name": "SLIPANGL",
+          "scale": 0.01,
+          "unit": "deg"
+        },
+        {
+          "description": "Wheel rotation speed",
+          "maximum": 71.41,
+          "minimum": 53.19,
+          "name": "WHROTSPD",
+          "scale": 0.01,
+          "unit": "rad/s"
+        },
+        {
+          "description": "Trajectory velocity",
+          "maximum": 79.45,
+          "minimum": 78.32000000000001,
+          "name": "TRAJVELW",
+          "scale": 0.01,
+          "unit": "m/s"
+        },
+        {
+          "description": "Inclination angle",
+          "maximum": 0.51,
+          "minimum": 0.35000000000000003,
+          "name": "INCLANGL",
+          "scale": 0.01,
+          "unit": "deg"
+        },
+        {
+          "description": "dist. GROUND-WHEEL centre",
+          "maximum": 301.8,
+          "minimum": 301.7,
+          "name": "DSTGRWHC",
+          "scale": 0.1,
+          "unit": "mm"
+        }
+      ],
+      "coordinate_frame": "W",
+      "domain": "physical_vehicle_testbench",
+      "dynamic_temperature_present": false,
+      "lap_clock_present": false,
+      "measurement_lineage": "KIT_LONG_4FZ000_2P4_0A_0G_0206_5.TDB",
+      "path": "Tire properties/KIT_PLOT_DATA/TDX W/Tydex - 1 LONG Wsys/W LONG 4000/KIT_LONG_4FZ000_2P4_0A_0G_0206_5.TDB",
+      "rows": 28,
+      "sha256": "1696049f77699673f1652d0dfd8246cafffbab9fe439d67d346a7a89be200895",
+      "truth": "PROVIDER_PROCESSED_DRUM_CURVATURE_CORRECTED"
+    },
+    {
+      "absolute_clock_present": false,
+      "channels": [
+        {
+          "description": "Lateral force",
+          "maximum": 152.0,
+          "minimum": -144.0,
+          "name": "FYW",
+          "scale": 1.0,
+          "unit": "N"
+        },
+        {
+          "description": "Longitudinal force",
+          "maximum": 4362.0,
+          "minimum": -2030.0,
+          "name": "FXW",
+          "scale": 1.0,
+          "unit": "N"
+        },
+        {
+          "description": "vertical force",
+          "maximum": 4000.0,
+          "minimum": 4000.0,
+          "name": "FZW",
+          "scale": 1.0,
+          "unit": "N"
+        },
+        {
+          "description": "Overturning moment",
+          "maximum": -0.14,
+          "minimum": -0.49,
+          "name": "MXW",
+          "scale": 0.01,
+          "unit": "Nm"
+        },
+        {
+          "description": "Aligning moment",
+          "maximum": 10.83,
+          "minimum": -7.48,
+          "name": "MZW",
+          "scale": 0.01,
+          "unit": "Nm"
+        },
+        {
+          "description": "longitudinal slip",
+          "maximum": 34.0,
+          "minimum": -2.0,
+          "name": "LONGSLIP",
+          "scale": 0.01,
+          "unit": "%"
+        },
+        {
+          "description": "Slip angle",
+          "maximum": -0.02,
+          "minimum": -0.02,
+          "name": "SLIPANGL",
+          "scale": 0.01,
+          "unit": "deg"
+        },
+        {
+          "description": "Wheel rotation speed",
+          "maximum": 90.12,
+          "minimum": 69.91,
+          "name": "WHROTSPD",
+          "scale": 0.01,
+          "unit": "rad/s"
+        },
+        {
+          "description": "Trajectory velocity",
+          "maximum": 79.97,
+          "minimum": 77.04,
+          "name": "TRAJVELW",
+          "scale": 0.01,
+          "unit": "m/s"
+        },
+        {
+          "description": "Inclination angle",
+          "maximum": 0.72,
+          "minimum": 0.33,
+          "name": "INCLANGL",
+          "scale": 0.01,
+          "unit": "deg"
+        },
+        {
+          "description": "dist. GROUND-WHEEL centre",
+          "maximum": 301.8,
+          "minimum": 301.5,
+          "name": "DSTGRWHC",
+          "scale": 0.1,
+          "unit": "mm"
+        }
+      ],
+      "coordinate_frame": "W",
+      "domain": "physical_vehicle_testbench",
+      "dynamic_temperature_present": false,
+      "lap_clock_present": false,
+      "measurement_lineage": "KIT_LONG_4FZ000_2P4_0A_0G_0206_6.TDA",
+      "path": "Tire properties/KIT_PLOT_DATA/TDX W/Tydex - 1 LONG Wsys/W LONG 4000/KIT_LONG_4FZ000_2P4_0A_0G_0206_6.TDA",
+      "rows": 33,
+      "sha256": "006a42846964ab9cf7b5b4cf7bfba22124d0481193ca3ce2b82c3e8442f65ef4",
+      "truth": "PROVIDER_PROCESSED_DRUM_CURVATURE_CORRECTED"
+    },
+    {
+      "absolute_clock_present": false,
+      "channels": [
+        {
+          "description": "Lateral force",
+          "maximum": -12.0,
+          "minimum": -144.0,
+          "name": "FYW",
+          "scale": 1.0,
+          "unit": "N"
+        },
+        {
+          "description": "Longitudinal force",
+          "maximum": 1814.0,
+          "minimum": -4360.0,
+          "name": "FXW",
+          "scale": 1.0,
+          "unit": "N"
+        },
+        {
+          "description": "vertical force",
+          "maximum": 4000.0,
+          "minimum": 4000.0,
+          "name": "FZW",
+          "scale": 1.0,
+          "unit": "N"
+        },
+        {
+          "description": "Overturning moment",
+          "maximum": -0.14,
+          "minimum": -0.41000000000000003,
+          "name": "MXW",
+          "scale": 0.01,
+          "unit": "Nm"
+        },
+        {
+          "description": "Aligning moment",
+          "maximum": 11.72,
+          "minimum": -0.92,
+          "name": "MZW",
+          "scale": 0.01,
+          "unit": "Nm"
+        },
+        {
+          "description": "longitudinal slip",
+          "maximum": 1.1300000000000001,
+          "minimum": -28.0,
+          "name": "LONGSLIP",
+          "scale": 0.01,
+          "unit": "%"
+        },
+        {
+          "description": "Slip angle",
+          "maximum": -0.04,
+          "minimum": -0.04,
+          "name": "SLIPANGL",
+          "scale": 0.01,
+          "unit": "deg"
+        },
+        {
+          "description": "Wheel rotation speed",
+          "maximum": 71.03,
+          "minimum": 51.92,
+          "name": "WHROTSPD",
+          "scale": 0.01,
+          "unit": "rad/s"
+        },
+        {
+          "description": "Trajectory velocity",
+          "maximum": 79.43,
+          "minimum": 77.93,
+          "name": "TRAJVELW",
+          "scale": 0.01,
+          "unit": "m/s"
+        },
+        {
+          "description": "Inclination angle",
+          "maximum": 0.6900000000000001,
+          "minimum": 0.38,
+          "name": "INCLANGL",
+          "scale": 0.01,
+          "unit": "deg"
+        },
+        {
+          "description": "dist. GROUND-WHEEL centre",
+          "maximum": 301.7,
+          "minimum": 301.5,
+          "name": "DSTGRWHC",
+          "scale": 0.1,
+          "unit": "mm"
+        }
+      ],
+      "coordinate_frame": "W",
+      "domain": "physical_vehicle_testbench",
+      "dynamic_temperature_present": false,
+      "lap_clock_present": false,
+      "measurement_lineage": "KIT_LONG_4FZ000_2P4_0A_0G_0206_7.TDB",
+      "path": "Tire properties/KIT_PLOT_DATA/TDX W/Tydex - 1 LONG Wsys/W LONG 4000/KIT_LONG_4FZ000_2P4_0A_0G_0206_7.TDB",
+      "rows": 29,
+      "sha256": "3409f8a9f3b5eac2a3aeed9d8d2a17c60e3eda3a9c2b0a8a2c95e65dccc60779",
+      "truth": "PROVIDER_PROCESSED_DRUM_CURVATURE_CORRECTED"
+    },
+    {
+      "absolute_clock_present": false,
+      "channels": [
+        {
+          "description": "Lateral force",
+          "maximum": 104.0,
+          "minimum": -167.0,
+          "name": "FYW",
+          "scale": 1.0,
+          "unit": "N"
+        },
+        {
+          "description": "Longitudinal force",
+          "maximum": 4386.0,
+          "minimum": -1952.0,
+          "name": "FXW",
+          "scale": 1.0,
+          "unit": "N"
+        },
+        {
+          "description": "vertical force",
+          "maximum": 4000.0,
+          "minimum": 4000.0,
+          "name": "FZW",
+          "scale": 1.0,
+          "unit": "N"
+        },
+        {
+          "description": "Overturning moment",
+          "maximum": -0.12,
+          "minimum": -0.29,
+          "name": "MXW",
+          "scale": 0.01,
+          "unit": "Nm"
+        },
+        {
+          "description": "Aligning moment",
+          "maximum": 11.46,
+          "minimum": -8.5,
+          "name": "MZW",
+          "scale": 0.01,
+          "unit": "Nm"
+        },
+        {
+          "description": "longitudinal slip",
+          "maximum": 32.0,
+          "minimum": -2.0,
+          "name": "LONGSLIP",
+          "scale": 0.01,
+          "unit": "%"
+        },
+        {
+          "description": "Slip angle",
+          "maximum": -0.02,
+          "minimum": -0.02,
+          "name": "SLIPANGL",
+          "scale": 0.01,
+          "unit": "deg"
+        },
+        {
+          "description": "Wheel rotation speed",
+          "maximum": 87.25,
+          "minimum": 69.19,
+          "name": "WHROTSPD",
+          "scale": 0.01,
+          "unit": "rad/s"
+        },
+        {
+          "description": "Trajectory velocity",
+          "maximum": 78.96000000000001,
+          "minimum": 76.42,
+          "name": "TRAJVELW",
+          "scale": 0.01,
+          "unit": "m/s"
+        },
+        {
+          "description": "Inclination angle",
+          "maximum": 0.56,
+          "minimum": 0.17,
+          "name": "INCLANGL",
+          "scale": 0.01,
+          "unit": "deg"
+        },
+        {
+          "description": "dist. GROUND-WHEEL centre",
+          "maximum": 301.6,
+          "minimum": 301.40000000000003,
+          "name": "DSTGRWHC",
+          "scale": 0.1,
+          "unit": "mm"
+        }
+      ],
+      "coordinate_frame": "W",
+      "domain": "physical_vehicle_testbench",
+      "dynamic_temperature_present": false,
+      "lap_clock_present": false,
+      "measurement_lineage": "KIT_LONG_4FZ000_2P4_0A_0G_0206_8.TDA",
+      "path": "Tire properties/KIT_PLOT_DATA/TDX W/Tydex - 1 LONG Wsys/W LONG 4000/KIT_LONG_4FZ000_2P4_0A_0G_0206_8.TDA",
+      "rows": 32,
+      "sha256": "38765a18efbb72dc00db718f6dc7efa608876a13c1fa93a5644f8811f1908e6d",
+      "truth": "PROVIDER_PROCESSED_DRUM_CURVATURE_CORRECTED"
+    },
+    {
+      "absolute_clock_present": false,
+      "channels": [
+        {
+          "description": "Lateral force",
+          "maximum": -17.0,
+          "minimum": -327.0,
+          "name": "FYW",
+          "scale": 1.0,
+          "unit": "N"
+        },
+        {
+          "description": "Longitudinal force",
+          "maximum": 1332.0,
+          "minimum": -6464.0,
+          "name": "FXW",
+          "scale": 1.0,
+          "unit": "N"
+        },
+        {
+          "description": "vertical force",
+          "maximum": 6000.0,
+          "minimum": 6000.0,
+          "name": "FZW",
+          "scale": 1.0,
+          "unit": "N"
+        },
+        {
+          "description": "Overturning moment",
+          "maximum": 0.09,
+          "minimum": -0.29,
+          "name": "MXW",
+          "scale": 0.01,
+          "unit": "Nm"
+        },
+        {
+          "description": "Aligning moment",
+          "maximum": 20.26,
+          "minimum": 4.43,
+          "name": "MZW",
+          "scale": 0.01,
+          "unit": "Nm"
+        },
+        {
+          "description": "longitudinal slip",
+          "maximum": 0.5,
+          "minimum": -14.0,
+          "name": "LONGSLIP",
+          "scale": 0.01,
+          "unit": "%"
+        },
+        {
+          "description": "Slip angle",
+          "maximum": -0.02,
+          "minimum": -0.02,
+          "name": "SLIPANGL",
+          "scale": 0.01,
+          "unit": "deg"
+        },
+        {
+          "description": "Wheel rotation speed",
+          "maximum": 72.01,
+          "minimum": 60.78,
+          "name": "WHROTSPD",
+          "scale": 0.01,
+          "unit": "rad/s"
+        },
+        {
+          "description": "Trajectory velocity",
+          "maximum": 80.45,
+          "minimum": 78.5,
+          "name": "TRAJVELW",
+          "scale": 0.01,
+          "unit": "m/s"
+        },
+        {
+          "description": "Inclination angle",
+          "maximum": 0.14,
+          "minimum": 0.0,
+          "name": "INCLANGL",
+          "scale": 0.01,
+          "unit": "deg"
+        },
+        {
+          "description": "dist. GROUND-WHEEL centre",
+          "maximum": 294.2,
+          "minimum": 294.1,
+          "name": "DSTGRWHC",
+          "scale": 0.1,
+          "unit": "mm"
+        }
+      ],
+      "coordinate_frame": "W",
+      "domain": "physical_vehicle_testbench",
+      "dynamic_temperature_present": false,
+      "lap_clock_present": false,
+      "measurement_lineage": "KIT_LONG_6FZ000_2P4_0A_0G_0206_1.TDB",
+      "path": "Tire properties/KIT_PLOT_DATA/TDX W/Tydex - 1 LONG Wsys/W LONG 6000/KIT_LONG_6FZ000_2P4_0A_0G_0206_1.TDB",
+      "rows": 18,
+      "sha256": "d5478e60086156e53d2c5e0c60bc0ff63dc0e35f9a7a283817dec2425adb0368",
+      "truth": "PROVIDER_PROCESSED_DRUM_CURVATURE_CORRECTED"
+    },
+    {
+      "absolute_clock_present": false,
+      "channels": [
+        {
+          "description": "Lateral force",
+          "maximum": 220.0,
+          "minimum": -213.0,
+          "name": "FYW",
+          "scale": 1.0,
+          "unit": "N"
+        },
+        {
+          "description": "Longitudinal force",
+          "maximum": 6330.0,
+          "minimum": -1613.0,
+          "name": "FXW",
+          "scale": 1.0,
+          "unit": "N"
+        },
+        {
+          "description": "vertical force",
+          "maximum": 6000.0,
+          "minimum": 6000.0,
+          "name": "FZW",
+          "scale": 1.0,
+          "unit": "N"
+        },
+        {
+          "description": "Overturning moment",
+          "maximum": -0.12,
+          "minimum": -0.33,
+          "name": "MXW",
+          "scale": 0.01,
+          "unit": "Nm"
+        },
+        {
+          "description": "Aligning moment",
+          "maximum": 17.47,
+          "minimum": -0.4,
+          "name": "MZW",
+          "scale": 0.01,
+          "unit": "Nm"
+        },
+        {
+          "description": "longitudinal slip",
+          "maximum": 16.0,
+          "minimum": -0.5,
+          "name": "LONGSLIP",
+          "scale": 0.01,
+          "unit": "%"
+        },
+        {
+          "description": "Slip angle",
+          "maximum": -0.02,
+          "minimum": -0.02,
+          "name": "SLIPANGL",
+          "scale": 0.01,
+          "unit": "deg"
+        },
+        {
+          "description": "Wheel rotation speed",
+          "maximum": 78.3,
+          "minimum": 70.7,
+          "name": "WHROTSPD",
+          "scale": 0.01,
+          "unit": "rad/s"
+        },
+        {
+          "description": "Trajectory velocity",
+          "maximum": 80.08,
+          "minimum": 75.95,
+          "name": "TRAJVELW",
+          "scale": 0.01,
+          "unit": "m/s"
+        },
+        {
+          "description": "Inclination angle",
+          "maximum": 0.05,
+          "minimum": -0.44,
+          "name": "INCLANGL",
+          "scale": 0.01,
+          "unit": "deg"
+        },
+        {
+          "description": "dist. GROUND-WHEEL centre",
+          "maximum": 294.3,
+          "minimum": 293.90000000000003,
+          "name": "DSTGRWHC",
+          "scale": 0.1,
+          "unit": "mm"
+        }
+      ],
+      "coordinate_frame": "W",
+      "domain": "physical_vehicle_testbench",
+      "dynamic_temperature_present": false,
+      "lap_clock_present": false,
+      "measurement_lineage": "KIT_LONG_6FZ000_2P4_0A_0G_0206_2.TDA",
+      "path": "Tire properties/KIT_PLOT_DATA/TDX W/Tydex - 1 LONG Wsys/W LONG 6000/KIT_LONG_6FZ000_2P4_0A_0G_0206_2.TDA",
+      "rows": 19,
+      "sha256": "7078c4fe4e2cd7652770cfd5d9df43d29e7644c02c1e6a1dd9b39d670578cb5c",
+      "truth": "PROVIDER_PROCESSED_DRUM_CURVATURE_CORRECTED"
+    },
+    {
+      "absolute_clock_present": false,
+      "channels": [
+        {
+          "description": "Lateral force",
+          "maximum": -50.0,
+          "minimum": -301.0,
+          "name": "FYW",
+          "scale": 1.0,
+          "unit": "N"
+        },
+        {
+          "description": "Longitudinal force",
+          "maximum": 1220.0,
+          "minimum": -6415.0,
+          "name": "FXW",
+          "scale": 1.0,
+          "unit": "N"
+        },
+        {
+          "description": "vertical force",
+          "maximum": 6000.0,
+          "minimum": 6000.0,
+          "name": "FZW",
+          "scale": 1.0,
+          "unit": "N"
+        },
+        {
+          "description": "Overturning moment",
+          "maximum": -0.07,
+          "minimum": -0.31,
+          "name": "MXW",
+          "scale": 0.01,
+          "unit": "Nm"
+        },
+        {
+          "description": "Aligning moment",
+          "maximum": 16.04,
+          "minimum": 6.65,
+          "name": "MZW",
+          "scale": 0.01,
+          "unit": "Nm"
+        },
+        {
+          "description": "longitudinal slip",
+          "maximum": 0.5,
+          "minimum": -15.0,
+          "name": "LONGSLIP",
+          "scale": 0.01,
+          "unit": "%"
+        },
+        {
+          "description": "Slip angle",
+          "maximum": -0.03,
+          "minimum": -0.03,
+          "name": "SLIPANGL",
+          "scale": 0.01,
+          "unit": "deg"
+        },
+        {
+          "description": "Wheel rotation speed",
+          "maximum": 73.47,
+          "minimum": 59.07,
+          "name": "WHROTSPD",
+          "scale": 0.01,
+          "unit": "rad/s"
+        },
+        {
+          "description": "Trajectory velocity",
+          "maximum": 82.32000000000001,
+          "minimum": 77.49,
+          "name": "TRAJVELW",
+          "scale": 0.01,
+          "unit": "m/s"
+        },
+        {
+          "description": "Inclination angle",
+          "maximum": 0.15,
+          "minimum": -0.05,
+          "name": "INCLANGL",
+          "scale": 0.01,
+          "unit": "deg"
+        },
+        {
+          "description": "dist. GROUND-WHEEL centre",
+          "maximum": 294.1,
+          "minimum": 294.0,
+          "name": "DSTGRWHC",
+          "scale": 0.1,
+          "unit": "mm"
+        }
+      ],
+      "coordinate_frame": "W",
+      "domain": "physical_vehicle_testbench",
+      "dynamic_temperature_present": false,
+      "lap_clock_present": false,
+      "measurement_lineage": "KIT_LONG_6FZ000_2P4_0A_0G_0206_3.TDB",
+      "path": "Tire properties/KIT_PLOT_DATA/TDX W/Tydex - 1 LONG Wsys/W LONG 6000/KIT_LONG_6FZ000_2P4_0A_0G_0206_3.TDB",
+      "rows": 19,
+      "sha256": "19e195735b553dc6d3b98bac34b789b05d7e15225728e79424f3f0c975848636",
+      "truth": "PROVIDER_PROCESSED_DRUM_CURVATURE_CORRECTED"
+    },
+    {
+      "absolute_clock_present": false,
+      "channels": [
+        {
+          "description": "Lateral force",
+          "maximum": 201.0,
+          "minimum": -187.0,
+          "name": "FYW",
+          "scale": 1.0,
+          "unit": "N"
+        },
+        {
+          "description": "Longitudinal force",
+          "maximum": 6274.0,
+          "minimum": -1265.0,
+          "name": "FXW",
+          "scale": 1.0,
+          "unit": "N"
+        },
+        {
+          "description": "vertical force",
+          "maximum": 6000.0,
+          "minimum": 6000.0,
+          "name": "FZW",
+          "scale": 1.0,
+          "unit": "N"
+        },
+        {
+          "description": "Overturning moment",
+          "maximum": -0.16,
+          "minimum": -0.36,
+          "name": "MXW",
+          "scale": 0.01,
+          "unit": "Nm"
+        },
+        {
+          "description": "Aligning moment",
+          "maximum": 18.240000000000002,
+          "minimum": -2.99,
+          "name": "MZW",
+          "scale": 0.01,
+          "unit": "Nm"
+        },
+        {
+          "description": "longitudinal slip",
+          "maximum": 15.0,
+          "minimum": -0.5,
+          "name": "LONGSLIP",
+          "scale": 0.01,
+          "unit": "%"
+        },
+        {
+          "description": "Slip angle",
+          "maximum": -0.02,
+          "minimum": -0.02,
+          "name": "SLIPANGL",
+          "scale": 0.01,
+          "unit": "deg"
+        },
+        {
+          "description": "Wheel rotation speed",
+          "maximum": 78.4,
+          "minimum": 71.14,
+          "name": "WHROTSPD",
+          "scale": 0.01,
+          "unit": "rad/s"
+        },
+        {
+          "description": "Trajectory velocity",
+          "maximum": 80.16,
+          "minimum": 76.85000000000001,
+          "name": "TRAJVELW",
+          "scale": 0.01,
+          "unit": "m/s"
+        },
+        {
+          "description": "Inclination angle",
+          "maximum": 0.4,
+          "minimum": -0.06,
+          "name": "INCLANGL",
+          "scale": 0.01,
+          "unit": "deg"
+        },
+        {
+          "description": "dist. GROUND-WHEEL centre",
+          "maximum": 294.3,
+          "minimum": 293.90000000000003,
+          "name": "DSTGRWHC",
+          "scale": 0.1,
+          "unit": "mm"
+        }
+      ],
+      "coordinate_frame": "W",
+      "domain": "physical_vehicle_testbench",
+      "dynamic_temperature_present": false,
+      "lap_clock_present": false,
+      "measurement_lineage": "KIT_LONG_6FZ000_2P4_0A_0G_0206_4.TDA",
+      "path": "Tire properties/KIT_PLOT_DATA/TDX W/Tydex - 1 LONG Wsys/W LONG 6000/KIT_LONG_6FZ000_2P4_0A_0G_0206_4.TDA",
+      "rows": 18,
+      "sha256": "4edfb7e88aa7163f7429cf7364dfd59389d1108738de7c15b62a0ead62c4ae6c",
+      "truth": "PROVIDER_PROCESSED_DRUM_CURVATURE_CORRECTED"
+    },
+    {
+      "absolute_clock_present": false,
+      "channels": [
+        {
+          "description": "Lateral force",
+          "maximum": 1375.0,
+          "minimum": -1111.0,
+          "name": "FYW",
+          "scale": 1.0,
+          "unit": "N"
+        },
+        {
+          "description": "Longitudinal force",
+          "maximum": 21.0,
+          "minimum": -79.0,
+          "name": "FXW",
+          "scale": 1.0,
+          "unit": "N"
+        },
+        {
+          "description": "vertical force",
+          "maximum": 1250.0,
+          "minimum": 1250.0,
+          "name": "FZW",
+          "scale": 1.0,
+          "unit": "N"
+        },
+        {
+          "description": "Overturning moment",
+          "maximum": 6.7,
+          "minimum": -24.07,
+          "name": "MXW",
+          "scale": 0.01,
+          "unit": "Nm"
+        },
+        {
+          "description": "Aligning moment",
+          "maximum": 7.0600000000000005,
+          "minimum": -10.370000000000001,
+          "name": "MZW",
+          "scale": 0.01,
+          "unit": "Nm"
+        },
+        {
+          "description": "Longitudinslip",
+          "maximum": 0.0,
+          "minimum": 0.0,
+          "name": "LONGSLIP",
+          "scale": 0.01,
+          "unit": "%"
+        },
+        {
+          "description": "Slip angle",
+          "maximum": 8.0,
+          "minimum": -8.0,
+          "name": "SLIPANGL",
+          "scale": 0.01,
+          "unit": "deg"
+        },
+        {
+          "description": "Wheel rotation speed",
+          "maximum": 71.23,
+          "minimum": 70.41,
+          "name": "WHROTSPD",
+          "scale": 0.01,
+          "unit": "rad/s"
+        },
+        {
+          "description": "Trajectory velocity",
+          "maximum": 22.400000000000002,
+          "minimum": 22.25,
+          "name": "TRAJVELW",
+          "scale": 0.01,
+          "unit": "m/s"
+        },
+        {
+          "description": "Inclination angle",
+          "maximum": 0.29,
+          "minimum": 0.21,
+          "name": "INCLANGL",
+          "scale": 0.01,
+          "unit": "deg"
+        },
+        {
+          "description": "dist. ground - WHEEL centre",
+          "maximum": 314.5,
+          "minimum": 314.1,
+          "name": "DSTGRWHC",
+          "scale": 0.1,
+          "unit": "mm"
+        }
+      ],
+      "coordinate_frame": "W",
+      "domain": "physical_vehicle_testbench",
+      "dynamic_temperature_present": false,
+      "lap_clock_present": false,
+      "measurement_lineage": "KIT_SIDE_1FZ250_2P4_12A_0G_0206_19.TDX",
+      "path": "Tire properties/KIT_PLOT_DATA/TDX W/Tydex - 2 SIDE Wsys/W SIDE 1250/KIT_SIDE_1FZ250_2P4_12A_0G_0206_19.TDX",
+      "rows": 33,
+      "sha256": "b071becd20dfe8c1cfc77eed3ed1ca02e17ea469235a22d2e1f74b2e199b4244",
+      "truth": "PROVIDER_PROCESSED_DRUM_CURVATURE_CORRECTED"
+    },
+    {
+      "absolute_clock_present": false,
+      "channels": [
+        {
+          "description": "Lateral force",
+          "maximum": 1468.0,
+          "minimum": -1113.0,
+          "name": "FYW",
+          "scale": 1.0,
+          "unit": "N"
+        },
+        {
+          "description": "Longitudinal force",
+          "maximum": 21.0,
+          "minimum": -69.0,
+          "name": "FXW",
+          "scale": 1.0,
+          "unit": "N"
+        },
+        {
+          "description": "vertical force",
+          "maximum": 1250.0,
+          "minimum": 1250.0,
+          "name": "FZW",
+          "scale": 1.0,
+          "unit": "N"
+        },
+        {
+          "description": "Overturning moment",
+          "maximum": 10.68,
+          "minimum": -18.46,
+          "name": "MXW",
+          "scale": 0.01,
+          "unit": "Nm"
+        },
+        {
+          "description": "Aligning moment",
+          "maximum": 7.3100000000000005,
+          "minimum": -13.790000000000001,
+          "name": "MZW",
+          "scale": 0.01,
+          "unit": "Nm"
+        },
+        {
+          "description": "Longitudinslip",
+          "maximum": 0.0,
+          "minimum": 0.0,
+          "name": "LONGSLIP",
+          "scale": 0.01,
+          "unit": "%"
+        },
+        {
+          "description": "Slip angle",
+          "maximum": 8.0,
+          "minimum": -8.0,
+          "name": "SLIPANGL",
+          "scale": 0.01,
+          "unit": "deg"
+        },
+        {
+          "description": "Wheel rotation speed",
+          "maximum": 71.36,
+          "minimum": 70.54,
+          "name": "WHROTSPD",
+          "scale": 0.01,
+          "unit": "rad/s"
+        },
+        {
+          "description": "Trajectory velocity",
+          "maximum": 22.46,
+          "minimum": 22.3,
+          "name": "TRAJVELW",
+          "scale": 0.01,
+          "unit": "m/s"
+        },
+        {
+          "description": "Inclination angle",
+          "maximum": 0.23,
+          "minimum": 0.2,
+          "name": "INCLANGL",
+          "scale": 0.01,
+          "unit": "deg"
+        },
+        {
+          "description": "dist. ground - WHEEL centre",
+          "maximum": 314.5,
+          "minimum": 314.0,
+          "name": "DSTGRWHC",
+          "scale": 0.1,
+          "unit": "mm"
+        }
+      ],
+      "coordinate_frame": "W",
+      "domain": "physical_vehicle_testbench",
+      "dynamic_temperature_present": false,
+      "lap_clock_present": false,
+      "measurement_lineage": "KIT_SIDE_1FZ250_2P4_12A_0G_0206_20.TDX",
+      "path": "Tire properties/KIT_PLOT_DATA/TDX W/Tydex - 2 SIDE Wsys/W SIDE 1250/KIT_SIDE_1FZ250_2P4_12A_0G_0206_20.TDX",
+      "rows": 33,
+      "sha256": "db43e9988bc27ab964c8710e4f484abd290473e4b4da4540eb338264199b58a7",
+      "truth": "PROVIDER_PROCESSED_DRUM_CURVATURE_CORRECTED"
+    },
+    {
+      "absolute_clock_present": false,
+      "channels": [
+        {
+          "description": "Lateral force",
+          "maximum": 4081.0,
+          "minimum": -3444.0,
+          "name": "FYW",
+          "scale": 1.0,
+          "unit": "N"
+        },
+        {
+          "description": "Longitudinal force",
+          "maximum": 56.0,
+          "minimum": -217.0,
+          "name": "FXW",
+          "scale": 1.0,
+          "unit": "N"
+        },
+        {
+          "description": "vertical force",
+          "maximum": 4000.0,
+          "minimum": 4000.0,
+          "name": "FZW",
+          "scale": 1.0,
+          "unit": "N"
+        },
+        {
+          "description": "Overturning moment",
+          "maximum": 48.63,
+          "minimum": -23.47,
+          "name": "MXW",
+          "scale": 0.01,
+          "unit": "Nm"
+        },
+        {
+          "description": "Aligning moment",
+          "maximum": 52.35,
+          "minimum": -41.63,
+          "name": "MZW",
+          "scale": 0.01,
+          "unit": "Nm"
+        },
+        {
+          "description": "Longitudinslip",
+          "maximum": 0.0,
+          "minimum": 0.0,
+          "name": "LONGSLIP",
+          "scale": 0.01,
+          "unit": "%"
+        },
+        {
+          "description": "Slip angle",
+          "maximum": 8.0,
+          "minimum": -8.0,
+          "name": "SLIPANGL",
+          "scale": 0.01,
+          "unit": "deg"
+        },
+        {
+          "description": "Wheel rotation speed",
+          "maximum": 71.97,
+          "minimum": 70.42,
+          "name": "WHROTSPD",
+          "scale": 0.01,
+          "unit": "rad/s"
+        },
+        {
+          "description": "Trajectory velocity",
+          "maximum": 22.48,
+          "minimum": 22.14,
+          "name": "TRAJVELW",
+          "scale": 0.01,
+          "unit": "m/s"
+        },
+        {
+          "description": "Inclination angle",
+          "maximum": -9.72,
+          "minimum": -9.92,
+          "name": "INCLANGL",
+          "scale": 0.01,
+          "unit": "deg"
+        },
+        {
+          "description": "dist. ground - WHEEL centre",
+          "maximum": 306.1,
+          "minimum": 300.90000000000003,
+          "name": "DSTGRWHC",
+          "scale": 0.1,
+          "unit": "mm"
+        }
+      ],
+      "coordinate_frame": "W",
+      "domain": "physical_vehicle_testbench",
+      "dynamic_temperature_present": false,
+      "lap_clock_present": false,
+      "measurement_lineage": "KIT_SIDE_4FZ000_2P4_12A_-1G_0206_17.TDX",
+      "path": "Tire properties/KIT_PLOT_DATA/TDX W/Tydex - 2 SIDE Wsys/W SIDE 4000/KIT_SIDE_4FZ000_2P4_12A_-1G_0206_17.TDX",
+      "rows": 33,
+      "sha256": "4cc0aec66a19239f848a8ad462fbc4ed40bac624ac3b9a92061ba0a0d2be8795",
+      "truth": "PROVIDER_PROCESSED_DRUM_CURVATURE_CORRECTED"
+    },
+    {
+      "absolute_clock_present": false,
+      "channels": [
+        {
+          "description": "Lateral force",
+          "maximum": 4003.0,
+          "minimum": -3471.0,
+          "name": "FYW",
+          "scale": 1.0,
+          "unit": "N"
+        },
+        {
+          "description": "Longitudinal force",
+          "maximum": 60.0,
+          "minimum": -204.0,
+          "name": "FXW",
+          "scale": 1.0,
+          "unit": "N"
+        },
+        {
+          "description": "vertical force",
+          "maximum": 4000.0,
+          "minimum": 4000.0,
+          "name": "FZW",
+          "scale": 1.0,
+          "unit": "N"
+        },
+        {
+          "description": "Overturning moment",
+          "maximum": 22.69,
+          "minimum": -43.67,
+          "name": "MXW",
+          "scale": 0.01,
+          "unit": "Nm"
+        },
+        {
+          "description": "Aligning moment",
+          "maximum": 44.64,
+          "minimum": -37.84,
+          "name": "MZW",
+          "scale": 0.01,
+          "unit": "Nm"
+        },
+        {
+          "description": "Longitudinslip",
+          "maximum": 0.0,
+          "minimum": 0.0,
+          "name": "LONGSLIP",
+          "scale": 0.01,
+          "unit": "%"
+        },
+        {
+          "description": "Slip angle",
+          "maximum": 8.0,
+          "minimum": -8.0,
+          "name": "SLIPANGL",
+          "scale": 0.01,
+          "unit": "deg"
+        },
+        {
+          "description": "Wheel rotation speed",
+          "maximum": 71.96000000000001,
+          "minimum": 70.67,
+          "name": "WHROTSPD",
+          "scale": 0.01,
+          "unit": "rad/s"
+        },
+        {
+          "description": "Trajectory velocity",
+          "maximum": 22.45,
+          "minimum": 22.22,
+          "name": "TRAJVELW",
+          "scale": 0.01,
+          "unit": "m/s"
+        },
+        {
+          "description": "Inclination angle",
+          "maximum": 0.73,
+          "minimum": 0.68,
+          "name": "INCLANGL",
+          "scale": 0.01,
+          "unit": "deg"
+        },
+        {
+          "description": "dist. ground - WHEEL centre",
+          "maximum": 305.90000000000003,
+          "minimum": 301.1,
+          "name": "DSTGRWHC",
+          "scale": 0.1,
+          "unit": "mm"
+        }
+      ],
+      "coordinate_frame": "W",
+      "domain": "physical_vehicle_testbench",
+      "dynamic_temperature_present": false,
+      "lap_clock_present": false,
+      "measurement_lineage": "KIT_SIDE_4FZ000_2P4_12A_0G_0206_15.TDX",
+      "path": "Tire properties/KIT_PLOT_DATA/TDX W/Tydex - 2 SIDE Wsys/W SIDE 4000/KIT_SIDE_4FZ000_2P4_12A_0G_0206_15.TDX",
+      "rows": 33,
+      "sha256": "3fb8b188f954e1318190ff3cef304be6644c6e41b0fdd1894e5a5a3a3c7cf8e6",
+      "truth": "PROVIDER_PROCESSED_DRUM_CURVATURE_CORRECTED"
+    },
+    {
+      "absolute_clock_present": false,
+      "channels": [
+        {
+          "description": "Lateral force",
+          "maximum": 4114.0,
+          "minimum": -3495.0,
+          "name": "FYW",
+          "scale": 1.0,
+          "unit": "N"
+        },
+        {
+          "description": "Longitudinal force",
+          "maximum": 62.0,
+          "minimum": -184.0,
+          "name": "FXW",
+          "scale": 1.0,
+          "unit": "N"
+        },
+        {
+          "description": "vertical force",
+          "maximum": 4000.0,
+          "minimum": 4000.0,
+          "name": "FZW",
+          "scale": 1.0,
+          "unit": "N"
+        },
+        {
+          "description": "Overturning moment",
+          "maximum": 40.27,
+          "minimum": -59.7,
+          "name": "MXW",
+          "scale": 0.01,
+          "unit": "Nm"
+        },
+        {
+          "description": "Aligning moment",
+          "maximum": 45.29,
+          "minimum": -36.15,
+          "name": "MZW",
+          "scale": 0.01,
+          "unit": "Nm"
+        },
+        {
+          "description": "Longitudinslip",
+          "maximum": 0.0,
+          "minimum": 0.0,
+          "name": "LONGSLIP",
+          "scale": 0.01,
+          "unit": "%"
+        },
+        {
+          "description": "Slip angle",
+          "maximum": 8.0,
+          "minimum": -8.0,
+          "name": "SLIPANGL",
+          "scale": 0.01,
+          "unit": "deg"
+        },
+        {
+          "description": "Wheel rotation speed",
+          "maximum": 72.3,
+          "minimum": 70.81,
+          "name": "WHROTSPD",
+          "scale": 0.01,
+          "unit": "rad/s"
+        },
+        {
+          "description": "Trajectory velocity",
+          "maximum": 22.580000000000002,
+          "minimum": 22.27,
+          "name": "TRAJVELW",
+          "scale": 0.01,
+          "unit": "m/s"
+        },
+        {
+          "description": "Inclination angle",
+          "maximum": 0.75,
+          "minimum": 0.67,
+          "name": "INCLANGL",
+          "scale": 0.01,
+          "unit": "deg"
+        },
+        {
+          "description": "dist. ground - WHEEL centre",
+          "maximum": 306.0,
+          "minimum": 301.1,
+          "name": "DSTGRWHC",
+          "scale": 0.1,
+          "unit": "mm"
+        }
+      ],
+      "coordinate_frame": "W",
+      "domain": "physical_vehicle_testbench",
+      "dynamic_temperature_present": false,
+      "lap_clock_present": false,
+      "measurement_lineage": "KIT_SIDE_4FZ000_2P4_12A_0G_0206_16.TDX",
+      "path": "Tire properties/KIT_PLOT_DATA/TDX W/Tydex - 2 SIDE Wsys/W SIDE 4000/KIT_SIDE_4FZ000_2P4_12A_0G_0206_16.TDX",
+      "rows": 33,
+      "sha256": "0ddbed9341615ce29f25ea422a567d8a1a123e22c6b28a9ca229221a5bfbb125",
+      "truth": "PROVIDER_PROCESSED_DRUM_CURVATURE_CORRECTED"
+    },
+    {
+      "absolute_clock_present": false,
+      "channels": [
+        {
+          "description": "Lateral force",
+          "maximum": 4050.0,
+          "minimum": -3594.0,
+          "name": "FYW",
+          "scale": 1.0,
+          "unit": "N"
+        },
+        {
+          "description": "Longitudinal force",
+          "maximum": 72.0,
+          "minimum": -234.0,
+          "name": "FXW",
+          "scale": 1.0,
+          "unit": "N"
+        },
+        {
+          "description": "vertical force",
+          "maximum": 4000.0,
+          "minimum": 4000.0,
+          "name": "FZW",
+          "scale": 1.0,
+          "unit": "N"
+        },
+        {
+          "description": "Overturning moment",
+          "maximum": 4.44,
+          "minimum": -61.27,
+          "name": "MXW",
+          "scale": 0.01,
+          "unit": "Nm"
+        },
+        {
+          "description": "Aligning moment",
+          "maximum": 42.18,
+          "minimum": -58.980000000000004,
+          "name": "MZW",
+          "scale": 0.01,
+          "unit": "Nm"
+        },
+        {
+          "description": "Longitudinslip",
+          "maximum": 0.0,
+          "minimum": 0.0,
+          "name": "LONGSLIP",
+          "scale": 0.01,
+          "unit": "%"
+        },
+        {
+          "description": "Slip angle",
+          "maximum": 8.0,
+          "minimum": -8.0,
+          "name": "SLIPANGL",
+          "scale": 0.01,
+          "unit": "deg"
+        },
+        {
+          "description": "Wheel rotation speed",
+          "maximum": 72.14,
+          "minimum": 70.85000000000001,
+          "name": "WHROTSPD",
+          "scale": 0.01,
+          "unit": "rad/s"
+        },
+        {
+          "description": "Trajectory velocity",
+          "maximum": 22.53,
+          "minimum": 22.3,
+          "name": "TRAJVELW",
+          "scale": 0.01,
+          "unit": "m/s"
+        },
+        {
+          "description": "Inclination angle",
+          "maximum": 10.35,
+          "minimum": 10.32,
+          "name": "INCLANGL",
+          "scale": 0.01,
+          "unit": "deg"
+        },
+        {
+          "description": "dist. ground - WHEEL centre",
+          "maximum": 305.6,
+          "minimum": 301.2,
+          "name": "DSTGRWHC",
+          "scale": 0.1,
+          "unit": "mm"
+        }
+      ],
+      "coordinate_frame": "W",
+      "domain": "physical_vehicle_testbench",
+      "dynamic_temperature_present": false,
+      "lap_clock_present": false,
+      "measurement_lineage": "KIT_SIDE_4FZ000_2P4_12A_1G_0206_18.TDX",
+      "path": "Tire properties/KIT_PLOT_DATA/TDX W/Tydex - 2 SIDE Wsys/W SIDE 4000/KIT_SIDE_4FZ000_2P4_12A_1G_0206_18.TDX",
+      "rows": 33,
+      "sha256": "0fbf118023b11bfd4d417d3473b9c2fd8aab4b531ca0ecd63e858f030d63f9b1",
+      "truth": "PROVIDER_PROCESSED_DRUM_CURVATURE_CORRECTED"
+    },
+    {
+      "absolute_clock_present": false,
+      "channels": [
+        {
+          "description": "Lateral force",
+          "maximum": 5754.0,
+          "minimum": -5058.0,
+          "name": "FYW",
+          "scale": 1.0,
+          "unit": "N"
+        },
+        {
+          "description": "Longitudinal force",
+          "maximum": 61.0,
+          "minimum": -294.0,
+          "name": "FXW",
+          "scale": 1.0,
+          "unit": "N"
+        },
+        {
+          "description": "vertical force",
+          "maximum": 6000.0,
+          "minimum": 6000.0,
+          "name": "FZW",
+          "scale": 1.0,
+          "unit": "N"
+        },
+        {
+          "description": "Overturning moment",
+          "maximum": 77.75,
+          "minimum": -60.19,
+          "name": "MXW",
+          "scale": 0.01,
+          "unit": "Nm"
+        },
+        {
+          "description": "Aligning moment",
+          "maximum": 107.04,
+          "minimum": -94.42,
+          "name": "MZW",
+          "scale": 0.01,
+          "unit": "Nm"
+        },
+        {
+          "description": "Longitudinslip",
+          "maximum": 0.0,
+          "minimum": 0.0,
+          "name": "LONGSLIP",
+          "scale": 0.01,
+          "unit": "%"
+        },
+        {
+          "description": "Slip angle",
+          "maximum": 8.0,
+          "minimum": -8.0,
+          "name": "SLIPANGL",
+          "scale": 0.01,
+          "unit": "deg"
+        },
+        {
+          "description": "Wheel rotation speed",
+          "maximum": 71.72,
+          "minimum": 69.93,
+          "name": "WHROTSPD",
+          "scale": 0.01,
+          "unit": "rad/s"
+        },
+        {
+          "description": "Trajectory velocity",
+          "maximum": 22.34,
+          "minimum": 21.96,
+          "name": "TRAJVELW",
+          "scale": 0.01,
+          "unit": "m/s"
+        },
+        {
+          "description": "Inclination angle",
+          "maximum": 0.7000000000000001,
+          "minimum": 0.6,
+          "name": "INCLANGL",
+          "scale": 0.01,
+          "unit": "deg"
+        },
+        {
+          "description": "dist. ground - WHEEL centre",
+          "maximum": 304.5,
+          "minimum": 291.90000000000003,
+          "name": "DSTGRWHC",
+          "scale": 0.1,
+          "unit": "mm"
+        }
+      ],
+      "coordinate_frame": "W",
+      "domain": "physical_vehicle_testbench",
+      "dynamic_temperature_present": false,
+      "lap_clock_present": false,
+      "measurement_lineage": "KIT_SIDE_6FZ000_2P4_12A_0G_0206_13.TDX",
+      "path": "Tire properties/KIT_PLOT_DATA/TDX W/Tydex - 2 SIDE Wsys/W SIDE 6000/KIT_SIDE_6FZ000_2P4_12A_0G_0206_13.TDX",
+      "rows": 33,
+      "sha256": "db5cf5b9d30b1055692d22a8b00e12520be92af87425ac21b539e0a030c97802",
+      "truth": "PROVIDER_PROCESSED_DRUM_CURVATURE_CORRECTED"
+    },
+    {
+      "absolute_clock_present": false,
+      "channels": [
+        {
+          "description": "Lateral force",
+          "maximum": 5763.0,
+          "minimum": -4906.0,
+          "name": "FYW",
+          "scale": 1.0,
+          "unit": "N"
+        },
+        {
+          "description": "Longitudinal force",
+          "maximum": 76.0,
+          "minimum": -293.0,
+          "name": "FXW",
+          "scale": 1.0,
+          "unit": "N"
+        },
+        {
+          "description": "vertical force",
+          "maximum": 6000.0,
+          "minimum": 6000.0,
+          "name": "FZW",
+          "scale": 1.0,
+          "unit": "N"
+        },
+        {
+          "description": "Overturning moment",
+          "maximum": 23.8,
+          "minimum": -27.21,
+          "name": "MXW",
+          "scale": 0.01,
+          "unit": "Nm"
+        },
+        {
+          "description": "Aligning moment",
+          "maximum": 95.97,
+          "minimum": -82.35000000000001,
+          "name": "MZW",
+          "scale": 0.01,
+          "unit": "Nm"
+        },
+        {
+          "description": "Longitudinslip",
+          "maximum": 0.0,
+          "minimum": 0.0,
+          "name": "LONGSLIP",
+          "scale": 0.01,
+          "unit": "%"
+        },
+        {
+          "description": "Slip angle",
+          "maximum": 8.0,
+          "minimum": -8.0,
+          "name": "SLIPANGL",
+          "scale": 0.01,
+          "unit": "deg"
+        },
+        {
+          "description": "Wheel rotation speed",
+          "maximum": 72.16,
+          "minimum": 70.36,
+          "name": "WHROTSPD",
+          "scale": 0.01,
+          "unit": "rad/s"
+        },
+        {
+          "description": "Trajectory velocity",
+          "maximum": 22.48,
+          "minimum": 22.1,
+          "name": "TRAJVELW",
+          "scale": 0.01,
+          "unit": "m/s"
+        },
+        {
+          "description": "Inclination angle",
+          "maximum": 0.78,
+          "minimum": 0.7000000000000001,
+          "name": "INCLANGL",
+          "scale": 0.01,
+          "unit": "deg"
+        },
+        {
+          "description": "dist. ground - WHEEL centre",
+          "maximum": 299.1,
+          "minimum": 292.6,
+          "name": "DSTGRWHC",
+          "scale": 0.1,
+          "unit": "mm"
+        }
+      ],
+      "coordinate_frame": "W",
+      "domain": "physical_vehicle_testbench",
+      "dynamic_temperature_present": false,
+      "lap_clock_present": false,
+      "measurement_lineage": "KIT_SIDE_6FZ000_2P4_12A_0G_0206_14.TDX",
+      "path": "Tire properties/KIT_PLOT_DATA/TDX W/Tydex - 2 SIDE Wsys/W SIDE 6000/KIT_SIDE_6FZ000_2P4_12A_0G_0206_14.TDX",
+      "rows": 33,
+      "sha256": "95be2990f04e5b0f1454c31fc3658813ba4bdee797830f5669d8dca817070316",
+      "truth": "PROVIDER_PROCESSED_DRUM_CURVATURE_CORRECTED"
+    },
+    {
+      "absolute_clock_present": false,
+      "channels": [
+        {
+          "description": "Lateral force",
+          "maximum": -86.0,
+          "minimum": -541.0,
+          "name": "FYW",
+          "scale": 1.0,
+          "unit": "N"
+        },
+        {
+          "description": "Longitudinal force",
+          "maximum": 837.0,
+          "minimum": -1323.0,
+          "name": "FXW",
+          "scale": 1.0,
+          "unit": "N"
+        },
+        {
+          "description": "vertical force",
+          "maximum": 1250.0,
+          "minimum": 1250.0,
+          "name": "FZW",
+          "scale": 1.0,
+          "unit": "N"
+        },
+        {
+          "description": "Overturning moment",
+          "maximum": 0.07,
+          "minimum": -0.1,
+          "name": "MXW",
+          "scale": 0.01,
+          "unit": "Nm"
+        },
+        {
+          "description": "Aligning moment",
+          "maximum": 0.07,
+          "minimum": -0.04,
+          "name": "MZW",
+          "scale": 0.01,
+          "unit": "Nm"
+        },
+        {
+          "description": "Longitudinslip",
+          "maximum": 5.0,
+          "minimum": -40.0,
+          "name": "LONGSLIP",
+          "scale": 0.01,
+          "unit": "%"
+        },
+        {
+          "description": "Slip angle",
+          "maximum": 1.26,
+          "minimum": 1.26,
+          "name": "SLIPANG",
+          "scale": 0.01,
+          "unit": "deg"
+        },
+        {
+          "description": "Wheel rotation speed",
+          "maximum": 73.59,
+          "minimum": 47.61,
+          "name": "WHROTSPD",
+          "scale": 0.01,
+          "unit": "rad/s"
+        },
+        {
+          "description": "Trajectory velocity",
+          "maximum": 80.32000000000001,
+          "minimum": 80.12,
+          "name": "TRAJVELW",
+          "scale": 0.01,
+          "unit": "m/s"
+        },
+        {
+          "description": "Inclination angle",
+          "maximum": 0.55,
+          "minimum": 0.42,
+          "name": "INCLANGL",
+          "scale": 0.01,
+          "unit": "deg"
+        },
+        {
+          "description": "dist. ground - WHEEL centre",
+          "maximum": 312.70000000000005,
+          "minimum": 312.70000000000005,
+          "name": "DSTGRWHC",
+          "scale": 0.1,
+          "unit": "mm"
+        }
+      ],
+      "coordinate_frame": "W",
+      "domain": "physical_vehicle_testbench",
+      "dynamic_temperature_present": false,
+      "lap_clock_present": false,
+      "measurement_lineage": "KIT_COMB_1FZ250_2P4_1A_0G_0206_29.TDB",
+      "path": "Tire properties/KIT_PLOT_DATA/TDX W/Tydex - 3 COMB Wsys/W LONG 1250/KIT_COMB_1FZ250_2P4_1A_0G_0206_29.TDB",
+      "rows": 39,
+      "sha256": "7efe54aa4da35cc4978544433545d8ff5908ad96e96397960bfa0d955a9b53b7",
+      "truth": "PROVIDER_PROCESSED_DRUM_CURVATURE_CORRECTED"
+    },
+    {
+      "absolute_clock_present": false,
+      "channels": [
+        {
+          "description": "Lateral force",
+          "maximum": -12.0,
+          "minimum": -567.0,
+          "name": "FYW",
+          "scale": 1.0,
+          "unit": "N"
+        },
+        {
+          "description": "Longitudinal force",
+          "maximum": 1172.0,
+          "minimum": -923.0,
+          "name": "FXW",
+          "scale": 1.0,
+          "unit": "N"
+        },
+        {
+          "description": "vertical force",
+          "maximum": 1250.0,
+          "minimum": 1250.0,
+          "name": "FZW",
+          "scale": 1.0,
+          "unit": "N"
+        },
+        {
+          "description": "Overturning moment",
+          "maximum": 0.08,
+          "minimum": -0.08,
+          "name": "MXW",
+          "scale": 0.01,
+          "unit": "Nm"
+        },
+        {
+          "description": "Aligning moment",
+          "maximum": 0.07,
+          "minimum": -0.03,
+          "name": "MZW",
+          "scale": 0.01,
+          "unit": "Nm"
+        },
+        {
+          "description": "Longitudinslip",
+          "maximum": 52.0,
+          "minimum": -6.0,
+          "name": "LONGSLIP",
+          "scale": 0.01,
+          "unit": "%"
+        },
+        {
+          "description": "Slip angle",
+          "maximum": 1.28,
+          "minimum": 1.28,
+          "name": "SLIPANG",
+          "scale": 0.01,
+          "unit": "deg"
+        },
+        {
+          "description": "Wheel rotation speed",
+          "maximum": 100.32000000000001,
+          "minimum": 67.66,
+          "name": "WHROTSPD",
+          "scale": 0.01,
+          "unit": "rad/s"
+        },
+        {
+          "description": "Trajectory velocity",
+          "maximum": 80.43,
+          "minimum": 79.14,
+          "name": "TRAJVELW",
+          "scale": 0.01,
+          "unit": "m/s"
+        },
+        {
+          "description": "Inclination angle",
+          "maximum": 0.61,
+          "minimum": 0.1,
+          "name": "INCLANGL",
+          "scale": 0.01,
+          "unit": "deg"
+        },
+        {
+          "description": "dist. ground - WHEEL centre",
+          "maximum": 313.0,
+          "minimum": 312.70000000000005,
+          "name": "DSTGRWHC",
+          "scale": 0.1,
+          "unit": "mm"
+        }
+      ],
+      "coordinate_frame": "W",
+      "domain": "physical_vehicle_testbench",
+      "dynamic_temperature_present": false,
+      "lap_clock_present": false,
+      "measurement_lineage": "KIT_COMB_1FZ250_2P4_1A_0G_0206_30.TDA",
+      "path": "Tire properties/KIT_PLOT_DATA/TDX W/Tydex - 3 COMB Wsys/W LONG 1250/KIT_COMB_1FZ250_2P4_1A_0G_0206_30.TDA",
+      "rows": 46,
+      "sha256": "2627f8e3325579bb86131b1db795e633a3ffbfaf3d4f74af63577502f868d480",
+      "truth": "PROVIDER_PROCESSED_DRUM_CURVATURE_CORRECTED"
+    },
+    {
+      "absolute_clock_present": false,
+      "channels": [
+        {
+          "description": "Lateral force",
+          "maximum": -379.0,
+          "minimum": -1413.0,
+          "name": "FYW",
+          "scale": 1.0,
+          "unit": "N"
+        },
+        {
+          "description": "Longitudinal force",
+          "maximum": 682.0,
+          "minimum": -1229.0,
+          "name": "FXW",
+          "scale": 1.0,
+          "unit": "N"
+        },
+        {
+          "description": "vertical force",
+          "maximum": 1250.0,
+          "minimum": 1250.0,
+          "name": "FZW",
+          "scale": 1.0,
+          "unit": "N"
+        },
+        {
+          "description": "Overturning moment",
+          "maximum": 0.19,
+          "minimum": 0.02,
+          "name": "MXW",
+          "scale": 0.01,
+          "unit": "Nm"
+        },
+        {
+          "description": "Aligning moment",
+          "maximum": 0.06,
+          "minimum": -0.17,
+          "name": "MZW",
+          "scale": 0.01,
+          "unit": "Nm"
+        },
+        {
+          "description": "Longitudinslip",
+          "maximum": 6.0,
+          "minimum": -40.0,
+          "name": "LONGSLIP",
+          "scale": 0.01,
+          "unit": "%"
+        },
+        {
+          "description": "Slip angle",
+          "maximum": 6.05,
+          "minimum": 6.05,
+          "name": "SLIPANG",
+          "scale": 0.01,
+          "unit": "deg"
+        },
+        {
+          "description": "Wheel rotation speed",
+          "maximum": 74.27,
+          "minimum": 47.33,
+          "name": "WHROTSPD",
+          "scale": 0.01,
+          "unit": "rad/s"
+        },
+        {
+          "description": "Trajectory velocity",
+          "maximum": 80.19,
+          "minimum": 79.9,
+          "name": "TRAJVELW",
+          "scale": 0.01,
+          "unit": "m/s"
+        },
+        {
+          "description": "Inclination angle",
+          "maximum": 0.61,
+          "minimum": 0.53,
+          "name": "INCLANGL",
+          "scale": 0.01,
+          "unit": "deg"
+        },
+        {
+          "description": "dist. ground - WHEEL centre",
+          "maximum": 312.8,
+          "minimum": 312.70000000000005,
+          "name": "DSTGRWHC",
+          "scale": 0.1,
+          "unit": "mm"
+        }
+      ],
+      "coordinate_frame": "W",
+      "domain": "physical_vehicle_testbench",
+      "dynamic_temperature_present": false,
+      "lap_clock_present": false,
+      "measurement_lineage": "KIT_COMB_1FZ250_2P4_5A_0G_0206_31.TDB",
+      "path": "Tire properties/KIT_PLOT_DATA/TDX W/Tydex - 3 COMB Wsys/W LONG 1250/KIT_COMB_1FZ250_2P4_5A_0G_0206_31.TDB",
+      "rows": 40,
+      "sha256": "43d73d41cc780f5b1c0f9f7c7342ad559c02fc44f9d7750059eb4d0b9c16ae09",
+      "truth": "PROVIDER_PROCESSED_DRUM_CURVATURE_CORRECTED"
+    },
+    {
+      "absolute_clock_present": false,
+      "channels": [
+        {
+          "description": "Lateral force",
+          "maximum": -255.0,
+          "minimum": -1373.0,
+          "name": "FYW",
+          "scale": 1.0,
+          "unit": "N"
+        },
+        {
+          "description": "Longitudinal force",
+          "maximum": 1081.0,
+          "minimum": -755.0,
+          "name": "FXW",
+          "scale": 1.0,
+          "unit": "N"
+        },
+        {
+          "description": "vertical force",
+          "maximum": 1250.0,
+          "minimum": 1250.0,
+          "name": "FZW",
+          "scale": 1.0,
+          "unit": "N"
+        },
+        {
+          "description": "Overturning moment",
+          "maximum": 0.12,
+          "minimum": -0.05,
+          "name": "MXW",
+          "scale": 0.01,
+          "unit": "Nm"
+        },
+        {
+          "description": "Aligning moment",
+          "maximum": 0.04,
+          "minimum": -0.21,
+          "name": "MZW",
+          "scale": 0.01,
+          "unit": "Nm"
+        },
+        {
+          "description": "Longitudinslip",
+          "maximum": 52.0,
+          "minimum": -7.0,
+          "name": "LONGSLIP",
+          "scale": 0.01,
+          "unit": "%"
+        },
+        {
+          "description": "Slip angle",
+          "maximum": 6.0600000000000005,
+          "minimum": 6.0600000000000005,
+          "name": "SLIPANG",
+          "scale": 0.01,
+          "unit": "deg"
+        },
+        {
+          "description": "Wheel rotation speed",
+          "maximum": 100.45,
+          "minimum": 66.97,
+          "name": "WHROTSPD",
+          "scale": 0.01,
+          "unit": "rad/s"
+        },
+        {
+          "description": "Trajectory velocity",
+          "maximum": 80.41,
+          "minimum": 79.2,
+          "name": "TRAJVELW",
+          "scale": 0.01,
+          "unit": "m/s"
+        },
+        {
+          "description": "Inclination angle",
+          "maximum": 0.54,
+          "minimum": 0.08,
+          "name": "INCLANGL",
+          "scale": 0.01,
+          "unit": "deg"
+        },
+        {
+          "description": "dist. ground - WHEEL centre",
+          "maximum": 312.90000000000003,
+          "minimum": 312.70000000000005,
+          "name": "DSTGRWHC",
+          "scale": 0.1,
+          "unit": "mm"
+        }
+      ],
+      "coordinate_frame": "W",
+      "domain": "physical_vehicle_testbench",
+      "dynamic_temperature_present": false,
+      "lap_clock_present": false,
+      "measurement_lineage": "KIT_COMB_1FZ250_2P4_5A_0G_0206_32.TDA",
+      "path": "Tire properties/KIT_PLOT_DATA/TDX W/Tydex - 3 COMB Wsys/W LONG 1250/KIT_COMB_1FZ250_2P4_5A_0G_0206_32.TDA",
+      "rows": 47,
+      "sha256": "bbe7adf2493322eca5e3acc867ce853889b6ee2253b660d17d6a1bbbd5d73e66",
+      "truth": "PROVIDER_PROCESSED_DRUM_CURVATURE_CORRECTED"
+    },
+    {
+      "absolute_clock_present": false,
+      "channels": [
+        {
+          "description": "Lateral force",
+          "maximum": -431.0,
+          "minimum": -1563.0,
+          "name": "FYW",
+          "scale": 1.0,
+          "unit": "N"
+        },
+        {
+          "description": "Longitudinal force",
+          "maximum": 1311.0,
+          "minimum": -4414.0,
+          "name": "FXW",
+          "scale": 1.0,
+          "unit": "N"
+        },
+        {
+          "description": "vertical force",
+          "maximum": 4000.0,
+          "minimum": 4000.0,
+          "name": "FZW",
+          "scale": 1.0,
+          "unit": "N"
+        },
+        {
+          "description": "Overturning moment",
+          "maximum": 0.28,
+          "minimum": -0.06,
+          "name": "MXW",
+          "scale": 0.01,
+          "unit": "Nm"
+        },
+        {
+          "description": "Aligning moment",
+          "maximum": 0.38,
+          "minimum": 0.05,
+          "name": "MZW",
+          "scale": 0.01,
+          "unit": "Nm"
+        },
+        {
+          "description": "Longitudinslip",
+          "maximum": 1.1300000000000001,
+          "minimum": -28.0,
+          "name": "LONGSLIP",
+          "scale": 0.01,
+          "unit": "%"
+        },
+        {
+          "description": "Slip angle",
+          "maximum": 1.1400000000000001,
+          "minimum": 1.1400000000000001,
+          "name": "SLIPANG",
+          "scale": 0.01,
+          "unit": "deg"
+        },
+        {
+          "description": "Wheel rotation speed",
+          "maximum": 71.86,
+          "minimum": 53.26,
+          "name": "WHROTSPD",
+          "scale": 0.01,
+          "unit": "rad/s"
+        },
+        {
+          "description": "Trajectory velocity",
+          "maximum": 80.25,
+          "minimum": 79.13,
+          "name": "TRAJVELW",
+          "scale": 0.01,
+          "unit": "m/s"
+        },
+        {
+          "description": "Inclination angle",
+          "maximum": 0.68,
+          "minimum": 0.43,
+          "name": "INCLANGL",
+          "scale": 0.01,
+          "unit": "deg"
+        },
+        {
+          "description": "dist. ground - WHEEL centre",
+          "maximum": 301.6,
+          "minimum": 301.40000000000003,
+          "name": "DSTGRWHC",
+          "scale": 0.1,
+          "unit": "mm"
+        }
+      ],
+      "coordinate_frame": "W",
+      "domain": "physical_vehicle_testbench",
+      "dynamic_temperature_present": false,
+      "lap_clock_present": false,
+      "measurement_lineage": "KIT_COMB_4FZ000_2P4_1A_0G_0206_25.TDB",
+      "path": "Tire properties/KIT_PLOT_DATA/TDX W/Tydex - 3 COMB Wsys/W LONG 4000/KIT_COMB_4FZ000_2P4_1A_0G_0206_25.TDB",
+      "rows": 29,
+      "sha256": "c83c0dc04eb07c69e174e2c0e7b4cdca143c58ece1812137ef8a661a190f0896",
+      "truth": "PROVIDER_PROCESSED_DRUM_CURVATURE_CORRECTED"
+    },
+    {
+      "absolute_clock_present": false,
+      "channels": [
+        {
+          "description": "Lateral force",
+          "maximum": -184.0,
+          "minimum": -1623.0,
+          "name": "FYW",
+          "scale": 1.0,
+          "unit": "N"
+        },
+        {
+          "description": "Longitudinal force",
+          "maximum": 3956.0,
+          "minimum": -2027.0,
+          "name": "FXW",
+          "scale": 1.0,
+          "unit": "N"
+        },
+        {
+          "description": "vertical force",
+          "maximum": 4000.0,
+          "minimum": 4000.0,
+          "name": "FZW",
+          "scale": 1.0,
+          "unit": "N"
+        },
+        {
+          "description": "Overturning moment",
+          "maximum": 0.09,
+          "minimum": -0.1,
+          "name": "MXW",
+          "scale": 0.01,
+          "unit": "Nm"
+        },
+        {
+          "description": "Aligning moment",
+          "maximum": 0.44,
+          "minimum": -0.26,
+          "name": "MZW",
+          "scale": 0.01,
+          "unit": "Nm"
+        },
+        {
+          "description": "Longitudinslip",
+          "maximum": 34.0,
+          "minimum": -2.0,
+          "name": "LONGSLIP",
+          "scale": 0.01,
+          "unit": "%"
+        },
+        {
+          "description": "Slip angle",
+          "maximum": 1.1500000000000001,
+          "minimum": 1.1500000000000001,
+          "name": "SLIPANG",
+          "scale": 0.01,
+          "unit": "deg"
+        },
+        {
+          "description": "Wheel rotation speed",
+          "maximum": 91.03,
+          "minimum": 70.24,
+          "name": "WHROTSPD",
+          "scale": 0.01,
+          "unit": "rad/s"
+        },
+        {
+          "description": "Trajectory velocity",
+          "maximum": 80.55,
+          "minimum": 78.29,
+          "name": "TRAJVELW",
+          "scale": 0.01,
+          "unit": "m/s"
+        },
+        {
+          "description": "Inclination angle",
+          "maximum": 0.58,
+          "minimum": 0.25,
+          "name": "INCLANGL",
+          "scale": 0.01,
+          "unit": "deg"
+        },
+        {
+          "description": "dist. ground - WHEEL centre",
+          "maximum": 301.3,
+          "minimum": 301.2,
+          "name": "DSTGRWHC",
+          "scale": 0.1,
+          "unit": "mm"
+        }
+      ],
+      "coordinate_frame": "W",
+      "domain": "physical_vehicle_testbench",
+      "dynamic_temperature_present": false,
+      "lap_clock_present": false,
+      "measurement_lineage": "KIT_COMB_4FZ000_2P4_1A_0G_0206_26.TDA",
+      "path": "Tire properties/KIT_PLOT_DATA/TDX W/Tydex - 3 COMB Wsys/W LONG 4000/KIT_COMB_4FZ000_2P4_1A_0G_0206_26.TDA",
+      "rows": 33,
+      "sha256": "d3f02b33d91e11c80fe5f431cdb3683744f640c4c0085ca8742b1af4d0d72de6",
+      "truth": "PROVIDER_PROCESSED_DRUM_CURVATURE_CORRECTED"
+    },
+    {
+      "absolute_clock_present": false,
+      "channels": [
+        {
+          "description": "Lateral force",
+          "maximum": -1035.0,
+          "minimum": -3862.0,
+          "name": "FYW",
+          "scale": 1.0,
+          "unit": "N"
+        },
+        {
+          "description": "Longitudinal force",
+          "maximum": 1213.0,
+          "minimum": -3342.0,
+          "name": "FXW",
+          "scale": 1.0,
+          "unit": "N"
+        },
+        {
+          "description": "vertical force",
+          "maximum": 4000.0,
+          "minimum": 4000.0,
+          "name": "FZW",
+          "scale": 1.0,
+          "unit": "N"
+        },
+        {
+          "description": "Overturning moment",
+          "maximum": 0.08,
+          "minimum": -0.14,
+          "name": "MXW",
+          "scale": 0.01,
+          "unit": "Nm"
+        },
+        {
+          "description": "Aligning moment",
+          "maximum": 0.16,
+          "minimum": -0.25,
+          "name": "MZW",
+          "scale": 0.01,
+          "unit": "Nm"
+        },
+        {
+          "description": "Longitudinslip",
+          "maximum": 3.0,
+          "minimum": -36.0,
+          "name": "LONGSLIP",
+          "scale": 0.01,
+          "unit": "%"
+        },
+        {
+          "description": "Slip angle",
+          "maximum": 5.55,
+          "minimum": 5.55,
+          "name": "SLIPANG",
+          "scale": 0.01,
+          "unit": "deg"
+        },
+        {
+          "description": "Wheel rotation speed",
+          "maximum": 72.77,
+          "minimum": 47.57,
+          "name": "WHROTSPD",
+          "scale": 0.01,
+          "unit": "rad/s"
+        },
+        {
+          "description": "Trajectory velocity",
+          "maximum": 80.24,
+          "minimum": 79.61,
+          "name": "TRAJVELW",
+          "scale": 0.01,
+          "unit": "m/s"
+        },
+        {
+          "description": "Inclination angle",
+          "maximum": 0.56,
+          "minimum": 0.36,
+          "name": "INCLANGL",
+          "scale": 0.01,
+          "unit": "deg"
+        },
+        {
+          "description": "dist. ground - WHEEL centre",
+          "maximum": 299.8,
+          "minimum": 299.7,
+          "name": "DSTGRWHC",
+          "scale": 0.1,
+          "unit": "mm"
+        }
+      ],
+      "coordinate_frame": "W",
+      "domain": "physical_vehicle_testbench",
+      "dynamic_temperature_present": false,
+      "lap_clock_present": false,
+      "measurement_lineage": "KIT_COMB_4FZ000_2P4_5A_0G_0206_27.TDB",
+      "path": "Tire properties/KIT_PLOT_DATA/TDX W/Tydex - 3 COMB Wsys/W LONG 4000/KIT_COMB_4FZ000_2P4_5A_0G_0206_27.TDB",
+      "rows": 35,
+      "sha256": "a466015d1674d00c5129b84c1fbd2882afc9db24331140cf69bc1833619e7a9e",
+      "truth": "PROVIDER_PROCESSED_DRUM_CURVATURE_CORRECTED"
+    },
+    {
+      "absolute_clock_present": false,
+      "channels": [
+        {
+          "description": "Lateral force",
+          "maximum": -925.0,
+          "minimum": -3962.0,
+          "name": "FYW",
+          "scale": 1.0,
+          "unit": "N"
+        },
+        {
+          "description": "Longitudinal force",
+          "maximum": 3166.0,
+          "minimum": -1341.0,
+          "name": "FXW",
+          "scale": 1.0,
+          "unit": "N"
+        },
+        {
+          "description": "vertical force",
+          "maximum": 4000.0,
+          "minimum": 4000.0,
+          "name": "FZW",
+          "scale": 1.0,
+          "unit": "N"
+        },
+        {
+          "description": "Overturning moment",
+          "maximum": 0.24,
+          "minimum": -0.14,
+          "name": "MXW",
+          "scale": 0.01,
+          "unit": "Nm"
+        },
+        {
+          "description": "Aligning moment",
+          "maximum": 0.17,
+          "minimum": -0.62,
+          "name": "MZW",
+          "scale": 0.01,
+          "unit": "Nm"
+        },
+        {
+          "description": "Longitudinslip",
+          "maximum": 36.0,
+          "minimum": -3.0,
+          "name": "LONGSLIP",
+          "scale": 0.01,
+          "unit": "%"
+        },
+        {
+          "description": "Slip angle",
+          "maximum": 5.5600000000000005,
+          "minimum": 5.5600000000000005,
+          "name": "SLIPANG",
+          "scale": 0.01,
+          "unit": "deg"
+        },
+        {
+          "description": "Wheel rotation speed",
+          "maximum": 92.92,
+          "minimum": 69.39,
+          "name": "WHROTSPD",
+          "scale": 0.01,
+          "unit": "rad/s"
+        },
+        {
+          "description": "Trajectory velocity",
+          "maximum": 80.35000000000001,
+          "minimum": 78.64,
+          "name": "TRAJVELW",
+          "scale": 0.01,
+          "unit": "m/s"
+        },
+        {
+          "description": "Inclination angle",
+          "maximum": 0.44,
+          "minimum": 0.18,
+          "name": "INCLANGL",
+          "scale": 0.01,
+          "unit": "deg"
+        },
+        {
+          "description": "dist. ground - WHEEL centre",
+          "maximum": 299.7,
+          "minimum": 299.5,
+          "name": "DSTGRWHC",
+          "scale": 0.1,
+          "unit": "mm"
+        }
+      ],
+      "coordinate_frame": "W",
+      "domain": "physical_vehicle_testbench",
+      "dynamic_temperature_present": false,
+      "lap_clock_present": false,
+      "measurement_lineage": "KIT_COMB_4FZ000_2P4_5A_0G_0206_28.TDA",
+      "path": "Tire properties/KIT_PLOT_DATA/TDX W/Tydex - 3 COMB Wsys/W LONG 4000/KIT_COMB_4FZ000_2P4_5A_0G_0206_28.TDA",
+      "rows": 35,
+      "sha256": "193c759015cd8db6a101a9881b016dc708b88e262fec47c7cf61029bb0bb9100",
+      "truth": "PROVIDER_PROCESSED_DRUM_CURVATURE_CORRECTED"
+    },
+    {
+      "absolute_clock_present": false,
+      "channels": [
+        {
+          "description": "Lateral force",
+          "maximum": -1373.0,
+          "minimum": -2109.0,
+          "name": "FYW",
+          "scale": 1.0,
+          "unit": "N"
+        },
+        {
+          "description": "Longitudinal force",
+          "maximum": 466.0,
+          "minimum": -6066.0,
+          "name": "FXW",
+          "scale": 1.0,
+          "unit": "N"
+        },
+        {
+          "description": "vertical force",
+          "maximum": 6000.0,
+          "minimum": 6000.0,
+          "name": "FZW",
+          "scale": 1.0,
+          "unit": "N"
+        },
+        {
+          "description": "Overturning moment",
+          "maximum": 0.34,
+          "minimum": -0.11,
+          "name": "MXW",
+          "scale": 0.01,
+          "unit": "Nm"
+        },
+        {
+          "description": "Aligning moment",
+          "maximum": 0.81,
+          "minimum": 0.22,
+          "name": "MZW",
+          "scale": 0.01,
+          "unit": "Nm"
+        },
+        {
+          "description": "Longitudinslip",
+          "maximum": 0.5,
+          "minimum": -10.0,
+          "name": "LONGSLIP",
+          "scale": 0.01,
+          "unit": "%"
+        },
+        {
+          "description": "Slip angle",
+          "maximum": 1.08,
+          "minimum": 1.08,
+          "name": "SLIPANG",
+          "scale": 0.01,
+          "unit": "deg"
+        },
+        {
+          "description": "Wheel rotation speed",
+          "maximum": 71.63,
+          "minimum": 63.120000000000005,
+          "name": "WHROTSPD",
+          "scale": 0.01,
+          "unit": "rad/s"
+        },
+        {
+          "description": "Trajectory velocity",
+          "maximum": 80.14,
+          "minimum": 78.37,
+          "name": "TRAJVELW",
+          "scale": 0.01,
+          "unit": "m/s"
+        },
+        {
+          "description": "Inclination angle",
+          "maximum": 0.74,
+          "minimum": 0.55,
+          "name": "INCLANGL",
+          "scale": 0.01,
+          "unit": "deg"
+        },
+        {
+          "description": "dist. ground - WHEEL centre",
+          "maximum": 293.1,
+          "minimum": 292.90000000000003,
+          "name": "DSTGRWHC",
+          "scale": 0.1,
+          "unit": "mm"
+        }
+      ],
+      "coordinate_frame": "W",
+      "domain": "physical_vehicle_testbench",
+      "dynamic_temperature_present": false,
+      "lap_clock_present": false,
+      "measurement_lineage": "KIT_COMB_6FZ000_2P4_1A_0G_0206_21.TDB",
+      "path": "Tire properties/KIT_PLOT_DATA/TDX W/Tydex - 3 COMB Wsys/W LONG 6000/KIT_COMB_6FZ000_2P4_1A_0G_0206_21.TDB",
+      "rows": 14,
+      "sha256": "29767db5bc1026e247659d69efbd7d2284c65605300b025df15a96011cfd80dc",
+      "truth": "PROVIDER_PROCESSED_DRUM_CURVATURE_CORRECTED"
+    },
+    {
+      "absolute_clock_present": false,
+      "channels": [
+        {
+          "description": "Lateral force",
+          "maximum": -841.0,
+          "minimum": -2133.0,
+          "name": "FYW",
+          "scale": 1.0,
+          "unit": "N"
+        },
+        {
+          "description": "Longitudinal force",
+          "maximum": 5557.0,
+          "minimum": -2032.0,
+          "name": "FXW",
+          "scale": 1.0,
+          "unit": "N"
+        },
+        {
+          "description": "vertical force",
+          "maximum": 6000.0,
+          "minimum": 6000.0,
+          "name": "FZW",
+          "scale": 1.0,
+          "unit": "N"
+        },
+        {
+          "description": "Overturning moment",
+          "maximum": 0.22,
+          "minimum": 0.01,
+          "name": "MXW",
+          "scale": 0.01,
+          "unit": "Nm"
+        },
+        {
+          "description": "Aligning moment",
+          "maximum": 0.8300000000000001,
+          "minimum": -0.27,
+          "name": "MZW",
+          "scale": 0.01,
+          "unit": "Nm"
+        },
+        {
+          "description": "Longitudinslip",
+          "maximum": 14.0,
+          "minimum": -1.25,
+          "name": "LONGSLIP",
+          "scale": 0.01,
+          "unit": "%"
+        },
+        {
+          "description": "Slip angle",
+          "maximum": 1.08,
+          "minimum": 1.08,
+          "name": "SLIPANG",
+          "scale": 0.01,
+          "unit": "deg"
+        },
+        {
+          "description": "Wheel rotation speed",
+          "maximum": 77.71000000000001,
+          "minimum": 70.55,
+          "name": "WHROTSPD",
+          "scale": 0.01,
+          "unit": "rad/s"
+        },
+        {
+          "description": "Trajectory velocity",
+          "maximum": 80.27,
+          "minimum": 76.75,
+          "name": "TRAJVELW",
+          "scale": 0.01,
+          "unit": "m/s"
+        },
+        {
+          "description": "Inclination angle",
+          "maximum": 0.88,
+          "minimum": 0.45,
+          "name": "INCLANGL",
+          "scale": 0.01,
+          "unit": "deg"
+        },
+        {
+          "description": "dist. ground - WHEEL centre",
+          "maximum": 293.1,
+          "minimum": 292.8,
+          "name": "DSTGRWHC",
+          "scale": 0.1,
+          "unit": "mm"
+        }
+      ],
+      "coordinate_frame": "W",
+      "domain": "physical_vehicle_testbench",
+      "dynamic_temperature_present": false,
+      "lap_clock_present": false,
+      "measurement_lineage": "KIT_COMB_6FZ000_2P4_1A_0G_0206_22.TDA",
+      "path": "Tire properties/KIT_PLOT_DATA/TDX W/Tydex - 3 COMB Wsys/W LONG 6000/KIT_COMB_6FZ000_2P4_1A_0G_0206_22.TDA",
+      "rows": 19,
+      "sha256": "1d091023f6752a8ea426d33af094c3f785741be41b7de9ff051b7cab95efaf11",
+      "truth": "PROVIDER_PROCESSED_DRUM_CURVATURE_CORRECTED"
+    },
+    {
+      "absolute_clock_present": false,
+      "channels": [
+        {
+          "description": "Lateral force",
+          "maximum": -2821.0,
+          "minimum": -5413.0,
+          "name": "FYW",
+          "scale": 1.0,
+          "unit": "N"
+        },
+        {
+          "description": "Longitudinal force",
+          "maximum": 1349.0,
+          "minimum": -4692.0,
+          "name": "FXW",
+          "scale": 1.0,
+          "unit": "N"
+        },
+        {
+          "description": "vertical force",
+          "maximum": 6000.0,
+          "minimum": 6000.0,
+          "name": "FZW",
+          "scale": 1.0,
+          "unit": "N"
+        },
+        {
+          "description": "Overturning moment",
+          "maximum": -0.09,
+          "minimum": -0.37,
+          "name": "MXW",
+          "scale": 0.01,
+          "unit": "Nm"
+        },
+        {
+          "description": "Aligning moment",
+          "maximum": 0.52,
+          "minimum": 0.01,
+          "name": "MZW",
+          "scale": 0.01,
+          "unit": "Nm"
+        },
+        {
+          "description": "Longitudinslip",
+          "maximum": 2.0,
+          "minimum": -16.0,
+          "name": "LONGSLIP",
+          "scale": 0.01,
+          "unit": "%"
+        },
+        {
+          "description": "Slip angle",
+          "maximum": 5.18,
+          "minimum": 5.18,
+          "name": "SLIPANG",
+          "scale": 0.01,
+          "unit": "deg"
+        },
+        {
+          "description": "Wheel rotation speed",
+          "maximum": 72.03,
+          "minimum": 59.27,
+          "name": "WHROTSPD",
+          "scale": 0.01,
+          "unit": "rad/s"
+        },
+        {
+          "description": "Trajectory velocity",
+          "maximum": 79.75,
+          "minimum": 78.83,
+          "name": "TRAJVELW",
+          "scale": 0.01,
+          "unit": "m/s"
+        },
+        {
+          "description": "Inclination angle",
+          "maximum": 0.6900000000000001,
+          "minimum": 0.48,
+          "name": "INCLANGL",
+          "scale": 0.01,
+          "unit": "deg"
+        },
+        {
+          "description": "dist. ground - WHEEL centre",
+          "maximum": 291.0,
+          "minimum": 290.90000000000003,
+          "name": "DSTGRWHC",
+          "scale": 0.1,
+          "unit": "mm"
+        }
+      ],
+      "coordinate_frame": "W",
+      "domain": "physical_vehicle_testbench",
+      "dynamic_temperature_present": false,
+      "lap_clock_present": false,
+      "measurement_lineage": "KIT_COMB_6FZ000_2P4_5A_0G_0206_23.TDB",
+      "path": "Tire properties/KIT_PLOT_DATA/TDX W/Tydex - 3 COMB Wsys/W LONG 6000/KIT_COMB_6FZ000_2P4_5A_0G_0206_23.TDB",
+      "rows": 22,
+      "sha256": "8b4b7facac7a26a8ebaaffdc2d1526c3e6b072d1f455ce3e0828da8591c79de9",
+      "truth": "PROVIDER_PROCESSED_DRUM_CURVATURE_CORRECTED"
+    },
+    {
+      "absolute_clock_present": false,
+      "channels": [
+        {
+          "description": "Lateral force",
+          "maximum": -1815.0,
+          "minimum": -5427.0,
+          "name": "FYW",
+          "scale": 1.0,
+          "unit": "N"
+        },
+        {
+          "description": "Longitudinal force",
+          "maximum": 4296.0,
+          "minimum": -1534.0,
+          "name": "FXW",
+          "scale": 1.0,
+          "unit": "N"
+        },
+        {
+          "description": "vertical force",
+          "maximum": 6000.0,
+          "minimum": 6000.0,
+          "name": "FZW",
+          "scale": 1.0,
+          "unit": "N"
+        },
+        {
+          "description": "Overturning moment",
+          "maximum": -0.01,
+          "minimum": -0.48,
+          "name": "MXW",
+          "scale": 0.01,
+          "unit": "Nm"
+        },
+        {
+          "description": "Aligning moment",
+          "maximum": 0.46,
+          "minimum": -0.6,
+          "name": "MZW",
+          "scale": 0.01,
+          "unit": "Nm"
+        },
+        {
+          "description": "Longitudinslip",
+          "maximum": 22.0,
+          "minimum": -2.0,
+          "name": "LONGSLIP",
+          "scale": 0.01,
+          "unit": "%"
+        },
+        {
+          "description": "Slip angle",
+          "maximum": 5.18,
+          "minimum": 5.18,
+          "name": "SLIPANG",
+          "scale": 0.01,
+          "unit": "deg"
+        },
+        {
+          "description": "Wheel rotation speed",
+          "maximum": 82.10000000000001,
+          "minimum": 68.14,
+          "name": "WHROTSPD",
+          "scale": 0.01,
+          "unit": "rad/s"
+        },
+        {
+          "description": "Trajectory velocity",
+          "maximum": 77.9,
+          "minimum": 75.82000000000001,
+          "name": "TRAJVELW",
+          "scale": 0.01,
+          "unit": "m/s"
+        },
+        {
+          "description": "Inclination angle",
+          "maximum": 0.77,
+          "minimum": 0.54,
+          "name": "INCLANGL",
+          "scale": 0.01,
+          "unit": "deg"
+        },
+        {
+          "description": "dist. ground - WHEEL centre",
+          "maximum": 290.90000000000003,
+          "minimum": 290.8,
+          "name": "DSTGRWHC",
+          "scale": 0.1,
+          "unit": "mm"
+        }
+      ],
+      "coordinate_frame": "W",
+      "domain": "physical_vehicle_testbench",
+      "dynamic_temperature_present": false,
+      "lap_clock_present": false,
+      "measurement_lineage": "KIT_COMB_6FZ000_2P4_5A_0G_0206_24.TDA",
+      "path": "Tire properties/KIT_PLOT_DATA/TDX W/Tydex - 3 COMB Wsys/W LONG 6000/KIT_COMB_6FZ000_2P4_5A_0G_0206_24.TDA",
+      "rows": 27,
+      "sha256": "e4f7a78842a112278c62a0803409779012f11b5168418235fb8edea8945ccd43",
+      "truth": "PROVIDER_PROCESSED_DRUM_CURVATURE_CORRECTED"
+    }
+  ],
+  "data_license": "CC-BY-NC-SA-4.0",
+  "distinct_measurement_lineages": 32,
+  "export_rows": 1858,
+  "inner_zip_sha256": "5ffe1c57663f94a85c42498dcd83d875a1263858a8bd6e67970039b06ffb1353",
+  "limitations": [
+    "Road tyre measurements, not Formula 1 tyres.",
+    "H/W coordinate exports are paired views, not independent experiments.",
+    "Reported scale factors are applied; native units and frames are retained.",
+    "No dynamic tyre temperatures, causal lap clocks or continuous racing stints.",
+    "No force calibration fitted and no forecasting benefit established."
+  ],
+  "paired_coordinate_lineages": 28,
+  "physical_calibration_claim": false,
+  "r041_training_source": false,
+  "schema": "apex-kit-tyre-force-inspection-v1",
+  "separate_simulation_files": [
+    {
+      "bytes": 1122,
+      "domain": "simulated_racing",
+      "path": "Slalom course/README.txt",
+      "sha256": "2cf38ed797d2c5af0ff8c81137bb3eccfeb01970dc2add262cfda4e963cb5972"
+    },
+    {
+      "bytes": 183506,
+      "domain": "simulated_racing",
+      "path": "Slalom course/VehicleDynamics_Handling_Slalom_FL_100Hz.csv",
+      "sha256": "2226c8b66aa46e48feba6731a3a956daafddc8a776fdb4e04cae1bba0a08c2e4"
+    },
+    {
+      "bytes": 185298,
+      "domain": "simulated_racing",
+      "path": "Slalom course/VehicleDynamics_Handling_Slalom_FR_100Hz.csv",
+      "sha256": "245f8072a380a45f816b42c05a7803b78fb1d1e13c583b1b9730109c182b08c0"
+    }
+  ],
+  "source": "https://doi.org/10.35097/p0rr2jc5wmf0drf8",
+  "source_sha256_lf": "9768b3b3f464f4c7bb3f5c3443d094644c9421d10318ec249da3e6b0b483fae1",
+  "unpaired_coordinate_lineages": [
+    "KIT_COMB_1FZ250_2P4_1A_0G_0206_29.TDB",
+    "KIT_COMB_1FZ250_2P4_1A_0G_0206_30.TDA",
+    "KIT_COMB_1FZ250_2P4_5A_0G_0206_31.TDB",
+    "KIT_COMB_1FZ250_2P4_5A_0G_0206_32.TDA"
+  ]
+}

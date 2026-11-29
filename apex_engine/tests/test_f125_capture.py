@@ -85,3 +85,14 @@ def test_game_capture_refuses_new_wire_format_and_stops_at_byte_budget(tmp_path)
     with pytest.raises(CaptureBudgetReached):
         writer.append(raw, 1)
     assert writer.finish("BYTE_LIMIT")["raw_bytes"] == 0
+
+
+def test_tyre_sets_for_another_car_are_not_player_observations():
+    raw = packet(12, 231, player=1)
+    raw[29] = 2
+    raw[29+201] = 4
+    assert decode(raw)["player_observations"] is None
+    raw[29] = 1
+    assert decode(raw)["player_observations"]["fitted_tyre_set_index"] == 4
+    raw[29+201] = 255
+    assert decode(raw)["player_observations"]["fitted_tyre_set_index"] is None

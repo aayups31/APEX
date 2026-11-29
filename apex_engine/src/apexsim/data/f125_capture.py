@@ -75,7 +75,8 @@ def decode(payload):
         values = {"tyre_wear_percent": dict(zip(WHEELS, v, strict=True))}
     elif packet == 12:
         car, fitted = payload[start], payload[start+201]
-        values = {"car_index": car, "fitted_tyre_set_index": fitted if fitted < 20 else None}
+        if car == player:
+            values = {"car_index": car, "fitted_tyre_set_index": fitted if fitted < 20 else None}
     elif packet == 1:
         v = struct.unpack_from("<BbbBHBbB", payload, start)
         values = {"weather_code": v[0], "track_temperature_degC": v[1], "air_temperature_degC": v[2],
