@@ -1,0 +1,52 @@
+{
+  "ci": {
+    "jobs": [
+      {
+        "conclusion": "success",
+        "job_id": 141089712507,
+        "python": "3.11",
+        "tests_passed": 950
+      },
+      {
+        "conclusion": "success",
+        "job_id": 141089712847,
+        "python": "3.12",
+        "tests_passed": 950
+      }
+    ],
+    "run_id": 46180820429,
+    "url": "https://github.com/aayups31/APEX/actions/runs/46180820429"
+  },
+  "content_sha256": "7bb04ca87ee518a1d7bd51b871b78f7625922197d2114abe7f201cc06c5896f5",
+  "development_qualified": false,
+  "evidence": {
+    "compound-v35-development.json": "8adccdfb5ee75c3939168433452f66c6fb6822eb43a66d6162fb749cb2cb5ef7",
+    "compound-v35-failure-audit.json": "dfa78114e5e855fd2e2bdf9566afb65e462ff431c3bc22184f9908a8c4696976",
+    "compound-v35-thermal-features.json": "2f9fc3ccd9ede7401b09dbc14cf8f931215397b1a330b9e3d5c10aaccaaf768f"
+  },
+  "fresh_confirmation_run": false,
+  "local": {
+    "duration_s": 2421.82,
+    "lint_passed": true,
+    "python": "3.12.12",
+    "tests_failed": 0,
+    "tests_passed": 950,
+    "working_directory": "apex_engine"
+  },
+  "next_experiment": "Test measured cutoff tyre-state value for pace targets at offsets 7-9 laps in independent continuous external sessions, before masked state reconstruction and the original F1 gates.",
+  "package_observer_source_matches": true,
+  "packages": {
+    "apexsim-0.4.0-py3-none-any.whl": {
+      "bytes": 473914,
+      "sha256": "c2541b8964e1838a5b0439d99c21f07879ba8b5b96d92de540e38aa7e3dd03e0"
+    },
+    "apexsim-0.4.0.tar.gz": {
+      "bytes": 531675,
+      "sha256": "e55f49b257224a82327b7e37ebed9e3e950bff2274e6202669a7021af1542068"
+    }
+  },
+  "r041_closed": false,
+  "schema": "apex-r041-v35-implementation-verification-v1",
+  "source_commit": "0f3ac82ea82bf49c0816b111e4282c5790ea3936",
+  "verification_date": "2026-11-28"
+}

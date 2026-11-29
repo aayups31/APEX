@@ -668,7 +668,15 @@
         ]
       }
     ],
-    "source_ci_passed": false,
+    "source_ci_passed": true,
+    "latest_implementation_verification": {
+      "evidence": "docs/verification/compound-v35-verification.json",
+      "source_commit": "0f3ac82ea82bf49c0816b111e4282c5790ea3936",
+      "run_id": 46180820429,
+      "tests_per_python": 950,
+      "python_versions": ["3.11", "3.12"],
+      "ci_status": "SUCCESS"
+    },
     "next_required_work": "Acquire synchronized measured tyre state and continuous timed stints spanning the true 7-9-lap forecast offsets. Test privileged cutoff-state value on independent sessions before masked reconstruction, then the unchanged F1 development gate and fresh confirmation.",
     "v11_development_summary": "docs/verification/compound-v11-development-summary.json",
     "prior_v10_review": {

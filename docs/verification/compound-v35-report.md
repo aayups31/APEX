@@ -77,6 +77,18 @@ R041's 7–9-lap target horizon.
 
 ## Verification and next decision
 
+Final implementation verification completed at commit
+`0f3ac82ea82bf49c0816b111e4282c5790ea3936`. All **950 tests passed**
+locally from the engine directory, and all 950 passed on each of Python
+3.11 and 3.12. Both CI jobs completed successfully, including package
+builds, scientific replays and the remaining smoke workflows.
+[Successful CI run](https://github.com/aayups31/APEX/actions/runs/46180820429) ·
+[Verification receipt](compound-v35-verification.json)
+The local wheel and source distribution also built successfully and each
+contained the exact tested thermal observer source. This verifies the
+software and evidence pipeline. The development prediction result above
+still fails R041's acceptance gate.
+
 Two native extractions produced identical feature values, forecasts and
 decisions. After binding the thermal parameters in the receipt, the
 offline model replay reproduced the final result bytes. Tests check
