@@ -5,6 +5,10 @@ player-car observations. It is tested with deliberately labelled protocol
 fixtures. No genuine game recording, controlled stint or training result
 has been collected: the project owner does not currently have F1 25.
 Parser repositories do not supply the game or create an experimental corpus.
+An additional [local UDP protocol-fixture smoke test](../verification/motorsport-f125-loopback-smoke.json)
+exercises the real CLI receiver: six datagrams are retained, three valid
+player telemetry packets decode, and three deliberately invalid packets
+survive lossless replay. Its source is explicitly a test fixture.
 
 ## Capture
 

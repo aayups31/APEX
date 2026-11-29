@@ -69,13 +69,18 @@ versus R035, with all eight final cases passing and44 exactly regenerated runs.
 Worst nominal peak error increases from.326m to.383m; the analytic expert remains
 equally accurate. All713 tests pass locally and on Python3.11/3.12 CI.
 R037 recovery, R038 fallback confirmation, and R039 tyre heat balance are complete for their research scopes. R040 wear coupling passed its replay gate. R041 compound crossover remains open.
-The latest R041 investigation keeps all 393 targets fixed while testing
-later observation cutoffs and fresh alternative models. The TCN ensemble
-passes 10 of 24 races and lowers macro error to 0.418 s from 0.444 s,
-but repairs none of the seven persistent failures. Its improvement interval
-includes zero. Chronos-2 and a compact pace-regime model perform worse.
-The qualifying forecast targets remain 7–9 laps after the original cutoff.
-[R041 development review](../verification/compound-v36-v37-report.md).
+The latest R041 investigation trains full-stint GRU and Gaussian RSSM
+residual forecasts on 24,942 clean laps in a source-bound Parquet lake.
+Both pass 10 of 24 races; macro contrast errors are 0.425 and 0.441 s
+against the frozen baseline's 0.444 s. The earlier TCN remains better
+on average at 0.418 s. None repairs the seven persistent failures.
+The RSSM's nominal 80% intervals cover only 50.21% of target laps.
+All 48 GRU/RSSM checkpoints reproduce their forecasts and original gates.
+The targets remain 7–9 laps after the original cutoff, with confirmation
+sealed. A separate road-sensor lake, DuckDB catalogue and fixture-tested
+F1 25 capture pipeline support further qualified research; no actual game
+recordings or identified physical world model follow from this pass.
+[R041 development review](../verification/compound-v38-report.md).
 These scoped component completions do not promote formal maturity.
 Benchmark reservation alone is not acquired benchmark telemetry;
 the production kernel remains R0 and a separate R2 review is still required.

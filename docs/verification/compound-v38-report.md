@@ -19,7 +19,8 @@ No future controls or observed future pace enter imagination.
 
 The [F1 lake receipt](motorsport-f1-lake.json) records 24,942 clean laps
 from the 28 already opened events, with 11,092 consecutive twelve-lap
-windows before outer-fold exclusions. Windows overlap and are not
+windows before outer-fold exclusions. These span 958 of 1,262 clean
+stints and only 28 event/session pairs. Windows overlap and are not
 independent observations. The training loss weights races equally and
 stints equally within race. All permanent benchmark weekends remain
 excluded. No new race outcomes were acquired for this comparison.
@@ -120,6 +121,23 @@ the complete proposed world-model architecture will solve them.
 Raw archives, Parquet, the SQL database, audio metadata payloads and model
 checkpoints stay in ignored local cache paths. Git contains code, schemas,
 tests, hashes, rights records and aggregate scientific evidence.
+
+## Implementation verification
+
+The [verification receipt](compound-v38-verification.json) binds the two
+model results, checkpoint audits, data-source receipts and package builds.
+[CI for implementation commit 2a97dc5](https://github.com/aayups31/APEX/actions/runs/46213072311)
+passes 974 tests on each of Python 3.11 and 3.12, plus all existing workflow
+replay, benchmark-reservation, physics, strategy and policy verification
+steps. Local wheel and source-distribution builds succeed; the wheel's
+three new runtime modules match current source after newline normalization.
+The subsequent KIT attribution-only change passes both focused force-source
+tests locally. All runtime and test lint checks pass.
+
+The capture CLI also passes an actual loopback UDP smoke test with six
+explicitly fixture-origin datagrams, including three deliberately invalid
+packets. All six survive raw replay. This is no claim of a real game session.
+Implementation checks pass while R041's forecasting acceptance remains unmet.
 
 ## Remaining decisions
 

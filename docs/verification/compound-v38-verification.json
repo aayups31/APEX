@@ -1,0 +1,90 @@
+{
+  "actual_game_recordings": 0,
+  "additional_metadata_change": {
+    "commit": "b46ad2039771ea2e7555722c2107efb56f49efe3",
+    "local_focused_seconds": 8.73,
+    "local_focused_tests_passed": 2,
+    "scope": "KIT dataset attribution records and equivalent XML rights lookup"
+  },
+  "ci": {
+    "jobs": [
+      {
+        "conclusion": "success",
+        "job_id": 141190894666,
+        "python": "3.11",
+        "tests_passed": 974
+      },
+      {
+        "conclusion": "success",
+        "job_id": 141190894907,
+        "python": "3.12",
+        "tests_passed": 974
+      }
+    ],
+    "run_id": 46213072311,
+    "url": "https://github.com/aayups31/APEX/actions/runs/46213072311"
+  },
+  "content_sha256": "35d726a307874e3eccb2d02736ee98c28fd823aaa7249c7e47509fdb04c99be7",
+  "development_comparisons_per_family": 393,
+  "development_qualified": false,
+  "event_label_gates_per_family": 48,
+  "evidence": {
+    "compound-v38-gru-audit.json": "e8cd31f2cf348858420a3ca2359fcf7b62b760fb779f0f8afd1e38a2cc2dba88",
+    "compound-v38-gru.json": "9d1d6bd415721d97730b1214529f94229b20d3b83e20cfdc8cdea6a46933e3f2",
+    "compound-v38-rssm-audit.json": "97408816c12a36e775822fb57f85380eb0d233a25ed390c050d059b58c2b505c",
+    "compound-v38-rssm.json": "e8164b4475149edd37f393706bafa698e82bf11d57ce71c00f173bd3e37ca057",
+    "motorsport-catalog.json": "cb34cd8a054adb7e02cc3bcd723cb61b2e43042d4e6d67aad0b551a61d1bb9d6",
+    "motorsport-f1-lake.json": "58069d30047686da209a5b5d887e5120e7ac7b49c09f16d7c0f44686877aa33a",
+    "motorsport-f125-loopback-smoke.json": "79549f49f56c2b067b7f1c422fe0a2c5d21261c27816239a7a8231cfcd286da6",
+    "motorsport-f1audio-inspection.json": "e001955e612197265adbe23fe98fb7765437f0e60e1391ff496b3751724470cb",
+    "motorsport-kit-force-inspection.json": "5c7f1478f877ac5663dcee9e1a82d46da155b746522099e4dd9eeb9493dedc34",
+    "motorsport-road-sensor-acquisition.json": "392424e08abdbe2c97afd9ec9255faa05bc46c7f55b477e39902a5d642648c08",
+    "motorsport-source-inventory.json": "3a15163a85522c12abb683f44e5992a8c91b572f9740f2949982871559051d69"
+  },
+  "forecast_replays": 786,
+  "fresh_confirmation_run": false,
+  "local": {
+    "all_runtime_and_test_lint_passed": true,
+    "new_feature_targeted_runs": [
+      {
+        "passed": 12,
+        "scope": "initial_capture_lake_dynamics",
+        "seconds": 24.53
+      },
+      {
+        "passed": 5,
+        "scope": "final_capture_identity_guard",
+        "seconds": 20.6
+      },
+      {
+        "passed": 2,
+        "scope": "force_units_archive_integrity_domain_separation",
+        "seconds": 21.21
+      }
+    ]
+  },
+  "model_checkpoints_reloaded": 48,
+  "original_gate_decisions_reproduced": true,
+  "package_build": {
+    "content_sha256": "95de25160b9f0b8de654850af509efe706e557b58fe382127814e7ac989d8acb",
+    "files": {
+      "apexsim-0.4.0-py3-none-any.whl": "3afef4a13e1879d255143b346848e1252c352fc95cffe7cb893b0d879f628669",
+      "apexsim-0.4.0.tar.gz": "1df53574e4527c3a38a0b101cf8af95843a00337e23549bba2d15f78506dafa8"
+    },
+    "runtime_modules": {
+      "data/f125_capture.py": "1466f3661ed30bcdcd65f2fbd3aa52e7fb174dc192a86e0b5f54374a050c5790",
+      "data/motorsport_lake.py": "0730804d2910ec083913eda7c0aca75a4372230f5cee391a19bb2e1cff9733ec",
+      "research/pace_dynamics.py": "25449d1106bbd18bff62440dc64901e99b5600ba6aa9d4bc9607aba1adc66964"
+    },
+    "runtime_sources_match": true,
+    "schema": "apex-v38-package-build-verification-v1",
+    "wheel_and_sdist_built": true
+  },
+  "production_promotion": false,
+  "r041_closed": false,
+  "sampled_diagnostics_reproduced": true,
+  "schema": "apex-r041-v38-implementation-verification-v1",
+  "source_commit": "2a97dc518d0d71a46b6b93629bd1726411adf2bd",
+  "udp_loopback_test_truth": "TEST_FIXTURE",
+  "verification_date": "2026-11-28"
+}

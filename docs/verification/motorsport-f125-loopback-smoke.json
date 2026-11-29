@@ -1,0 +1,16 @@
+{
+  "actual_game_session": false,
+  "capture_manifest_sha256": "ec0422d25831a0a66aeae642f9adf5a525272e045fd9baf0f00d9275eb09861c",
+  "cli_exit_code": 0,
+  "content_sha256": "79549f49f56c2b067b7f1c422fe0a2c5d21261c27816239a7a8231cfcd286da6",
+  "deliberately_invalid_packets": 3,
+  "domain": "simulated_racing",
+  "lossless_replay_verified": true,
+  "player_speed_mps_verified": 50,
+  "raw_datagrams_preserved": 6,
+  "schema": "apex-f125-loopback-protocol-fixture-smoke-v1",
+  "truth": "TEST_FIXTURE",
+  "twelve_lap_coverage_verified": false,
+  "udp_loopback_verified": true,
+  "valid_telemetry_packets": 3
+}

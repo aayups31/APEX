@@ -356,7 +356,10 @@
     "implementation_ci_run": 41238903597,
     "full_regression": {
       "passed": 664,
-      "python_versions": ["3.11", "3.12"],
+      "python_versions": [
+        "3.11",
+        "3.12"
+      ],
       "ci_run": 41238903597
     },
     "targeted_tests": 13,
@@ -406,7 +409,10 @@
     "combined_completion_evidence_sha256": "00a92caca463d17c332216b291c931e8f9627357f9e522e3e924c52285fcdc1a",
     "full_regression": {
       "passed": 690,
-      "python_versions": ["3.11", "3.12"],
+      "python_versions": [
+        "3.11",
+        "3.12"
+      ],
       "ci_run": 41243887574
     },
     "implementation_commit": "318ab389099e78a5daa5b6fc4335080eb6584998",
@@ -444,7 +450,10 @@
     "implementation_commit": "7ef09f1ba5a4be5dff9fbe1cec47a415e7350bce",
     "full_regression": {
       "passed": 674,
-      "python_versions": ["3.11", "3.12"],
+      "python_versions": [
+        "3.11",
+        "3.12"
+      ],
       "ci_run": 41242991828
     },
     "limitations": [
@@ -471,7 +480,10 @@
     "summary": "docs/verification/tyre-optimal-control-r042-summary.json",
     "replay": "docs/verification/tyre-optimal-control-r042-replay.json",
     "real_race_validation": false,
-    "real_race_validation_dependencies": ["R041", "R045"],
+    "real_race_validation_dependencies": [
+      "R041",
+      "R045"
+    ],
     "production_promotion": false
   },
   "sector_ers": {
@@ -532,8 +544,14 @@
     "status": "DONE",
     "scope": "HISTORICAL_INCIDENT_AND_MECHANICAL_RETIREMENTS",
     "report": "docs/verification/retirement-causes-r048-report.md",
-    "training_seasons": [2022, 2023],
-    "evaluated_seasons": [2024, 2025],
+    "training_seasons": [
+      2022,
+      2023
+    ],
+    "evaluated_seasons": [
+      2024,
+      2025
+    ],
     "held_out_races": 44,
     "fresh_confirmation": false,
     "production_promotion": false
@@ -573,13 +591,13 @@
   "compound_crossover": {
     "backlog_id": "R041",
     "status": "IN_PROGRESS",
-    "candidate": "v37_tcn_ensemble",
-    "decision": "REJECT_FULL_GATE_WITH_MODEST_PACE_IMPROVEMENT",
-    "report": "docs/verification/compound-v36-v37-report.md",
-    "development_summary": "docs/verification/compound-v37-tcn.json",
+    "candidate": "v38_rssm_residual",
+    "decision": "REJECT_FULL_GATE_AND_UNCALIBRATED_UNCERTAINTY",
+    "report": "docs/verification/compound-v38-report.md",
+    "development_summary": "docs/verification/compound-v38-rssm.json",
     "sector_traffic_study": "docs/verification/compound-v30-development.json",
     "shared_shift_reachability": "docs/verification/compound-common-shift-audit.json",
-    "revisit_trigger": "A new car-specific input available at forecast time with plausible coverage of the persistent failures. Screen those seven races, then run the full development gate and fresh confirmation if qualified.",
+    "revisit_trigger": "A qualified expanded temporal corpus or new car-specific pre-cutoff observations, with verified independent session coverage; architecture changes alone have not repaired the persistent failures.",
     "latest_outlap_experiment": {
       "report": "docs/verification/compound-v32-report.md",
       "passed_races": 9,
@@ -640,7 +658,7 @@
       "9896",
       "9912",
       "9928",
-      "9955",
+      "9987",
       "9998",
       "F1_2023_R14",
       "F1_2023_R15",
@@ -658,16 +676,19 @@
         ]
       }
     ],
-    "source_ci_passed": false,
+    "source_ci_passed": true,
     "latest_implementation_verification": {
-      "evidence": "docs/verification/compound-v35-verification.json",
-      "source_commit": "0f3ac82ea82bf49c0816b111e4282c5790ea3936",
-      "run_id": 46180820429,
-      "tests_per_python": 950,
-      "python_versions": ["3.11", "3.12"],
+      "evidence": "docs/verification/compound-v38-verification.json",
+      "source_commit": "2a97dc518d0d71a46b6b93629bd1726411adf2bd",
+      "run_id": 46213072311,
+      "tests_per_python": 974,
+      "python_versions": [
+        "3.11",
+        "3.12"
+      ],
       "ci_status": "SUCCESS"
     },
-    "next_required_work": "Investigate original-cutoff TCN residuals and car-specific intervening changes. Test richer causal dynamics or observed controls with fixed recipes; estimate fuel/evolution only from pre-cutoff data. Keep measured-state tests at the actual +7/+8/+9 horizon. Full development success and fresh confirmation remain required.",
+    "next_required_work": "Freeze expanded 2022-2025 session acquisition and split exclusions; qualify source rights and independent twelve-lap coverage. Build causal car/field context joins with sensor masks and available-at clocks, then register an incremental dynamics and uncertainty-calibration ablation. Require full original development success and fresh confirmation before closure.",
     "v11_development_summary": "docs/verification/compound-v11-development-summary.json",
     "prior_v10_review": {
       "backlog_id": "R041",
@@ -871,7 +892,10 @@
       "status": "SUCCESS",
       "source_commit": "58314f2b8c52e0b3ae269d11a2a2fee9e96e1ebe",
       "run_id": 45934741805,
-      "python_versions": ["3.11", "3.12"],
+      "python_versions": [
+        "3.11",
+        "3.12"
+      ],
       "tests_per_python": 908
     },
     "prior_decision_loss_review": {
@@ -930,6 +954,43 @@
       "chronos_reference_covariate_races_passing": 2,
       "tcn_improvement_confidence_interval_includes_zero": true,
       "pretrained_contamination_exclusion_verified": false
+    },
+    "training_windows_scope": "ORIGINAL_COMPOUND_COMPARISON_COHORT",
+    "full_stint_dynamics": {
+      "protocol": "research/protocols/COMPOUND_RESIDUAL_RSSM_V38.md",
+      "clean_laps": 24942,
+      "clean_stints": 1262,
+      "stints_with_twelve_lap_windows": 958,
+      "overlapping_windows": 11092,
+      "event_sessions": 28,
+      "gru_passed_races": 10,
+      "gru_macro_mae_s": 0.4254585206839818,
+      "rssm_passed_races": 10,
+      "rssm_macro_mae_s": 0.4409092969616351,
+      "persistent_failures_repaired": 0,
+      "checkpoints_reloaded": 48,
+      "rssm_nominal_80_coverage": 0.5021204410517388,
+      "rssm_crossover_brier": 0.1626205638468114,
+      "race_excluded_prevalence_brier": 0.1804765337475843,
+      "probability_calibration_accepted": false,
+      "physical_state_identification_achieved": false
+    },
+    "best_development_pace_candidate": {
+      "name": "v37_tcn_ensemble",
+      "macro_mae_s": 0.41824612043425397,
+      "passed_races": 10,
+      "qualified": false,
+      "report": "docs/verification/compound-v36-v37-report.md"
+    },
+    "motorsport_data_foundation": {
+      "catalogue": "docs/research/MOTORSPORT_DATA_ACQUISITION.md",
+      "formula1_laps": 24942,
+      "road_sensor_rows": 630384,
+      "road_recordings": 1755,
+      "external_pace_training_qualified": false,
+      "game_capture": "docs/research/F125_CAPTURE.md",
+      "actual_game_recordings": 0,
+      "raw_data_committed": false
     }
   },
   "tyre_thermal_replay": {
@@ -1003,7 +1064,10 @@
     "targeted_tests": 23,
     "full_regression": {
       "passed": 713,
-      "python_versions": ["3.11", "3.12"],
+      "python_versions": [
+        "3.11",
+        "3.12"
+      ],
       "ci_run": 41350406803
     },
     "follow_up_order": [
@@ -1045,7 +1109,10 @@
     "implementation_ci_run": 41238903597,
     "full_regression": {
       "passed": 664,
-      "python_versions": ["3.11", "3.12"],
+      "python_versions": [
+        "3.11",
+        "3.12"
+      ],
       "ci_run": 41238903597
     },
     "targeted_tests": 17,
