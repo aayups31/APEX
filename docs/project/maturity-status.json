@@ -356,10 +356,7 @@
     "implementation_ci_run": 41238903597,
     "full_regression": {
       "passed": 664,
-      "python_versions": [
-        "3.11",
-        "3.12"
-      ],
+      "python_versions": ["3.11", "3.12"],
       "ci_run": 41238903597
     },
     "targeted_tests": 13,
@@ -409,10 +406,7 @@
     "combined_completion_evidence_sha256": "00a92caca463d17c332216b291c931e8f9627357f9e522e3e924c52285fcdc1a",
     "full_regression": {
       "passed": 690,
-      "python_versions": [
-        "3.11",
-        "3.12"
-      ],
+      "python_versions": ["3.11", "3.12"],
       "ci_run": 41243887574
     },
     "implementation_commit": "318ab389099e78a5daa5b6fc4335080eb6584998",
@@ -450,10 +444,7 @@
     "implementation_commit": "7ef09f1ba5a4be5dff9fbe1cec47a415e7350bce",
     "full_regression": {
       "passed": 674,
-      "python_versions": [
-        "3.11",
-        "3.12"
-      ],
+      "python_versions": ["3.11", "3.12"],
       "ci_run": 41242991828
     },
     "limitations": [
@@ -582,10 +573,10 @@
   "compound_crossover": {
     "backlog_id": "R041",
     "status": "IN_PROGRESS",
-    "candidate": "v35_thermal_memory",
-    "decision": "REJECT_THERMAL_MEMORY_PACE",
-    "report": "docs/verification/compound-v35-report.md",
-    "development_summary": "docs/verification/compound-v35-development.json",
+    "candidate": "v37_tcn_ensemble",
+    "decision": "REJECT_FULL_GATE_WITH_MODEST_PACE_IMPROVEMENT",
+    "report": "docs/verification/compound-v36-v37-report.md",
+    "development_summary": "docs/verification/compound-v37-tcn.json",
     "sector_traffic_study": "docs/verification/compound-v30-development.json",
     "shared_shift_reachability": "docs/verification/compound-common-shift-audit.json",
     "revisit_trigger": "A new car-specific input available at forecast time with plausible coverage of the persistent failures. Screen those seven races, then run the full development gate and fresh confirmation if qualified.",
@@ -649,9 +640,8 @@
       "9896",
       "9912",
       "9928",
-      "9987",
+      "9955",
       "9998",
-      "F1_2023_R01",
       "F1_2023_R14",
       "F1_2023_R15",
       "F1_2024_R03",
@@ -668,7 +658,7 @@
         ]
       }
     ],
-    "source_ci_passed": true,
+    "source_ci_passed": false,
     "latest_implementation_verification": {
       "evidence": "docs/verification/compound-v35-verification.json",
       "source_commit": "0f3ac82ea82bf49c0816b111e4282c5790ea3936",
@@ -677,7 +667,7 @@
       "python_versions": ["3.11", "3.12"],
       "ci_status": "SUCCESS"
     },
-    "next_required_work": "Acquire synchronized measured tyre state and continuous timed stints spanning the true 7-9-lap forecast offsets. Test privileged cutoff-state value on independent sessions before masked reconstruction, then the unchanged F1 development gate and fresh confirmation.",
+    "next_required_work": "Investigate original-cutoff TCN residuals and car-specific intervening changes. Test richer causal dynamics or observed controls with fixed recipes; estimate fuel/evolution only from pre-cutoff data. Keep measured-state tests at the actual +7/+8/+9 horizon. Full development success and fresh confirmation remain required.",
     "v11_development_summary": "docs/verification/compound-v11-development-summary.json",
     "prior_v10_review": {
       "backlog_id": "R041",
@@ -905,6 +895,41 @@
         9
       ],
       "decision": "STOP_UNCALIBRATED_HEAT_PROXY_DIRECTION"
+    },
+    "prior_thermal_review": {
+      "candidate": "v35_thermal_memory",
+      "decision": "REJECT_THERMAL_MEMORY_PACE",
+      "report": "docs/verification/compound-v35-report.md",
+      "development_summary": "docs/verification/compound-v35-development.json"
+    },
+    "latest_predictability_investigation": {
+      "evidence": "docs/verification/compound-v36-development.json",
+      "same_cases": 393,
+      "observed_lengths": [
+        3,
+        5,
+        7,
+        9
+      ],
+      "ridge_passed_races": [
+        9,
+        12,
+        13,
+        17
+      ],
+      "later_cutoffs_diagnostic_only": true
+    },
+    "latest_alternative_forecasts": {
+      "tcn_races_passing": 10,
+      "baseline_races_passing": 9,
+      "supported_races": 24,
+      "tcn_macro_mae_s": 0.41824612043425397,
+      "persistent_failures_repaired": 0,
+      "regime_races_passing": 6,
+      "chronos_three_series_races_passing": 4,
+      "chronos_reference_covariate_races_passing": 2,
+      "tcn_improvement_confidence_interval_includes_zero": true,
+      "pretrained_contamination_exclusion_verified": false
     }
   },
   "tyre_thermal_replay": {
@@ -978,10 +1003,7 @@
     "targeted_tests": 23,
     "full_regression": {
       "passed": 713,
-      "python_versions": [
-        "3.11",
-        "3.12"
-      ],
+      "python_versions": ["3.11", "3.12"],
       "ci_run": 41350406803
     },
     "follow_up_order": [
@@ -1023,10 +1045,7 @@
     "implementation_ci_run": 41238903597,
     "full_regression": {
       "passed": 664,
-      "python_versions": [
-        "3.11",
-        "3.12"
-      ],
+      "python_versions": ["3.11", "3.12"],
       "ci_run": 41238903597
     },
     "targeted_tests": 17,

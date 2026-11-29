@@ -75,3 +75,38 @@ def test_alternative_forecasts_keep_held_out_races_out_of_fits_and_replay_gates(
         assert checked["forecasts"] == 393 and checked["event_labels"] == 48
         assert not checked["qualified"]
         assert not saved["new_holdout_acquisition_allowed"]
+
+
+def test_chronos_covariates_are_completed_reference_observations(monkeypatch):
+    from apexsim.research.evidence import read_json
+
+    monkeypatch.syspath_prepend(str(ROOT/"research/scripts"))
+    study = run_path(str(ROOT/"research/scripts/compound_chronos2.py"))
+    row = read_json(ROOT/"docs/verification/compound-v24-cohort.json")["cases"][0]
+    expected = study["causal_inputs"](row, True)
+    changed = deepcopy(row)
+    changed["current_target_s"] = [999., 999., 999.]
+    changed["actual_s"] = 999.
+    actual = study["causal_inputs"](changed, True)
+    np.testing.assert_array_equal(actual["target"], expected["target"])
+    np.testing.assert_array_equal(actual["future_covariates"]["completed_reference"], expected["future_covariates"]["completed_reference"])
+    assert len(expected["future_covariates"]["completed_reference"]) == 9
+    changed["reference_history"][-1]["end_s"] = row["forecast_at_s"]+1
+    with pytest.raises(ValueError, match="cutoff"):
+        study["causal_inputs"](changed, True)
+
+
+def test_saved_chronos_forecasts_replay_original_gate_without_qualifying_contamination(monkeypatch):
+    from apexsim.research.evidence import check_seal, read_json
+
+    monkeypatch.syspath_prepend(str(ROOT/"research/scripts"))
+    study = run_path(str(ROOT/"research/scripts/compound_chronos2.py"))
+    data, _, _ = study["load_sources"]()
+    for arm in ("multivariate", "reference"):
+        saved = read_json(ROOT/f"docs/verification/compound-v37-chronos-{arm}.json")
+        check_seal(saved)
+        assert saved["source_sha256_lf"] == study["canonical_file_sha"](ROOT/"research/scripts/compound_chronos2.py")
+        assert study["verified"](saved["result"], data)["forecasts"] == 393
+        assert not saved["pretraining_outcome_exclusion_verified"]
+        assert saved["diagnostic_only"]
+        assert not saved["new_holdout_acquisition_allowed"]

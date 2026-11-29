@@ -44,6 +44,9 @@ def run(model_root, reference_covariate=False):
     if version("chronos-forecasting") != "2.2.2":
         raise ValueError("Chronos runtime version differs from registered recipe")
     files = {name: file_sha256(model_root/name) for name in ("config.json", "model.safetensors")}
+    if ((model_root/"model.safetensors").stat().st_size != 477930472
+            or files["model.safetensors"] != "ddcda3c7508bf2528087723e98a20707cc04b7f370ae275a9fd88078ddba4f42"):
+        raise ValueError("Chronos weights differ from pinned publisher size or SHA-256")
     pipe = Chronos2Pipeline.from_pretrained(str(model_root), device_map="cpu", torch_dtype=torch.float32,
                                           trust_remote_code=False, local_files_only=True)
     quantiles = pipe.quantiles
