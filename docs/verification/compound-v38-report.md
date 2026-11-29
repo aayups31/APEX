@@ -9,6 +9,9 @@ TCN. R041 remains IN_PROGRESS and confirmation stays sealed.
 
 ## Frozen experiment and evidence
 
+The [V38 model card](../models/pace-residual-v38.md) records the prediction
+contract, checkpoint scope and limits on physical interpretation.
+
 The [registered V38 recipe](../../research/protocols/COMPOUND_RESIDUAL_RSSM_V38.md)
 observes three laps and imagines nine, scoring only offsets +7/+8/+9.
 It trains dynamics on full clean stints, then fits a residual readout over
@@ -126,13 +129,15 @@ tests, hashes, rights records and aggregate scientific evidence.
 
 The [verification receipt](compound-v38-verification.json) binds the two
 model results, checkpoint audits, data-source receipts and package builds.
-[CI for implementation commit 2a97dc5](https://github.com/aayups31/APEX/actions/runs/46213072311)
+[CI for final source commit b46ad20](https://github.com/aayups31/APEX/actions/runs/46215162765)
 passes 974 tests on each of Python 3.11 and 3.12, plus all existing workflow
 replay, benchmark-reservation, physics, strategy and policy verification
 steps. Local wheel and source-distribution builds succeed; the wheel's
 three new runtime modules match current source after newline normalization.
-The subsequent KIT attribution-only change passes both focused force-source
-tests locally. All runtime and test lint checks pass.
+The KIT attribution change is included in that complete CI run and also
+passes both focused force-source tests locally. The earlier implementation
+CI run also passes 974 tests per Python version. All runtime and test lint
+checks pass.
 
 The capture CLI also passes an actual loopback UDP smoke test with six
 explicitly fixture-origin datagrams, including three deliberately invalid

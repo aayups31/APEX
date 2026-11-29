@@ -679,8 +679,8 @@
     "source_ci_passed": true,
     "latest_implementation_verification": {
       "evidence": "docs/verification/compound-v38-verification.json",
-      "source_commit": "2a97dc518d0d71a46b6b93629bd1726411adf2bd",
-      "run_id": 46213072311,
+      "source_commit": "b46ad2039771ea2e7555722c2107efb56f49efe3",
+      "run_id": 46215162765,
       "tests_per_python": 974,
       "python_versions": [
         "3.11",

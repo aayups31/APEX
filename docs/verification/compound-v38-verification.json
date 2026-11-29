@@ -2,6 +2,7 @@
   "actual_game_recordings": 0,
   "additional_metadata_change": {
     "commit": "b46ad2039771ea2e7555722c2107efb56f49efe3",
+    "full_ci_covered": true,
     "local_focused_seconds": 8.73,
     "local_focused_tests_passed": 2,
     "scope": "KIT dataset attribution records and equivalent XML rights lookup"
@@ -10,21 +11,23 @@
     "jobs": [
       {
         "conclusion": "success",
-        "job_id": 141190894666,
+        "job_id": 141197488982,
         "python": "3.11",
+        "test_seconds": 644.18,
         "tests_passed": 974
       },
       {
         "conclusion": "success",
-        "job_id": 141190894907,
+        "job_id": 141197488829,
         "python": "3.12",
+        "test_seconds": 709.76,
         "tests_passed": 974
       }
     ],
-    "run_id": 46213072311,
-    "url": "https://github.com/aayups31/APEX/actions/runs/46213072311"
+    "run_id": 46215162765,
+    "url": "https://github.com/aayups31/APEX/actions/runs/46215162765"
   },
-  "content_sha256": "35d726a307874e3eccb2d02736ee98c28fd823aaa7249c7e47509fdb04c99be7",
+  "content_sha256": "55e00f098ee9e56ddbf0c5eb79a478b6f613e7e685e573ba14a654ec9d7e9576",
   "development_comparisons_per_family": 393,
   "development_qualified": false,
   "event_label_gates_per_family": 48,
@@ -80,11 +83,30 @@
     "schema": "apex-v38-package-build-verification-v1",
     "wheel_and_sdist_built": true
   },
+  "prior_implementation_ci": {
+    "jobs": [
+      {
+        "conclusion": "success",
+        "job_id": 141190894666,
+        "python": "3.11",
+        "tests_passed": 974
+      },
+      {
+        "conclusion": "success",
+        "job_id": 141190894907,
+        "python": "3.12",
+        "tests_passed": 974
+      }
+    ],
+    "run_id": 46213072311,
+    "source_commit": "2a97dc518d0d71a46b6b93629bd1726411adf2bd",
+    "url": "https://github.com/aayups31/APEX/actions/runs/46213072311"
+  },
   "production_promotion": false,
   "r041_closed": false,
   "sampled_diagnostics_reproduced": true,
   "schema": "apex-r041-v38-implementation-verification-v1",
-  "source_commit": "2a97dc518d0d71a46b6b93629bd1726411adf2bd",
+  "source_commit": "b46ad2039771ea2e7555722c2107efb56f49efe3",
   "udp_loopback_test_truth": "TEST_FIXTURE",
   "verification_date": "2026-11-28"
 }
