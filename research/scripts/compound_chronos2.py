@@ -76,6 +76,7 @@ def run(model_root, reference_covariate=False):
                  "arm": "completed_reference_covariate" if reference_covariate else "three_series",
                  "transformers_version": version("transformers"), "torch_version": torch.__version__,
                  "source_sha256_lf": canonical_file_sha(Path(__file__)), "protocol_sha256_lf": canonical_file_sha(PROTOCOL),
+                 "reference_addendum_sha256_lf": canonical_file_sha(PROTOCOL.with_name("COMPOUND_CHRONOS_REFERENCE_V37.md")),
                  "result": result, "audit": verified(result, data), "intervals": intervals,
                  "marginal_80_interval_coverage": float(np.mean([v for row in intervals for v in row["covered"]])),
                  "pretraining_outcome_exclusion_verified": False, "diagnostic_only": True,

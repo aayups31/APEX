@@ -1,3 +1,4 @@
+import json
 from copy import deepcopy
 from pathlib import Path
 from runpy import run_path
@@ -36,3 +37,41 @@ def test_tcn_left_padding_does_not_mix_future_sequence_steps(monkeypatch):
     changed = x.clone()
     changed[:, :, 5:] += 100
     torch.testing.assert_close(block(x)[:, :, :5], block(changed)[:, :, :5], rtol=0, atol=0)
+
+
+def test_saved_matched_target_study_refits_without_qualifying_later_cutoffs(monkeypatch):
+    from apexsim.research.evidence import check_seal, compare_numeric, read_json
+
+    monkeypatch.syspath_prepend(str(ROOT/"research/scripts"))
+    study = run_path(str(ROOT/"research/scripts/compound_predictability.py"))
+    folder = ROOT/"docs/verification"
+    saved = read_json(folder/"compound-v36-development.json")
+    check_seal(saved)
+    data, baseline, base = study["load_sources"]()
+    histories = read_json(folder/"compound-v36-histories.json")
+    replay = json.loads(json.dumps(study["study"](data, baseline, base, histories)))
+    for n in ("3", "5", "7", "9"):
+        for arm in ("ridge", "recent_persistence"):
+            compare_numeric(replay["observed_lengths"][n][arm], saved["observed_lengths"][n][arm], atol=1e-9, rtol=1e-9)
+        assert replay["observed_lengths"][n]["diagnostic_only"] == (n != "3")
+    assert not replay["new_holdout_acquisition_allowed"]
+    assert not replay["candidate_accepted"]
+
+
+def test_alternative_forecasts_keep_held_out_races_out_of_fits_and_replay_gates(monkeypatch):
+    from apexsim.research.evidence import check_seal, read_json
+
+    monkeypatch.syspath_prepend(str(ROOT/"research/scripts"))
+    study = run_path(str(ROOT/"research/scripts/compound_alternatives.py"))
+    data, _, _ = study["load_sources"]()
+    for name in ("tcn", "regimes"):
+        saved = read_json(ROOT/f"docs/verification/compound-v37-{name}.json")
+        check_seal(saved)
+        assert saved["source_sha256_lf"] == study["canonical_file_sha"](ROOT/"research/scripts/compound_alternatives.py")
+        for event, model in saved["models"].items():
+            assert event not in model["training_events"]
+            assert set(model["training_events"]) == {str(r["session"]) for r in data["cases"] if str(r["session"]) != event}
+        checked = study["verified"](saved["result"], data)
+        assert checked["forecasts"] == 393 and checked["event_labels"] == 48
+        assert not checked["qualified"]
+        assert not saved["new_holdout_acquisition_allowed"]

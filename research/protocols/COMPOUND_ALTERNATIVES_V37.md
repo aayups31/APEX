@@ -58,14 +58,6 @@ do not specify a joint crossover probability. Its training source lists
 do not certify F1-outcome exclusion, so treat this as a contamination-
 unverified diagnostic even if the scoring gate passes.
 
-Before the first Chronos model result is observed, add a second fixed
-arm: current prefix as the target, completed reference prefix as a past
-covariate, and the completed reference block's remaining nine laps as
-a known future covariate indexed by tyre age. Every reference timestamp
-must precede the original current cutoff. These are historical reference
-measurements, never current-stint future observations. Keep both arms
-separate and report both without selecting against evaluation results.
-
 ## Common report
 
 For every point candidate reconstruct both crossover decisions from one

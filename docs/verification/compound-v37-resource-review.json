@@ -1,0 +1,75 @@
+{
+  "content_sha256": "1598414f66a734a0fef0e6621f6ef36e1b0e0d0330272b30aed2d38ced03abe7",
+  "private_chatgpt_page_accessible": false,
+  "pyfy_sample_page_sha256": "96be29aa8767e6629ee4934f4b192e4fd95122ed27dcc2817754c5150b71bf1f",
+  "repositories": [
+    {
+      "repository": "amazon-science/chronos-forecasting",
+      "reviewed_files": {
+        "README.md": "7f9e55723daadb20f79f3d76d23370888301d917f075e9eafa3e780c78f9ff35",
+        "pyproject.toml": "a6928789495e4d90c7abe9c97d84c03e6b2f704dbbcd73692637c30489e1ed32",
+        "src__chronos__chronos2__pipeline.py": "9fad1e4fb7251471463a40408a32d25d31b23b7afb88069911f095071b9b0599"
+      },
+      "revision": "1224fafa91e1ecd6674f5204066b159e40b5e4a1",
+      "url": "https://github.com/amazon-science/chronos-forecasting/tree/1224fafa91e1ecd6674f5204066b159e40b5e4a1"
+    },
+    {
+      "repository": "Hellblazer704/pitwall",
+      "reviewed_files": {
+        "DATA.md": "fa812d6fd87352c2da831ea963351bbeac066f8b5d139bde9bf3a5f279f9ddec",
+        "DESIGN.md": "af9b6a9db025ac37dabb945c75854ab47843957e0f83ee1c97a00c6a8d6d5187",
+        "README.md": "72185f8d48e640016ef044756ae9957128009fe60ac70f61666e726eb6523784",
+        "src__pitwall__degradation__design.py": "2ef98be3d62ec5333e59f0eadae3f655e7ada88ce037ba3bd9fcfe33ac86e115",
+        "src__pitwall__degradation__model.py": "e6a509d3cf5f54d69db7bd64b0f4e2fed78453539292829c2345010f76dbc46f"
+      },
+      "revision": "558fcf513884d53e9192b40815bba14d1cd350c1",
+      "url": "https://github.com/Hellblazer704/pitwall/tree/558fcf513884d53e9192b40815bba14d1cd350c1"
+    },
+    {
+      "repository": "kylekapoor/f1-tyre-strategy",
+      "reviewed_files": {
+        "README.md": "0c58231f89bf4696217af472c2a549c2d09495ced722ef9c2e6494d4a15e226a",
+        "f1strategy__data.py": "34e86899b36d469fb4abe7b367c9628ad88a5f3c34627059f65a80e0513e8afd",
+        "f1strategy__features.py": "371389a33d483e8b62d3e92a5c28c91caa31fc0440338c08ad43aa59d9e1de4d",
+        "f1strategy__model.py": "350ac7d44cc00e236fae79cefff77ec5ac714ec903879602f5c818130eb832d0",
+        "f1strategy__torch_model.py": "5a87d6147dc69e96467ae031f2dbc23eca7185ffb410462edf06810f6b1b5a7b"
+      },
+      "revision": "73340739d34e48f1c87d15de4377583d82254cd9",
+      "url": "https://github.com/kylekapoor/f1-tyre-strategy/tree/73340739d34e48f1c87d15de4377583d82254cd9"
+    },
+    {
+      "repository": "lindermanlab/ssm",
+      "reviewed_files": {
+        "README.md": "b4378aa1bb195375f79b5db785dca9d278baddf0340bd3d214a9b9d2f7a41dd5"
+      },
+      "revision": "eb6c8aa33e5311d3564075807dec340759dd8081",
+      "url": "https://github.com/lindermanlab/ssm/tree/eb6c8aa33e5311d3564075807dec340759dd8081"
+    },
+    {
+      "repository": "probml/dynamax",
+      "reviewed_files": {
+        "README.md": "8043998357304a256b62d337619b495d79f18dd823c5e4c0c27657c9ca7b54d2"
+      },
+      "revision": "ffc626bf89bf07c7ae7064922f6a373d013c4b17",
+      "url": "https://github.com/probml/dynamax/tree/ffc626bf89bf07c7ae7064922f6a373d013c4b17"
+    },
+    {
+      "repository": "VforVitorio/F1-StratLab",
+      "reviewed_files": {
+        "N08_tiredeg_sequence_config.txt": "9949c7f906509294402c668f59908f0ed60bea621f0921e550668a00a0bae3b6",
+        "N09_tiredeg_tcn.txt": "5f4c344f237d5b312b815eddb6ae0ec9c4649a920a4161c12afab6611351b87c",
+        "README.md": "a27f531445a7f7dd73e38160c7e85087c15a653fc306294e5f6e9e31004e1ba5",
+        "configs__models.yaml": "697bc2e66021335b266ecf24dc29f540a04dd3e948b8b3c85ea7176e6340d089",
+        "notebooks__strategy__tire_degradation__N08_tiredeg_sequence_config.ipynb": "226e5ab2bf9922b7008f83d1ac2948d59e9d516feb7f32d708b74f297f9a17e8",
+        "notebooks__strategy__tire_degradation__N09_tiredeg_tcn.ipynb": "e789eab5fbd309415854a2b11f1fba91d914b9435a00ee60b59d6821b24c2b1b",
+        "src__strategy__inference__tire_predictor.py": "0dee01b13e2bdc6a0417e8f5342f9a555462d266a7cd411452831e7b68422d60"
+      },
+      "revision": "b65c34e84c8a9d6e29f7a9741bbaa22b0aae851c",
+      "url": "https://github.com/VforVitorio/F1-StratLab/tree/b65c34e84c8a9d6e29f7a9741bbaa22b0aae851c"
+    }
+  ],
+  "review_date": "2026-11-28",
+  "schema": "r041-external-source-review-v36-v37",
+  "user_images_read": 4,
+  "user_pasted_analysis_read": true
+}
