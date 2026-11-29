@@ -69,7 +69,8 @@ def inspect(path):
             raise ValueError("KIT BagIt payload checksum mismatch")
         checked.append(name)
     metadata = next(body for name, body in files.items() if name.endswith("/dataset.desc_md.xml"))
-    rights = [node.text for node in ElementTree.fromstring(metadata).iter() if node.tag.endswith("}controlledRights")]
+    description = ElementTree.fromstring(metadata)
+    rights = [node.text for node in description.iter() if node.tag.endswith("}controlledRights")]
     if rights != ["CC BY-NC-SA 4.0 Attribution-NonCommercial-ShareAlike"]:
         raise ValueError("KIT data license differs from reviewed NC-SA terms")
     inner = next(body for name, body in files.items() if name.endswith("/Determination of tire properties - Data.zip"))
@@ -102,6 +103,11 @@ def inspect(path):
                  "source_sha256_lf": hashlib.sha256(Path(__file__).read_bytes().replace(b"\r\n", b"\n")).hexdigest(),
                  "archive_sha256": file_sha256(path), "inner_zip_sha256": hashlib.sha256(inner).hexdigest(),
                  "data_license": "CC-BY-NC-SA-4.0", "commercial_reuse_authorized": False,
+                 "attribution": {"title": next((n.text for n in description.iter() if n.tag.endswith("}title")), None),
+                                 "creators": [n.text for n in description.iter() if n.tag.endswith("}creatorName")],
+                                 "contributors": [n.text for n in description.iter() if n.tag.endswith("}contributorName")],
+                                 "licence_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+                                 "changes": "Archive validation and per-curve scaled ranges; no raw curves redistributed."},
                  "bagit_payloads_verified": len(checked), "coordinate_exports": len(curves),
                  "distinct_measurement_lineages": len(lineage), "export_rows": sum(c["rows"] for c in curves),
                  "paired_coordinate_lineages": sum(n == 2 for n in lineage.values()),

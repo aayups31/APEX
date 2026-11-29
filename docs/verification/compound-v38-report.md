@@ -69,6 +69,11 @@ no crossover. It is not a probabilistically calibrated forecast.
   scales and coordinate frames are preserved. Simulated slalom files are
   identified separately. This is road-tyre bench evidence under NC-SA
   terms, with no fitted calibration or demonstrated F1 forecasting value.
+  Dataset attribution: Philipp Bühler, with Meng Zhang and Martin Gießler,
+  Karlsruhe Institute of Technology, [original dataset](https://doi.org/10.35097/p0rr2jc5wmf0drf8).
+  The inspection provides checksums, counts and scaled ranges; attribution
+  and [CC BY-NC-SA 4.0 terms](https://creativecommons.org/licenses/by-nc-sa/4.0/)
+  remain attached to these derived summaries.
 - [F1 25 capture](../research/F125_CAPTURE.md): lossless datagrams,
   arrival timestamps, versioned player-car decoding, flashback segmentation,
   file integrity checks and replay. Protocol fixtures are explicitly labelled;

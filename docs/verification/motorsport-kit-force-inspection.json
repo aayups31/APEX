@@ -1,8 +1,20 @@
 {
   "archive_sha256": "b2f813e137201482978aa4b46ac89c5771b3218f3b2414f89a927bde0a60cdca",
+  "attribution": {
+    "changes": "Archive validation and per-curve scaled ranges; no raw curves redistributed.",
+    "contributors": [
+      "Zhang, Meng",
+      "Gie\u00dfler, Martin"
+    ],
+    "creators": [
+      "B\u00fchler, Philipp"
+    ],
+    "licence_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+    "title": "Tire\u2019s force transmission characteristic on dry asphalt measured at the inner drum test bench of KIT"
+  },
   "bagit_payloads_verified": 4,
   "commercial_reuse_authorized": false,
-  "content_sha256": "eda864ae7f17bb4e97d356c771d5a75bb7a2bb6af8028b01f1f5ab976f97ec6a",
+  "content_sha256": "5c7f1478f877ac5663dcee9e1a82d46da155b746522099e4dd9eeb9493dedc34",
   "coordinate_exports": 60,
   "curves": [
     {
@@ -6162,7 +6174,7 @@
     }
   ],
   "source": "https://doi.org/10.35097/p0rr2jc5wmf0drf8",
-  "source_sha256_lf": "9768b3b3f464f4c7bb3f5c3443d094644c9421d10318ec249da3e6b0b483fae1",
+  "source_sha256_lf": "e0e3345ce27513e2a81c55e0c76f89e0c42378c12362d8646108f07d24b1a920",
   "unpaired_coordinate_lineages": [
     "KIT_COMB_1FZ250_2P4_1A_0G_0206_29.TDB",
     "KIT_COMB_1FZ250_2P4_1A_0G_0206_30.TDA",
