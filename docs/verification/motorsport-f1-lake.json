@@ -1,0 +1,11 @@
+{
+  "content_sha256": "58069d30047686da209a5b5d887e5120e7ac7b49c09f16d7c0f44686877aa33a",
+  "dataset_sha256": "436391f52e88c48e4f835d09a5aa2edbaf83f0a8644ba081ad42bf5f12cc2483",
+  "lake_sha256": "832d672c8fd99e97bed0cc45e3df44ef576e38cd1408713e45de331df337245a",
+  "laps": 24942,
+  "new_external_sources_training_authorized": false,
+  "new_outcomes_acquired": false,
+  "schema": "r041-full-native-lake-v38",
+  "source_events": 28,
+  "source_sha256_lf": "5263bdacfe04b2000a6ae83b610298e477f323f957f208a7562392fb8cc77c3c"
+}

@@ -1,0 +1,18 @@
+{
+  "catalog_sha256": "70e0da7a3cffa64538141a2a222657deeef7cff3fa52bd0d2bd598c6dd3ba345",
+  "content_sha256": "cb34cd8a054adb7e02cc3bcd723cb61b2e43042d4e6d67aad0b551a61d1bb9d6",
+  "duckdb_version": "2.0.1",
+  "lap_lake_sha256": "832d672c8fd99e97bed0cc45e3df44ef576e38cd1408713e45de331df337245a",
+  "lap_rows": 24942,
+  "notes": [
+    "Domains retain separate source identity and units.",
+    "Training queries must enforce whole-race exclusion and declared use rights.",
+    "The original Parquet partitions remain the verification authority."
+  ],
+  "production_training_authorized": false,
+  "schema": "apex-motorsport-duckdb-catalog-v1",
+  "sensor_lake_sha256": "7d4372b85f05281714e874b72d864f90aad09744b18a80aa51bd422263a51a73",
+  "sensor_rows_by_domain": {
+    "road_vehicle": 630384
+  }
+}

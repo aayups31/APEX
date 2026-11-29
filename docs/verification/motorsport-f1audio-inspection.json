@@ -1,0 +1,955 @@
+{
+  "access_right": "open",
+  "archive_inventory": [
+    {
+      "bytes": 0,
+      "compressed_bytes": 0,
+      "path": "AutodromoNazionaleMonza^Italy/"
+    },
+    {
+      "bytes": 4429,
+      "compressed_bytes": 1001,
+      "path": "AutodromoNazionaleMonza^Italy/AutodromoNazionaleMonza^Italy_summary.json"
+    },
+    {
+      "bytes": 163,
+      "compressed_bytes": 86,
+      "path": "__MACOSX/AutodromoNazionaleMonza^Italy/._AutodromoNazionaleMonza^Italy_summary.json"
+    },
+    {
+      "bytes": 4096,
+      "compressed_bytes": 184,
+      "path": "AutodromoNazionaleMonza^Italy/._AutodromoNazionaleMonza^Italy_summary.json"
+    },
+    {
+      "bytes": 423301413,
+      "compressed_bytes": 423195843,
+      "path": "AutodromoNazionaleMonza^Italy/AlpineRenault_EstebanOcon31_AutodromoNazionaleMonza^Italy_features.h5"
+    },
+    {
+      "bytes": 163,
+      "compressed_bytes": 86,
+      "path": "__MACOSX/AutodromoNazionaleMonza^Italy/._AlpineRenault_EstebanOcon31_AutodromoNazionaleMonza^Italy_features.h5"
+    },
+    {
+      "bytes": 4096,
+      "compressed_bytes": 184,
+      "path": "AutodromoNazionaleMonza^Italy/._AlpineRenault_EstebanOcon31_AutodromoNazionaleMonza^Italy_features.h5"
+    },
+    {
+      "bytes": 2824377,
+      "compressed_bytes": 2035479,
+      "path": "AutodromoNazionaleMonza^Italy/AlpineRenault_EstebanOcon31_AutodromoNazionaleMonza^Italy_manifest.parquet"
+    },
+    {
+      "bytes": 163,
+      "compressed_bytes": 86,
+      "path": "__MACOSX/AutodromoNazionaleMonza^Italy/._AlpineRenault_EstebanOcon31_AutodromoNazionaleMonza^Italy_manifest.parquet"
+    },
+    {
+      "bytes": 4096,
+      "compressed_bytes": 184,
+      "path": "AutodromoNazionaleMonza^Italy/._AlpineRenault_EstebanOcon31_AutodromoNazionaleMonza^Italy_manifest.parquet"
+    },
+    {
+      "bytes": 423119676,
+      "compressed_bytes": 423014908,
+      "path": "AutodromoNazionaleMonza^Italy/AlpineRenault_PierreGasly10_AutodromoNazionaleMonza^Italy_features.h5"
+    },
+    {
+      "bytes": 163,
+      "compressed_bytes": 86,
+      "path": "__MACOSX/AutodromoNazionaleMonza^Italy/._AlpineRenault_PierreGasly10_AutodromoNazionaleMonza^Italy_features.h5"
+    },
+    {
+      "bytes": 4096,
+      "compressed_bytes": 184,
+      "path": "AutodromoNazionaleMonza^Italy/._AlpineRenault_PierreGasly10_AutodromoNazionaleMonza^Italy_features.h5"
+    },
+    {
+      "bytes": 2813382,
+      "compressed_bytes": 2032238,
+      "path": "AutodromoNazionaleMonza^Italy/AlpineRenault_PierreGasly10_AutodromoNazionaleMonza^Italy_manifest.parquet"
+    },
+    {
+      "bytes": 163,
+      "compressed_bytes": 86,
+      "path": "__MACOSX/AutodromoNazionaleMonza^Italy/._AlpineRenault_PierreGasly10_AutodromoNazionaleMonza^Italy_manifest.parquet"
+    },
+    {
+      "bytes": 4096,
+      "compressed_bytes": 184,
+      "path": "AutodromoNazionaleMonza^Italy/._AlpineRenault_PierreGasly10_AutodromoNazionaleMonza^Italy_manifest.parquet"
+    },
+    {
+      "bytes": 424602129,
+      "compressed_bytes": 424496046,
+      "path": "AutodromoNazionaleMonza^Italy/AstonMartinAramcoMercedes_FernandoAlonso14_AutodromoNazionaleMonza^Italy_features.h5"
+    },
+    {
+      "bytes": 163,
+      "compressed_bytes": 86,
+      "path": "__MACOSX/AutodromoNazionaleMonza^Italy/._AstonMartinAramcoMercedes_FernandoAlonso14_AutodromoNazionaleMonza^Italy_features.h5"
+    },
+    {
+      "bytes": 4096,
+      "compressed_bytes": 184,
+      "path": "AutodromoNazionaleMonza^Italy/._AstonMartinAramcoMercedes_FernandoAlonso14_AutodromoNazionaleMonza^Italy_features.h5"
+    },
+    {
+      "bytes": 2863725,
+      "compressed_bytes": 2075852,
+      "path": "AutodromoNazionaleMonza^Italy/AstonMartinAramcoMercedes_FernandoAlonso14_AutodromoNazionaleMonza^Italy_manifest.parquet"
+    },
+    {
+      "bytes": 163,
+      "compressed_bytes": 86,
+      "path": "__MACOSX/AutodromoNazionaleMonza^Italy/._AstonMartinAramcoMercedes_FernandoAlonso14_AutodromoNazionaleMonza^Italy_manifest.parquet"
+    },
+    {
+      "bytes": 4096,
+      "compressed_bytes": 184,
+      "path": "AutodromoNazionaleMonza^Italy/._AstonMartinAramcoMercedes_FernandoAlonso14_AutodromoNazionaleMonza^Italy_manifest.parquet"
+    },
+    {
+      "bytes": 425838659,
+      "compressed_bytes": 425737339,
+      "path": "AutodromoNazionaleMonza^Italy/AstonMartinAramcoMercedes_LanceStroll18_AutodromoNazionaleMonza^Italy_features.h5"
+    },
+    {
+      "bytes": 163,
+      "compressed_bytes": 86,
+      "path": "__MACOSX/AutodromoNazionaleMonza^Italy/._AstonMartinAramcoMercedes_LanceStroll18_AutodromoNazionaleMonza^Italy_features.h5"
+    },
+    {
+      "bytes": 4096,
+      "compressed_bytes": 184,
+      "path": "AutodromoNazionaleMonza^Italy/._AstonMartinAramcoMercedes_LanceStroll18_AutodromoNazionaleMonza^Italy_features.h5"
+    },
+    {
+      "bytes": 2860627,
+      "compressed_bytes": 2083106,
+      "path": "AutodromoNazionaleMonza^Italy/AstonMartinAramcoMercedes_LanceStroll18_AutodromoNazionaleMonza^Italy_manifest.parquet"
+    },
+    {
+      "bytes": 163,
+      "compressed_bytes": 86,
+      "path": "__MACOSX/AutodromoNazionaleMonza^Italy/._AstonMartinAramcoMercedes_LanceStroll18_AutodromoNazionaleMonza^Italy_manifest.parquet"
+    },
+    {
+      "bytes": 4096,
+      "compressed_bytes": 184,
+      "path": "AutodromoNazionaleMonza^Italy/._AstonMartinAramcoMercedes_LanceStroll18_AutodromoNazionaleMonza^Italy_manifest.parquet"
+    },
+    {
+      "bytes": 423016422,
+      "compressed_bytes": 422911286,
+      "path": "AutodromoNazionaleMonza^Italy/Ferrari_CarlosSainz55_AutodromoNazionaleMonza^Italy_features.h5"
+    },
+    {
+      "bytes": 163,
+      "compressed_bytes": 86,
+      "path": "__MACOSX/AutodromoNazionaleMonza^Italy/._Ferrari_CarlosSainz55_AutodromoNazionaleMonza^Italy_features.h5"
+    },
+    {
+      "bytes": 4096,
+      "compressed_bytes": 184,
+      "path": "AutodromoNazionaleMonza^Italy/._Ferrari_CarlosSainz55_AutodromoNazionaleMonza^Italy_features.h5"
+    },
+    {
+      "bytes": 2816956,
+      "compressed_bytes": 2032996,
+      "path": "AutodromoNazionaleMonza^Italy/Ferrari_CarlosSainz55_AutodromoNazionaleMonza^Italy_manifest.parquet"
+    },
+    {
+      "bytes": 163,
+      "compressed_bytes": 86,
+      "path": "__MACOSX/AutodromoNazionaleMonza^Italy/._Ferrari_CarlosSainz55_AutodromoNazionaleMonza^Italy_manifest.parquet"
+    },
+    {
+      "bytes": 4096,
+      "compressed_bytes": 184,
+      "path": "AutodromoNazionaleMonza^Italy/._Ferrari_CarlosSainz55_AutodromoNazionaleMonza^Italy_manifest.parquet"
+    },
+    {
+      "bytes": 421777820,
+      "compressed_bytes": 421670661,
+      "path": "AutodromoNazionaleMonza^Italy/Ferrari_CharlesLeclerc16_AutodromoNazionaleMonza^Italy_features.h5"
+    },
+    {
+      "bytes": 163,
+      "compressed_bytes": 86,
+      "path": "__MACOSX/AutodromoNazionaleMonza^Italy/._Ferrari_CharlesLeclerc16_AutodromoNazionaleMonza^Italy_features.h5"
+    },
+    {
+      "bytes": 4096,
+      "compressed_bytes": 184,
+      "path": "AutodromoNazionaleMonza^Italy/._Ferrari_CharlesLeclerc16_AutodromoNazionaleMonza^Italy_features.h5"
+    },
+    {
+      "bytes": 2897835,
+      "compressed_bytes": 2100825,
+      "path": "AutodromoNazionaleMonza^Italy/Ferrari_CharlesLeclerc16_AutodromoNazionaleMonza^Italy_manifest.parquet"
+    },
+    {
+      "bytes": 163,
+      "compressed_bytes": 86,
+      "path": "__MACOSX/AutodromoNazionaleMonza^Italy/._Ferrari_CharlesLeclerc16_AutodromoNazionaleMonza^Italy_manifest.parquet"
+    },
+    {
+      "bytes": 4096,
+      "compressed_bytes": 184,
+      "path": "AutodromoNazionaleMonza^Italy/._Ferrari_CharlesLeclerc16_AutodromoNazionaleMonza^Italy_manifest.parquet"
+    },
+    {
+      "bytes": 429232547,
+      "compressed_bytes": 429136387,
+      "path": "AutodromoNazionaleMonza^Italy/HaasFerrari_KevinMagnussen20_AutodromoNazionaleMonza^Italy_features.h5"
+    },
+    {
+      "bytes": 163,
+      "compressed_bytes": 86,
+      "path": "__MACOSX/AutodromoNazionaleMonza^Italy/._HaasFerrari_KevinMagnussen20_AutodromoNazionaleMonza^Italy_features.h5"
+    },
+    {
+      "bytes": 4096,
+      "compressed_bytes": 184,
+      "path": "AutodromoNazionaleMonza^Italy/._HaasFerrari_KevinMagnussen20_AutodromoNazionaleMonza^Italy_features.h5"
+    },
+    {
+      "bytes": 2867304,
+      "compressed_bytes": 2076023,
+      "path": "AutodromoNazionaleMonza^Italy/HaasFerrari_KevinMagnussen20_AutodromoNazionaleMonza^Italy_manifest.parquet"
+    },
+    {
+      "bytes": 163,
+      "compressed_bytes": 86,
+      "path": "__MACOSX/AutodromoNazionaleMonza^Italy/._HaasFerrari_KevinMagnussen20_AutodromoNazionaleMonza^Italy_manifest.parquet"
+    },
+    {
+      "bytes": 4096,
+      "compressed_bytes": 184,
+      "path": "AutodromoNazionaleMonza^Italy/._HaasFerrari_KevinMagnussen20_AutodromoNazionaleMonza^Italy_manifest.parquet"
+    },
+    {
+      "bytes": 426655285,
+      "compressed_bytes": 426554527,
+      "path": "AutodromoNazionaleMonza^Italy/HaasFerrari_NicoHulkenberg27_AutodromoNazionaleMonza^Italy_features.h5"
+    },
+    {
+      "bytes": 163,
+      "compressed_bytes": 86,
+      "path": "__MACOSX/AutodromoNazionaleMonza^Italy/._HaasFerrari_NicoHulkenberg27_AutodromoNazionaleMonza^Italy_features.h5"
+    },
+    {
+      "bytes": 4096,
+      "compressed_bytes": 184,
+      "path": "AutodromoNazionaleMonza^Italy/._HaasFerrari_NicoHulkenberg27_AutodromoNazionaleMonza^Italy_features.h5"
+    },
+    {
+      "bytes": 2811191,
+      "compressed_bytes": 2013034,
+      "path": "AutodromoNazionaleMonza^Italy/HaasFerrari_NicoHulkenberg27_AutodromoNazionaleMonza^Italy_manifest.parquet"
+    },
+    {
+      "bytes": 163,
+      "compressed_bytes": 86,
+      "path": "__MACOSX/AutodromoNazionaleMonza^Italy/._HaasFerrari_NicoHulkenberg27_AutodromoNazionaleMonza^Italy_manifest.parquet"
+    },
+    {
+      "bytes": 4096,
+      "compressed_bytes": 184,
+      "path": "AutodromoNazionaleMonza^Italy/._HaasFerrari_NicoHulkenberg27_AutodromoNazionaleMonza^Italy_manifest.parquet"
+    },
+    {
+      "bytes": 424225505,
+      "compressed_bytes": 424120718,
+      "path": "AutodromoNazionaleMonza^Italy/KickSauberFerrari_ValtteriBottas77_AutodromoNazionaleMonza^Italy_features.h5"
+    },
+    {
+      "bytes": 163,
+      "compressed_bytes": 86,
+      "path": "__MACOSX/AutodromoNazionaleMonza^Italy/._KickSauberFerrari_ValtteriBottas77_AutodromoNazionaleMonza^Italy_features.h5"
+    },
+    {
+      "bytes": 4096,
+      "compressed_bytes": 184,
+      "path": "AutodromoNazionaleMonza^Italy/._KickSauberFerrari_ValtteriBottas77_AutodromoNazionaleMonza^Italy_features.h5"
+    },
+    {
+      "bytes": 2803528,
+      "compressed_bytes": 2023484,
+      "path": "AutodromoNazionaleMonza^Italy/KickSauberFerrari_ValtteriBottas77_AutodromoNazionaleMonza^Italy_manifest.parquet"
+    },
+    {
+      "bytes": 163,
+      "compressed_bytes": 86,
+      "path": "__MACOSX/AutodromoNazionaleMonza^Italy/._KickSauberFerrari_ValtteriBottas77_AutodromoNazionaleMonza^Italy_manifest.parquet"
+    },
+    {
+      "bytes": 4096,
+      "compressed_bytes": 184,
+      "path": "AutodromoNazionaleMonza^Italy/._KickSauberFerrari_ValtteriBottas77_AutodromoNazionaleMonza^Italy_manifest.parquet"
+    },
+    {
+      "bytes": 425696878,
+      "compressed_bytes": 425593841,
+      "path": "AutodromoNazionaleMonza^Italy/KickSauberFerrari_ZhouGuanyu24_AutodromoNazionaleMonza^Italy_features.h5"
+    },
+    {
+      "bytes": 163,
+      "compressed_bytes": 86,
+      "path": "__MACOSX/AutodromoNazionaleMonza^Italy/._KickSauberFerrari_ZhouGuanyu24_AutodromoNazionaleMonza^Italy_features.h5"
+    },
+    {
+      "bytes": 4096,
+      "compressed_bytes": 184,
+      "path": "AutodromoNazionaleMonza^Italy/._KickSauberFerrari_ZhouGuanyu24_AutodromoNazionaleMonza^Italy_features.h5"
+    },
+    {
+      "bytes": 2820867,
+      "compressed_bytes": 2044324,
+      "path": "AutodromoNazionaleMonza^Italy/KickSauberFerrari_ZhouGuanyu24_AutodromoNazionaleMonza^Italy_manifest.parquet"
+    },
+    {
+      "bytes": 163,
+      "compressed_bytes": 86,
+      "path": "__MACOSX/AutodromoNazionaleMonza^Italy/._KickSauberFerrari_ZhouGuanyu24_AutodromoNazionaleMonza^Italy_manifest.parquet"
+    },
+    {
+      "bytes": 4096,
+      "compressed_bytes": 184,
+      "path": "AutodromoNazionaleMonza^Italy/._KickSauberFerrari_ZhouGuanyu24_AutodromoNazionaleMonza^Italy_manifest.parquet"
+    },
+    {
+      "bytes": 423119155,
+      "compressed_bytes": 423014342,
+      "path": "AutodromoNazionaleMonza^Italy/McLarenMercedes_LandoNorris4_AutodromoNazionaleMonza^Italy_features.h5"
+    },
+    {
+      "bytes": 163,
+      "compressed_bytes": 86,
+      "path": "__MACOSX/AutodromoNazionaleMonza^Italy/._McLarenMercedes_LandoNorris4_AutodromoNazionaleMonza^Italy_features.h5"
+    },
+    {
+      "bytes": 4096,
+      "compressed_bytes": 184,
+      "path": "AutodromoNazionaleMonza^Italy/._McLarenMercedes_LandoNorris4_AutodromoNazionaleMonza^Italy_features.h5"
+    },
+    {
+      "bytes": 2802796,
+      "compressed_bytes": 2024263,
+      "path": "AutodromoNazionaleMonza^Italy/McLarenMercedes_LandoNorris4_AutodromoNazionaleMonza^Italy_manifest.parquet"
+    },
+    {
+      "bytes": 163,
+      "compressed_bytes": 86,
+      "path": "__MACOSX/AutodromoNazionaleMonza^Italy/._McLarenMercedes_LandoNorris4_AutodromoNazionaleMonza^Italy_manifest.parquet"
+    },
+    {
+      "bytes": 4096,
+      "compressed_bytes": 184,
+      "path": "AutodromoNazionaleMonza^Italy/._McLarenMercedes_LandoNorris4_AutodromoNazionaleMonza^Italy_manifest.parquet"
+    },
+    {
+      "bytes": 422040616,
+      "compressed_bytes": 421931201,
+      "path": "AutodromoNazionaleMonza^Italy/McLarenMercedes_OscarPiastri81_AutodromoNazionaleMonza^Italy_features.h5"
+    },
+    {
+      "bytes": 163,
+      "compressed_bytes": 86,
+      "path": "__MACOSX/AutodromoNazionaleMonza^Italy/._McLarenMercedes_OscarPiastri81_AutodromoNazionaleMonza^Italy_features.h5"
+    },
+    {
+      "bytes": 4096,
+      "compressed_bytes": 184,
+      "path": "AutodromoNazionaleMonza^Italy/._McLarenMercedes_OscarPiastri81_AutodromoNazionaleMonza^Italy_features.h5"
+    },
+    {
+      "bytes": 2846970,
+      "compressed_bytes": 2070994,
+      "path": "AutodromoNazionaleMonza^Italy/McLarenMercedes_OscarPiastri81_AutodromoNazionaleMonza^Italy_manifest.parquet"
+    },
+    {
+      "bytes": 163,
+      "compressed_bytes": 86,
+      "path": "__MACOSX/AutodromoNazionaleMonza^Italy/._McLarenMercedes_OscarPiastri81_AutodromoNazionaleMonza^Italy_manifest.parquet"
+    },
+    {
+      "bytes": 4096,
+      "compressed_bytes": 184,
+      "path": "AutodromoNazionaleMonza^Italy/._McLarenMercedes_OscarPiastri81_AutodromoNazionaleMonza^Italy_manifest.parquet"
+    },
+    {
+      "bytes": 425443563,
+      "compressed_bytes": 425340069,
+      "path": "AutodromoNazionaleMonza^Italy/Mercedes_GeorgeRussell63_AutodromoNazionaleMonza^Italy_features.h5"
+    },
+    {
+      "bytes": 163,
+      "compressed_bytes": 86,
+      "path": "__MACOSX/AutodromoNazionaleMonza^Italy/._Mercedes_GeorgeRussell63_AutodromoNazionaleMonza^Italy_features.h5"
+    },
+    {
+      "bytes": 4096,
+      "compressed_bytes": 184,
+      "path": "AutodromoNazionaleMonza^Italy/._Mercedes_GeorgeRussell63_AutodromoNazionaleMonza^Italy_features.h5"
+    },
+    {
+      "bytes": 2814662,
+      "compressed_bytes": 2021054,
+      "path": "AutodromoNazionaleMonza^Italy/Mercedes_GeorgeRussell63_AutodromoNazionaleMonza^Italy_manifest.parquet"
+    },
+    {
+      "bytes": 163,
+      "compressed_bytes": 86,
+      "path": "__MACOSX/AutodromoNazionaleMonza^Italy/._Mercedes_GeorgeRussell63_AutodromoNazionaleMonza^Italy_manifest.parquet"
+    },
+    {
+      "bytes": 4096,
+      "compressed_bytes": 184,
+      "path": "AutodromoNazionaleMonza^Italy/._Mercedes_GeorgeRussell63_AutodromoNazionaleMonza^Italy_manifest.parquet"
+    },
+    {
+      "bytes": 423956102,
+      "compressed_bytes": 423851890,
+      "path": "AutodromoNazionaleMonza^Italy/Mercedes_LewisHamilton44_AutodromoNazionaleMonza^Italy_features.h5"
+    },
+    {
+      "bytes": 163,
+      "compressed_bytes": 86,
+      "path": "__MACOSX/AutodromoNazionaleMonza^Italy/._Mercedes_LewisHamilton44_AutodromoNazionaleMonza^Italy_features.h5"
+    },
+    {
+      "bytes": 4096,
+      "compressed_bytes": 184,
+      "path": "AutodromoNazionaleMonza^Italy/._Mercedes_LewisHamilton44_AutodromoNazionaleMonza^Italy_features.h5"
+    },
+    {
+      "bytes": 2800422,
+      "compressed_bytes": 2030864,
+      "path": "AutodromoNazionaleMonza^Italy/Mercedes_LewisHamilton44_AutodromoNazionaleMonza^Italy_manifest.parquet"
+    },
+    {
+      "bytes": 163,
+      "compressed_bytes": 86,
+      "path": "__MACOSX/AutodromoNazionaleMonza^Italy/._Mercedes_LewisHamilton44_AutodromoNazionaleMonza^Italy_manifest.parquet"
+    },
+    {
+      "bytes": 4096,
+      "compressed_bytes": 184,
+      "path": "AutodromoNazionaleMonza^Italy/._Mercedes_LewisHamilton44_AutodromoNazionaleMonza^Italy_manifest.parquet"
+    },
+    {
+      "bytes": 429344221,
+      "compressed_bytes": 429248625,
+      "path": "AutodromoNazionaleMonza^Italy/RBHondaRBPT_DanielRicciardo3_AutodromoNazionaleMonza^Italy_features.h5"
+    },
+    {
+      "bytes": 163,
+      "compressed_bytes": 86,
+      "path": "__MACOSX/AutodromoNazionaleMonza^Italy/._RBHondaRBPT_DanielRicciardo3_AutodromoNazionaleMonza^Italy_features.h5"
+    },
+    {
+      "bytes": 4096,
+      "compressed_bytes": 184,
+      "path": "AutodromoNazionaleMonza^Italy/._RBHondaRBPT_DanielRicciardo3_AutodromoNazionaleMonza^Italy_features.h5"
+    },
+    {
+      "bytes": 2834374,
+      "compressed_bytes": 2044265,
+      "path": "AutodromoNazionaleMonza^Italy/RBHondaRBPT_DanielRicciardo3_AutodromoNazionaleMonza^Italy_manifest.parquet"
+    },
+    {
+      "bytes": 163,
+      "compressed_bytes": 86,
+      "path": "__MACOSX/AutodromoNazionaleMonza^Italy/._RBHondaRBPT_DanielRicciardo3_AutodromoNazionaleMonza^Italy_manifest.parquet"
+    },
+    {
+      "bytes": 4096,
+      "compressed_bytes": 184,
+      "path": "AutodromoNazionaleMonza^Italy/._RBHondaRBPT_DanielRicciardo3_AutodromoNazionaleMonza^Italy_manifest.parquet"
+    },
+    {
+      "bytes": 54074709,
+      "compressed_bytes": 54041341,
+      "path": "AutodromoNazionaleMonza^Italy/RBHondaRBPT_YukiTsunoda22_AutodromoNazionaleMonza^Italy_features.h5"
+    },
+    {
+      "bytes": 163,
+      "compressed_bytes": 86,
+      "path": "__MACOSX/AutodromoNazionaleMonza^Italy/._RBHondaRBPT_YukiTsunoda22_AutodromoNazionaleMonza^Italy_features.h5"
+    },
+    {
+      "bytes": 4096,
+      "compressed_bytes": 184,
+      "path": "AutodromoNazionaleMonza^Italy/._RBHondaRBPT_YukiTsunoda22_AutodromoNazionaleMonza^Italy_features.h5"
+    },
+    {
+      "bytes": 355351,
+      "compressed_bytes": 259899,
+      "path": "AutodromoNazionaleMonza^Italy/RBHondaRBPT_YukiTsunoda22_AutodromoNazionaleMonza^Italy_manifest.parquet"
+    },
+    {
+      "bytes": 163,
+      "compressed_bytes": 86,
+      "path": "__MACOSX/AutodromoNazionaleMonza^Italy/._RBHondaRBPT_YukiTsunoda22_AutodromoNazionaleMonza^Italy_manifest.parquet"
+    },
+    {
+      "bytes": 4096,
+      "compressed_bytes": 184,
+      "path": "AutodromoNazionaleMonza^Italy/._RBHondaRBPT_YukiTsunoda22_AutodromoNazionaleMonza^Italy_manifest.parquet"
+    },
+    {
+      "bytes": 425272315,
+      "compressed_bytes": 425167690,
+      "path": "AutodromoNazionaleMonza^Italy/RedBullRacingHondaRBPT_MaxVerstappen1_AutodromoNazionaleMonza^Italy_features.h5"
+    },
+    {
+      "bytes": 163,
+      "compressed_bytes": 86,
+      "path": "__MACOSX/AutodromoNazionaleMonza^Italy/._RedBullRacingHondaRBPT_MaxVerstappen1_AutodromoNazionaleMonza^Italy_features.h5"
+    },
+    {
+      "bytes": 4096,
+      "compressed_bytes": 184,
+      "path": "AutodromoNazionaleMonza^Italy/._RedBullRacingHondaRBPT_MaxVerstappen1_AutodromoNazionaleMonza^Italy_features.h5"
+    },
+    {
+      "bytes": 2795585,
+      "compressed_bytes": 2023292,
+      "path": "AutodromoNazionaleMonza^Italy/RedBullRacingHondaRBPT_MaxVerstappen1_AutodromoNazionaleMonza^Italy_manifest.parquet"
+    },
+    {
+      "bytes": 163,
+      "compressed_bytes": 86,
+      "path": "__MACOSX/AutodromoNazionaleMonza^Italy/._RedBullRacingHondaRBPT_MaxVerstappen1_AutodromoNazionaleMonza^Italy_manifest.parquet"
+    },
+    {
+      "bytes": 4096,
+      "compressed_bytes": 184,
+      "path": "AutodromoNazionaleMonza^Italy/._RedBullRacingHondaRBPT_MaxVerstappen1_AutodromoNazionaleMonza^Italy_manifest.parquet"
+    },
+    {
+      "bytes": 426844181,
+      "compressed_bytes": 426741974,
+      "path": "AutodromoNazionaleMonza^Italy/RedBullRacingHondaRBPT_SergioPerez11_AutodromoNazionaleMonza^Italy_features.h5"
+    },
+    {
+      "bytes": 163,
+      "compressed_bytes": 86,
+      "path": "__MACOSX/AutodromoNazionaleMonza^Italy/._RedBullRacingHondaRBPT_SergioPerez11_AutodromoNazionaleMonza^Italy_features.h5"
+    },
+    {
+      "bytes": 4096,
+      "compressed_bytes": 184,
+      "path": "AutodromoNazionaleMonza^Italy/._RedBullRacingHondaRBPT_SergioPerez11_AutodromoNazionaleMonza^Italy_features.h5"
+    },
+    {
+      "bytes": 2807568,
+      "compressed_bytes": 2031494,
+      "path": "AutodromoNazionaleMonza^Italy/RedBullRacingHondaRBPT_SergioPerez11_AutodromoNazionaleMonza^Italy_manifest.parquet"
+    },
+    {
+      "bytes": 163,
+      "compressed_bytes": 86,
+      "path": "__MACOSX/AutodromoNazionaleMonza^Italy/._RedBullRacingHondaRBPT_SergioPerez11_AutodromoNazionaleMonza^Italy_manifest.parquet"
+    },
+    {
+      "bytes": 4096,
+      "compressed_bytes": 184,
+      "path": "AutodromoNazionaleMonza^Italy/._RedBullRacingHondaRBPT_SergioPerez11_AutodromoNazionaleMonza^Italy_manifest.parquet"
+    },
+    {
+      "bytes": 428953596,
+      "compressed_bytes": 428856362,
+      "path": "AutodromoNazionaleMonza^Italy/WilliamsMercedes_AlexanderAlbon23_AutodromoNazionaleMonza^Italy_features.h5"
+    },
+    {
+      "bytes": 163,
+      "compressed_bytes": 86,
+      "path": "__MACOSX/AutodromoNazionaleMonza^Italy/._WilliamsMercedes_AlexanderAlbon23_AutodromoNazionaleMonza^Italy_features.h5"
+    },
+    {
+      "bytes": 4096,
+      "compressed_bytes": 184,
+      "path": "AutodromoNazionaleMonza^Italy/._WilliamsMercedes_AlexanderAlbon23_AutodromoNazionaleMonza^Italy_features.h5"
+    },
+    {
+      "bytes": 2845904,
+      "compressed_bytes": 2068319,
+      "path": "AutodromoNazionaleMonza^Italy/WilliamsMercedes_AlexanderAlbon23_AutodromoNazionaleMonza^Italy_manifest.parquet"
+    },
+    {
+      "bytes": 163,
+      "compressed_bytes": 86,
+      "path": "__MACOSX/AutodromoNazionaleMonza^Italy/._WilliamsMercedes_AlexanderAlbon23_AutodromoNazionaleMonza^Italy_manifest.parquet"
+    },
+    {
+      "bytes": 4096,
+      "compressed_bytes": 184,
+      "path": "AutodromoNazionaleMonza^Italy/._WilliamsMercedes_AlexanderAlbon23_AutodromoNazionaleMonza^Italy_manifest.parquet"
+    },
+    {
+      "bytes": 427550151,
+      "compressed_bytes": 427452957,
+      "path": "AutodromoNazionaleMonza^Italy/WilliamsMercedes_FrancoColapinto43_AutodromoNazionaleMonza^Italy_features.h5"
+    },
+    {
+      "bytes": 163,
+      "compressed_bytes": 86,
+      "path": "__MACOSX/AutodromoNazionaleMonza^Italy/._WilliamsMercedes_FrancoColapinto43_AutodromoNazionaleMonza^Italy_features.h5"
+    },
+    {
+      "bytes": 4096,
+      "compressed_bytes": 184,
+      "path": "AutodromoNazionaleMonza^Italy/._WilliamsMercedes_FrancoColapinto43_AutodromoNazionaleMonza^Italy_features.h5"
+    },
+    {
+      "bytes": 2904861,
+      "compressed_bytes": 2105902,
+      "path": "AutodromoNazionaleMonza^Italy/WilliamsMercedes_FrancoColapinto43_AutodromoNazionaleMonza^Italy_manifest.parquet"
+    },
+    {
+      "bytes": 163,
+      "compressed_bytes": 86,
+      "path": "__MACOSX/AutodromoNazionaleMonza^Italy/._WilliamsMercedes_FrancoColapinto43_AutodromoNazionaleMonza^Italy_manifest.parquet"
+    },
+    {
+      "bytes": 4096,
+      "compressed_bytes": 184,
+      "path": "AutodromoNazionaleMonza^Italy/._WilliamsMercedes_FrancoColapinto43_AutodromoNazionaleMonza^Italy_manifest.parquet"
+    },
+    {
+      "bytes": 1875749,
+      "compressed_bytes": 480009,
+      "path": "AutodromoNazionaleMonza^Italy/AlpineRenault_EstebanOcon31_AutodromoNazionaleMonza^Italy.csv"
+    },
+    {
+      "bytes": 276,
+      "compressed_bytes": 170,
+      "path": "__MACOSX/AutodromoNazionaleMonza^Italy/._AlpineRenault_EstebanOcon31_AutodromoNazionaleMonza^Italy.csv"
+    },
+    {
+      "bytes": 4096,
+      "compressed_bytes": 261,
+      "path": "AutodromoNazionaleMonza^Italy/._AlpineRenault_EstebanOcon31_AutodromoNazionaleMonza^Italy.csv"
+    },
+    {
+      "bytes": 1863175,
+      "compressed_bytes": 478695,
+      "path": "AutodromoNazionaleMonza^Italy/AlpineRenault_PierreGasly10_AutodromoNazionaleMonza^Italy.csv"
+    },
+    {
+      "bytes": 276,
+      "compressed_bytes": 170,
+      "path": "__MACOSX/AutodromoNazionaleMonza^Italy/._AlpineRenault_PierreGasly10_AutodromoNazionaleMonza^Italy.csv"
+    },
+    {
+      "bytes": 4096,
+      "compressed_bytes": 261,
+      "path": "AutodromoNazionaleMonza^Italy/._AlpineRenault_PierreGasly10_AutodromoNazionaleMonza^Italy.csv"
+    },
+    {
+      "bytes": 1877301,
+      "compressed_bytes": 490378,
+      "path": "AutodromoNazionaleMonza^Italy/AstonMartinAramcoMercedes_FernandoAlonso14_AutodromoNazionaleMonza^Italy.csv"
+    },
+    {
+      "bytes": 276,
+      "compressed_bytes": 170,
+      "path": "__MACOSX/AutodromoNazionaleMonza^Italy/._AstonMartinAramcoMercedes_FernandoAlonso14_AutodromoNazionaleMonza^Italy.csv"
+    },
+    {
+      "bytes": 4096,
+      "compressed_bytes": 262,
+      "path": "AutodromoNazionaleMonza^Italy/._AstonMartinAramcoMercedes_FernandoAlonso14_AutodromoNazionaleMonza^Italy.csv"
+    },
+    {
+      "bytes": 1865487,
+      "compressed_bytes": 487311,
+      "path": "AutodromoNazionaleMonza^Italy/AstonMartinAramcoMercedes_LanceStroll18_AutodromoNazionaleMonza^Italy.csv"
+    },
+    {
+      "bytes": 163,
+      "compressed_bytes": 86,
+      "path": "__MACOSX/AutodromoNazionaleMonza^Italy/._AstonMartinAramcoMercedes_LanceStroll18_AutodromoNazionaleMonza^Italy.csv"
+    },
+    {
+      "bytes": 4096,
+      "compressed_bytes": 184,
+      "path": "AutodromoNazionaleMonza^Italy/._AstonMartinAramcoMercedes_LanceStroll18_AutodromoNazionaleMonza^Italy.csv"
+    },
+    {
+      "bytes": 1876703,
+      "compressed_bytes": 479337,
+      "path": "AutodromoNazionaleMonza^Italy/Ferrari_CarlosSainz55_AutodromoNazionaleMonza^Italy.csv"
+    },
+    {
+      "bytes": 163,
+      "compressed_bytes": 86,
+      "path": "__MACOSX/AutodromoNazionaleMonza^Italy/._Ferrari_CarlosSainz55_AutodromoNazionaleMonza^Italy.csv"
+    },
+    {
+      "bytes": 4096,
+      "compressed_bytes": 184,
+      "path": "AutodromoNazionaleMonza^Italy/._Ferrari_CarlosSainz55_AutodromoNazionaleMonza^Italy.csv"
+    },
+    {
+      "bytes": 1873940,
+      "compressed_bytes": 490178,
+      "path": "AutodromoNazionaleMonza^Italy/Ferrari_CharlesLeclerc16_AutodromoNazionaleMonza^Italy.csv"
+    },
+    {
+      "bytes": 276,
+      "compressed_bytes": 170,
+      "path": "__MACOSX/AutodromoNazionaleMonza^Italy/._Ferrari_CharlesLeclerc16_AutodromoNazionaleMonza^Italy.csv"
+    },
+    {
+      "bytes": 4096,
+      "compressed_bytes": 261,
+      "path": "AutodromoNazionaleMonza^Italy/._Ferrari_CharlesLeclerc16_AutodromoNazionaleMonza^Italy.csv"
+    },
+    {
+      "bytes": 1867074,
+      "compressed_bytes": 486053,
+      "path": "AutodromoNazionaleMonza^Italy/HaasFerrari_KevinMagnussen20_AutodromoNazionaleMonza^Italy.csv"
+    },
+    {
+      "bytes": 276,
+      "compressed_bytes": 169,
+      "path": "__MACOSX/AutodromoNazionaleMonza^Italy/._HaasFerrari_KevinMagnussen20_AutodromoNazionaleMonza^Italy.csv"
+    },
+    {
+      "bytes": 4096,
+      "compressed_bytes": 261,
+      "path": "AutodromoNazionaleMonza^Italy/._HaasFerrari_KevinMagnussen20_AutodromoNazionaleMonza^Italy.csv"
+    },
+    {
+      "bytes": 1854268,
+      "compressed_bytes": 474999,
+      "path": "AutodromoNazionaleMonza^Italy/HaasFerrari_NicoHulkenberg27_AutodromoNazionaleMonza^Italy.csv"
+    },
+    {
+      "bytes": 163,
+      "compressed_bytes": 86,
+      "path": "__MACOSX/AutodromoNazionaleMonza^Italy/._HaasFerrari_NicoHulkenberg27_AutodromoNazionaleMonza^Italy.csv"
+    },
+    {
+      "bytes": 4096,
+      "compressed_bytes": 184,
+      "path": "AutodromoNazionaleMonza^Italy/._HaasFerrari_NicoHulkenberg27_AutodromoNazionaleMonza^Italy.csv"
+    },
+    {
+      "bytes": 1871927,
+      "compressed_bytes": 477867,
+      "path": "AutodromoNazionaleMonza^Italy/KickSauberFerrari_ValtteriBottas77_AutodromoNazionaleMonza^Italy.csv"
+    },
+    {
+      "bytes": 276,
+      "compressed_bytes": 170,
+      "path": "__MACOSX/AutodromoNazionaleMonza^Italy/._KickSauberFerrari_ValtteriBottas77_AutodromoNazionaleMonza^Italy.csv"
+    },
+    {
+      "bytes": 4096,
+      "compressed_bytes": 261,
+      "path": "AutodromoNazionaleMonza^Italy/._KickSauberFerrari_ValtteriBottas77_AutodromoNazionaleMonza^Italy.csv"
+    },
+    {
+      "bytes": 1874545,
+      "compressed_bytes": 482679,
+      "path": "AutodromoNazionaleMonza^Italy/KickSauberFerrari_ZhouGuanyu24_AutodromoNazionaleMonza^Italy.csv"
+    },
+    {
+      "bytes": 276,
+      "compressed_bytes": 170,
+      "path": "__MACOSX/AutodromoNazionaleMonza^Italy/._KickSauberFerrari_ZhouGuanyu24_AutodromoNazionaleMonza^Italy.csv"
+    },
+    {
+      "bytes": 4096,
+      "compressed_bytes": 261,
+      "path": "AutodromoNazionaleMonza^Italy/._KickSauberFerrari_ZhouGuanyu24_AutodromoNazionaleMonza^Italy.csv"
+    },
+    {
+      "bytes": 1844493,
+      "compressed_bytes": 475813,
+      "path": "AutodromoNazionaleMonza^Italy/McLarenMercedes_LandoNorris4_AutodromoNazionaleMonza^Italy.csv"
+    },
+    {
+      "bytes": 276,
+      "compressed_bytes": 170,
+      "path": "__MACOSX/AutodromoNazionaleMonza^Italy/._McLarenMercedes_LandoNorris4_AutodromoNazionaleMonza^Italy.csv"
+    },
+    {
+      "bytes": 4096,
+      "compressed_bytes": 261,
+      "path": "AutodromoNazionaleMonza^Italy/._McLarenMercedes_LandoNorris4_AutodromoNazionaleMonza^Italy.csv"
+    },
+    {
+      "bytes": 1867049,
+      "compressed_bytes": 484385,
+      "path": "AutodromoNazionaleMonza^Italy/McLarenMercedes_OscarPiastri81_AutodromoNazionaleMonza^Italy.csv"
+    },
+    {
+      "bytes": 276,
+      "compressed_bytes": 170,
+      "path": "__MACOSX/AutodromoNazionaleMonza^Italy/._McLarenMercedes_OscarPiastri81_AutodromoNazionaleMonza^Italy.csv"
+    },
+    {
+      "bytes": 4096,
+      "compressed_bytes": 261,
+      "path": "AutodromoNazionaleMonza^Italy/._McLarenMercedes_OscarPiastri81_AutodromoNazionaleMonza^Italy.csv"
+    },
+    {
+      "bytes": 1871281,
+      "compressed_bytes": 479054,
+      "path": "AutodromoNazionaleMonza^Italy/Mercedes_GeorgeRussell63_AutodromoNazionaleMonza^Italy.csv"
+    },
+    {
+      "bytes": 276,
+      "compressed_bytes": 170,
+      "path": "__MACOSX/AutodromoNazionaleMonza^Italy/._Mercedes_GeorgeRussell63_AutodromoNazionaleMonza^Italy.csv"
+    },
+    {
+      "bytes": 4096,
+      "compressed_bytes": 261,
+      "path": "AutodromoNazionaleMonza^Italy/._Mercedes_GeorgeRussell63_AutodromoNazionaleMonza^Italy.csv"
+    },
+    {
+      "bytes": 1872002,
+      "compressed_bytes": 479458,
+      "path": "AutodromoNazionaleMonza^Italy/Mercedes_LewisHamilton44_AutodromoNazionaleMonza^Italy.csv"
+    },
+    {
+      "bytes": 276,
+      "compressed_bytes": 170,
+      "path": "__MACOSX/AutodromoNazionaleMonza^Italy/._Mercedes_LewisHamilton44_AutodromoNazionaleMonza^Italy.csv"
+    },
+    {
+      "bytes": 4096,
+      "compressed_bytes": 261,
+      "path": "AutodromoNazionaleMonza^Italy/._Mercedes_LewisHamilton44_AutodromoNazionaleMonza^Italy.csv"
+    },
+    {
+      "bytes": 1886104,
+      "compressed_bytes": 483056,
+      "path": "AutodromoNazionaleMonza^Italy/RBHondaRBPT_DanielRicciardo3_AutodromoNazionaleMonza^Italy.csv"
+    },
+    {
+      "bytes": 276,
+      "compressed_bytes": 170,
+      "path": "__MACOSX/AutodromoNazionaleMonza^Italy/._RBHondaRBPT_DanielRicciardo3_AutodromoNazionaleMonza^Italy.csv"
+    },
+    {
+      "bytes": 4096,
+      "compressed_bytes": 261,
+      "path": "AutodromoNazionaleMonza^Italy/._RBHondaRBPT_DanielRicciardo3_AutodromoNazionaleMonza^Italy.csv"
+    },
+    {
+      "bytes": 255113,
+      "compressed_bytes": 69171,
+      "path": "AutodromoNazionaleMonza^Italy/RBHondaRBPT_YukiTsunoda22_AutodromoNazionaleMonza^Italy.csv"
+    },
+    {
+      "bytes": 163,
+      "compressed_bytes": 86,
+      "path": "__MACOSX/AutodromoNazionaleMonza^Italy/._RBHondaRBPT_YukiTsunoda22_AutodromoNazionaleMonza^Italy.csv"
+    },
+    {
+      "bytes": 4096,
+      "compressed_bytes": 184,
+      "path": "AutodromoNazionaleMonza^Italy/._RBHondaRBPT_YukiTsunoda22_AutodromoNazionaleMonza^Italy.csv"
+    },
+    {
+      "bytes": 1869486,
+      "compressed_bytes": 476444,
+      "path": "AutodromoNazionaleMonza^Italy/RedBullRacingHondaRBPT_MaxVerstappen1_AutodromoNazionaleMonza^Italy.csv"
+    },
+    {
+      "bytes": 276,
+      "compressed_bytes": 170,
+      "path": "__MACOSX/AutodromoNazionaleMonza^Italy/._RedBullRacingHondaRBPT_MaxVerstappen1_AutodromoNazionaleMonza^Italy.csv"
+    },
+    {
+      "bytes": 4096,
+      "compressed_bytes": 261,
+      "path": "AutodromoNazionaleMonza^Italy/._RedBullRacingHondaRBPT_MaxVerstappen1_AutodromoNazionaleMonza^Italy.csv"
+    },
+    {
+      "bytes": 1883156,
+      "compressed_bytes": 479159,
+      "path": "AutodromoNazionaleMonza^Italy/RedBullRacingHondaRBPT_SergioPerez11_AutodromoNazionaleMonza^Italy.csv"
+    },
+    {
+      "bytes": 276,
+      "compressed_bytes": 170,
+      "path": "__MACOSX/AutodromoNazionaleMonza^Italy/._RedBullRacingHondaRBPT_SergioPerez11_AutodromoNazionaleMonza^Italy.csv"
+    },
+    {
+      "bytes": 4096,
+      "compressed_bytes": 261,
+      "path": "AutodromoNazionaleMonza^Italy/._RedBullRacingHondaRBPT_SergioPerez11_AutodromoNazionaleMonza^Italy.csv"
+    },
+    {
+      "bytes": 1893803,
+      "compressed_bytes": 487283,
+      "path": "AutodromoNazionaleMonza^Italy/WilliamsMercedes_AlexanderAlbon23_AutodromoNazionaleMonza^Italy.csv"
+    },
+    {
+      "bytes": 276,
+      "compressed_bytes": 170,
+      "path": "__MACOSX/AutodromoNazionaleMonza^Italy/._WilliamsMercedes_AlexanderAlbon23_AutodromoNazionaleMonza^Italy.csv"
+    },
+    {
+      "bytes": 4096,
+      "compressed_bytes": 261,
+      "path": "AutodromoNazionaleMonza^Italy/._WilliamsMercedes_AlexanderAlbon23_AutodromoNazionaleMonza^Italy.csv"
+    },
+    {
+      "bytes": 1904858,
+      "compressed_bytes": 497515,
+      "path": "AutodromoNazionaleMonza^Italy/WilliamsMercedes_FrancoColapinto43_AutodromoNazionaleMonza^Italy.csv"
+    },
+    {
+      "bytes": 276,
+      "compressed_bytes": 170,
+      "path": "__MACOSX/AutodromoNazionaleMonza^Italy/._WilliamsMercedes_FrancoColapinto43_AutodromoNazionaleMonza^Italy.csv"
+    },
+    {
+      "bytes": 4096,
+      "compressed_bytes": 261,
+      "path": "AutodromoNazionaleMonza^Italy/._WilliamsMercedes_FrancoColapinto43_AutodromoNazionaleMonza^Italy.csv"
+    }
+  ],
+  "audio_features_downloaded": false,
+  "content_sha256": "e001955e612197265adbe23fe98fb7765437f0e60e1391ff496b3751724470cb",
+  "dataset_sha256": "436391f52e88c48e4f835d09a5aa2edbaf83f0a8644ba081ad42bf5f12cc2483",
+  "downloaded_range_bytes": 2069229,
+  "driver": 31,
+  "event_id": "F1_2024_R16",
+  "license": {
+    "id": "cc-by-nc-nd-4.0"
+  },
+  "manifest_columns": {
+    "audio_key": "object",
+    "driver": "object",
+    "embedding_idx": "Int64",
+    "is_clipping": "bool",
+    "target_brake": "bool",
+    "target_gear": "int64",
+    "target_rpm": "float64",
+    "target_speed": "float64",
+    "target_throttle": "float64",
+    "team": "object",
+    "timestamp_s": "float32",
+    "track": "object"
+  },
+  "manifest_rows": 90507,
+  "manifest_sha256": "b800f52b7e5969e58892ee5805c0fea067883fe60e716f82a8ec1d2eb36e4a15",
+  "raw_data_redistributed": false,
+  "record": 21186137,
+  "remote_zip_bytes": 8180601767,
+  "schema": "apex-f1audio-monza-inspection-v1",
+  "training_reuse_review_complete": false
+}
