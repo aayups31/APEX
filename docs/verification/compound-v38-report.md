@@ -2,9 +2,10 @@
 
 The full-stint GRU residual experiment reduces original-cutoff macro pace
 contrast MAE from 0.444004 to 0.425459 seconds and passes 10 of 24 races.
-None of the seven persistent failures is repaired. The RSSM experiment is
-still running at this checkpoint; this document will be updated with its
-complete result. R041 remains IN_PROGRESS and confirmation stays sealed.
+None of the seven persistent failures is repaired. The full-stint RSSM
+residual passes 10 of 24 races with 0.440909 seconds MAE and also repairs
+none of those seven failures. It does not improve on the GRU or earlier
+TCN. R041 remains IN_PROGRESS and confirmation stays sealed.
 
 ## Frozen experiment and evidence
 
@@ -28,10 +29,13 @@ excluded. No new race outcomes were acquired for this comparison.
 | Frozen nomination/practice ridge | 9/24 | 0.444004 s | 0/7 |
 | V37 three-seed TCN ensemble | 10/24 | 0.418246 s | 0/7 |
 | V38 full-stint GRU residual | 10/24 | 0.425459 s | 0/7 |
-| V38 full-stint RSSM residual | Pending | Pending | Pending |
+| V38 full-stint RSSM residual | 10/24 | 0.440909 s | 0/7 |
 
 [GRU forecasts, fold identities and readouts](compound-v38-gru.json) ·
 [GRU checkpoint replay and diagnostics](compound-v38-gru-audit.json)
+
+[RSSM forecasts, fold identities and readouts](compound-v38-rssm.json) ·
+[RSSM checkpoint replay and diagnostics](compound-v38-rssm-audit.json)
 
 The replay reloads all 24 GRU checkpoints, checks the Parquet seals and
 whole-race exclusion identities, reproduces all 393 forecasts and the
@@ -45,6 +49,35 @@ The GRU has one deterministic path: its sampled interval width and
 coverage are zero. Its binary crossover Brier score is 0.202290, compared
 with 0.180477 for race-excluded prevalence and 0.232824 for always predicting
 no crossover. It is not a probabilistically calibrated forecast.
+
+The RSSM replay also reloads all 24 checkpoints and reproduces every
+forecast, sampled diagnostic and original gate. Its race-resampled 95%
+error-difference interval is [-0.025684, +0.018197] seconds, with lower
+average error in 11 races. Its crossover probabilities improve Brier
+score to 0.162621 against 0.180477 for race-excluded prevalence. However,
+its nominal 80% marginal pace intervals cover only 50.21% of target laps,
+despite a mean interval width of 0.829138 seconds. High-probability calls
+are overconfident: the 85 calls averaging 95.48% probability have an
+observed crossover frequency of 65.88%. Prior-latent sampling omits
+parameter uncertainty and a separately calibrated observation-error model.
+These probabilities and intervals are diagnostic, not accepted decision
+confidence or a replacement for the original gate.
+
+The remaining persistent failures are concrete:
+
+| Race | RSSM result under the original two labels |
+|---|---|
+| Qatar 2025 | No crossover alarms; pace errors 0.456/0.504 s still exceed required comparisons |
+| Mexico 2025 | Matches 0 of 7 and 2 of 10 observed crossovers; recall remains too low |
+| Italy 2025 | Removes the GRU's two false alarms per label, but pace still fails |
+| Hungary 2025 | Matches only 2 of 14 and 2 of 13 observed crossovers |
+| China 2025 | Matches neither of two observed crossovers per label, with pace failures |
+| Singapore 2023 | Two/one false alarms on the two negative-control labels |
+| Monza 2024 | Misses the one observed crossover and fails pace comparisons |
+
+This is an empirical failure of the registered small recipe. It neither
+identifies the missing physical cause for each race nor establishes that
+the complete proposed world-model architecture will solve them.
 
 ## Delivered acquisition infrastructure
 
@@ -90,15 +123,21 @@ tests, hashes, rights records and aggregate scientific evidence.
 
 ## Remaining decisions
 
-Complete and replay the RSSM result before choosing the next model study.
-This compact latent model is not a full Dreamer implementation and its
-latent dimensions do not establish identified tyre, fuel, ERS or driver
-intention states. Any stochastic intervals must be checked empirically;
-sampling alone does not imply calibration.
+The compact RSSM learns lap-pace dynamics from three observed paces, tyre
+age and compound. The frozen baseline supplies additional existing features
+to its residual readout. The experiment does not yet implement the proposed
+joint physical/behavioural state encoder, coupled field dynamics or
+multi-domain pretraining. Latent dimensions have no identified tyre, fuel,
+ERS or driver-intention meaning. This is a small adaptation of APEX's
+existing GRU/Gaussian RSSM, with a fixed single seed and training recipe;
+the evidence is limited to that recipe and this reused development panel.
 
 Next, freeze an expanded 2022–2025 training/session plan against every
 development and confirmation exclusion, reuse archives before downloading,
-and measure additional independent session coverage. Do not equate the
+and measure additional independent session coverage. Build a causal context
+join for car-specific measured observations and field conditions, with
+channel masks and arrival clocks, before the next registered dynamics
+ablation. Do not equate the
 proposed 150–180-race acquisition target with an acquired corpus. Qualify
 new car-specific inputs at the actual cutoff and demonstrate incremental
 predictive value before integration. Full development success followed by
